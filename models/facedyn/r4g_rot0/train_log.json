@@ -1,0 +1,120 @@
+{
+ "args": {
+  "tag": "r4g_rot0",
+  "rung": "R4",
+  "rotation": 0,
+  "epochs": 3,
+  "bs": 2,
+  "accum": 16,
+  "lr": 0.0002,
+  "proj_lr": 2e-05,
+  "rank": 8,
+  "alpha": 16,
+  "limit": 0,
+  "no_transcript": false,
+  "seed": 42,
+  "dry_run": false,
+  "save_epochs": true,
+  "hold_frac": 0.2,
+  "hold_by": "events",
+  "freeze_projector": true,
+  "dropout": 0.1,
+  "weight_decay": 0.0,
+  "val_every": 25,
+  "val_n": 300,
+  "val_letter": 150,
+  "no_save": false,
+  "face_proj_lr": 0.0001,
+  "split_seed": null,
+  "face_only": false,
+  "blank_video": false
+ },
+ "n_train": 3128,
+ "n_val": 820,
+ "log": [
+  {
+   "step": 0,
+   "val_loss": 3.032301766077677,
+   "val_letter": 0.6233333333333333
+  },
+  {
+   "step": 25,
+   "epoch_frac": 0.256,
+   "val_loss": 1.324622370004654
+  },
+  {
+   "step": 50,
+   "epoch_frac": 0.512,
+   "val_loss": 1.2574332022666932
+  },
+  {
+   "step": 75,
+   "epoch_frac": 0.767,
+   "val_loss": 1.2533024938901265
+  },
+  {
+   "epoch": 1,
+   "step": 98,
+   "train_loss": 1.4274406542863383,
+   "val_loss": 1.2221688179175059,
+   "val_letter": 0.7333333333333333,
+   "seconds": 2164.497045993805
+  },
+  {
+   "step": 100,
+   "epoch_frac": 1.02,
+   "val_loss": 1.2284334635734557
+  },
+  {
+   "step": 125,
+   "epoch_frac": 1.276,
+   "val_loss": 1.2647844847043355
+  },
+  {
+   "step": 150,
+   "epoch_frac": 1.532,
+   "val_loss": 1.218580761750539
+  },
+  {
+   "step": 175,
+   "epoch_frac": 1.788,
+   "val_loss": 1.220960336526235
+  },
+  {
+   "epoch": 2,
+   "step": 196,
+   "train_loss": 1.0477349228985475,
+   "val_loss": 1.2254190949598949,
+   "val_letter": 0.73,
+   "seconds": 4482.381419420242
+  },
+  {
+   "step": 200,
+   "epoch_frac": 2.041,
+   "val_loss": 1.2591420960426332
+  },
+  {
+   "step": 225,
+   "epoch_frac": 2.297,
+   "val_loss": 1.3127051122983298
+  },
+  {
+   "step": 250,
+   "epoch_frac": 2.552,
+   "val_loss": 1.3231748739878337
+  },
+  {
+   "step": 275,
+   "epoch_frac": 2.808,
+   "val_loss": 1.325693865219752
+  },
+  {
+   "epoch": 3,
+   "step": 294,
+   "train_loss": 0.7459258835981873,
+   "val_loss": 1.326055454413096,
+   "val_letter": 0.75,
+   "seconds": 6686.775720119476
+  }
+ ]
+}

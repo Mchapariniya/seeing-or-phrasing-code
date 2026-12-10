@@ -1,0 +1,4 @@
+{"cue_parse_of_answers": {"kind": "rows_glob", "glob": "pipeline/results/vl2/*/gen_cues.parquet", "column": "event_id"},
+ "judge": {"kind": "rows_glob", "glob": "pipeline/results/vl2/*/judge.parquet", "column": "event_id"},
+ "text_reader": {"kind": "rows_glob", "glob": "pipeline/results/vl2/*/reader.csv", "column": "event_id"},
+ "summary_files": {"kind": "sha256", "files": ["pipeline/results/vl2/score_ladder_rot0.json", "pipeline/results/vl2/score_extra_rot0.json", "pipeline/results/vl2/extras_rot0.json", "pipeline/results/vl2/cue_extras_rot0.json", "pipeline/results/vl2/review_rot0.json", "pipeline/results/vl2/tem_order_rot0.json", "pipeline/results/vl2/reader_rot0.json", "pipeline/results/vl2/score_ginterv_rot0.json", "pipeline/results/vl2/ginterv_regions_rot0.json", "pipeline/results/vl2/interv_seeds_rot0.json", "pipeline/results/vl2/letter_ans_rot0.json", "pipeline/results/vl2/review2_rot0.json", "pipeline/results/vl2/oh_cues.json"]}}

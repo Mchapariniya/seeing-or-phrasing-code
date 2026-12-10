@@ -1,0 +1,7 @@
+# Lock file of the vendored PyMuPDF that the manuscript check (check_numbers.py, pages.py, render_pages.py) imports as `fitz`.
+# Installed by the author into a folder of its own with `pip install --target` (no pip log): pymupdf 2.2 (wheel tag cp311-abi3-manylinux_2_28_x86_64, Requires-Python >=3.11),
+#   plus the folders pymupdf4llm and fitz of the same package; the dependencies listed in its metadata (networkx, numpy, onnxruntime, pyyaml, pymupdf-layout, psutil, tabulate)
+#   were NOT installed into the folder (only dist-info `pymupdf-2.2`), so it ran on top of an environment that has numpy (presumably the shared environment `env`; not recorded).
+# Licence in the metadata: dual, GNU AGPL 3.0 or Artifex Commercial License (see pins/licences_and_access.md).
+# Created by steps/0_environments.sh --only pymupdf: pip install --no-deps --target <folder> pymupdf==2.2   (the folder is put on sys.path by check_numbers.py).
+pymupdf==2.2

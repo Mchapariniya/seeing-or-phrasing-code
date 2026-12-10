@@ -1,0 +1,12 @@
+# Lock file of the environment `env_oh_extra` as it was used for the paper (package list of 2026-12-08, one `name==version` per line).
+# Overlay for the OmniHead pixi environment: 6 packages in a plain folder (pip --no-deps, folder env_oh_extra), PYTHONPATH of jobs/35_run_oh.sbatch
+#   (<omnihead>/src : env_oh_extra : pipeline/si_moments). Python 3.10 (same as the pixi environment).
+# Used by: make_oh_features.py (OmniHead tokens and labels): adds pandas and pyarrow that the OmniHead environment lacks. "the environment itself untouched" (the author's run log, 2026-11-24).
+# The pip call is not logged; the versions are those of the folder.
+# Lines with a package: 6.
+pandas==2.2.3
+pyarrow==17.0.0
+python_dateutil==3.0.0
+pytz==2026.6
+six==1.17.0
+tzdata==2026.6

@@ -1,0 +1,191 @@
+{
+ "model:DAMO-NLP-SG/VideoLLaMA2-7B-16F": {
+  "kind": "value",
+  "value": {
+   "digest": "278790c7ec92f88003a4a85c1f9403fd6faf22a0fdc3d0851d340fc7e0821a46",
+   "n_files": 13,
+   "revision": "f1398198452988176498435b4f0d83ee8c655d6a",
+   "size_bytes": 16071346460
+  }
+ },
+ "model:DAMO-NLP-SG/VideoLLaMA3-7B": {
+  "kind": "value",
+  "value": {
+   "digest": "ddddd25ad5ef42f84234b02f8eb5ed207bc3d085eccf470933109c68b92bee69",
+   "n_files": 23,
+   "revision": "d5b763e368861e7f5096e7ff1b49f92fbccf8ae6",
+   "size_bytes": 16094840311
+  }
+ },
+ "model:Qwen/Qwen2.5-32B-Instruct": {
+  "kind": "value",
+  "value": {
+   "digest": "ec0dd695c6b2f32f01ed98829be18de897f8cc3b57a4f06ee743a713e87bcb98",
+   "n_files": 27,
+   "revision": "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+   "size_bytes": 65539412503
+  }
+ },
+ "model:Qwen/Qwen2.5-7B-Instruct": {
+  "kind": "value",
+  "value": {
+   "digest": "5b0a9ba9cf989aac1da92b03b9230de5faaabd412551060c24421ddecc8d9bf6",
+   "n_files": 11,
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "size_bytes": 15242788168
+  }
+ },
+ "model:Qwen/Qwen2.5-Omni-7B": {
+  "kind": "value",
+  "value": {
+   "digest": "6299c417f9350c3098fd95cf747695e16165fe874ee91013ef8144f1fdb077b8",
+   "n_files": 16,
+   "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+   "size_bytes": 22378988028
+  }
+ },
+ "model:Qwen/Qwen2.5-VL-32B-Instruct": {
+  "kind": "value",
+  "value": {
+   "digest": "363911da68d6bb90ae45d421b8ab8af5046353ce9d65f274f25d96399157e6a1",
+   "n_files": 32,
+   "revision": "7cfb30d71a1f4f49a57592323337a4a4727301da",
+   "size_bytes": 68299245118
+  }
+ },
+ "model:Qwen/Qwen2.5-VL-7B-Instruct": {
+  "kind": "value",
+  "value": {
+   "digest": "58237fcb6d10f3a1ac64244edd9d79584ea0d86e4b456db26dfd0aa84288275f",
+   "n_files": 16,
+   "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+   "size_bytes": 16595981281
+  }
+ },
+ "model:google/gemma-4-31B-it": {
+  "kind": "value",
+  "value": {
+   "digest": "66b67a6feea436c8f7b9d9d95f6c42b49d57c388d43536e0b0d4101657252d37",
+   "n_files": 12,
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "size_bytes": 62578686256
+  }
+ },
+ "model:ibm-granite/granite-3.3-8b-instruct": {
+  "kind": "value",
+  "value": {
+   "digest": "794186df3a563fc3aec200f8a1ce27e47a57308fc5e9f3ba3f375a69d51f5602",
+   "n_files": 15,
+   "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+   "size_bytes": 16346537590
+  }
+ },
+ "model:inclusionAI/Ming-Lite-Omni": {
+  "kind": "value",
+  "value": {
+   "digest": "8afc1e5b201ffc444e3668ef9f7451f49374d4e8537cdbc7cc77db9fad757e91",
+   "n_files": 139,
+   "revision": "ecd74fdae16ecb5a97429f943f262f7715ca2ee6",
+   "size_bytes": 100190193223
+  }
+ },
+ "model:kartiknarayan/facexformer": {
+  "kind": "value",
+  "value": {
+   "digest": "f4de4acd0ee816801638140c4e20b07936c526c61299706d7b7fc3d0d53a43ae",
+   "n_files": 5,
+   "revision": "fd12148d0b1949bb98602544d4b257f42eef774d",
+   "size_bytes": 1107427822
+  }
+ },
+ "model:microsoft/deberta-large-mnli": {
+  "kind": "value",
+  "value": {
+   "digest": "c3822643ccf9dd215eee9bf50327a886e7231c41cdc3ff7ca62c4acac3dd0b24",
+   "n_files": 5,
+   "revision": "7296194b9009373def4f7c5dad292651e4b5cf4e",
+   "size_bytes": 1626284110
+  }
+ },
+ "model:nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4": {
+  "kind": "value",
+  "value": {
+   "digest": "8289812c3aa630030da97fb51cc3f65c1cef5afcc87f8116d459d1016ee96851",
+   "n_files": 113,
+   "revision": "ae1368329b1fc76b71534c5d04b87b35d9cc6e15",
+   "size_bytes": 75063309364
+  }
+ },
+ "model:openai/clip-vit-large-patch14-336": {
+  "kind": "value",
+  "value": {
+   "digest": "84749fdf0abf190d4c7391d153f3258015dd12482115634a7b1613a18590d238",
+   "n_files": 11,
+   "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+   "size_bytes": 3428047907
+  }
+ },
+ "model:sentence-transformers/all-mpnet-base-v2": {
+  "kind": "value",
+  "value": {
+   "digest": "908c8b64502e594366c9cd62a72386f316c4702f00b3a6723e3e8d260e7cddd9",
+   "n_files": 11,
+   "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+   "size_bytes": 438682922
+  }
+ },
+ "third_party:facexformer": {
+  "kind": "value",
+  "value": {
+   "commit": "10fe8291f8a64e2ca1daf938e3e0007bd860303b",
+   "url": "https://github.com/Kartik-3004/facexformer.git"
+  }
+ },
+ "third_party:files": {
+  "kind": "value",
+  "value": {
+   "code/seamless_interaction/assets/filelist.csv": "e8ecdfd690286502193489b638208b70d1834dc3e25e2145050618e14dd568dc",
+   "code/seamless_interaction/assets/interactions.csv": "af692f173b346fb3c0985ecce64eb0f6602d7958d3fdd9139bc0a65971485318",
+   "code/seamless_interaction/assets/participants.csv": "99c418c97e768092e128b96978bf8656b1e599c1c4950cd93b12744d8b11a38d",
+   "code/seamless_interaction/assets/relationships.csv": "aa5b272864a55cbddb51da1e5b5467c2f1353fdf897fed78ef7e6684310a6841",
+   "code/videollama2_src/VideoLLaMA2-main/videollama2/model/encoder.py": "d91de48662ad22dd182ac3f66b783249fca04b5d89aa6905945b486d221785ea",
+   "models/torch_home/hub/checkpoints/swinT_checkpoint.torch": "e1c8100ea9aa2d9b1a816d6edc92d59d9b9ee4c9a5f656bc2bc0dde2846794d4"
+  }
+ },
+ "third_party:omnihead": {
+  "kind": "value",
+  "value": {
+   "commit": "7def0774619ea5b062f5ca6d76fc9e9dcb81063f",
+   "url": "not public (a version from the OmniHead authors' own repository that had not been published; pins/omnihead.md)"
+  }
+ },
+ "third_party:omnihead_files": {
+  "kind": "value",
+  "value": {
+   "omnihead/checkpoints/models_head_tracks/config/botsort_custom.yaml": "47bd9f19c70920eb59b941734aa009c32ff4f395c41d64b1ce57c394891b2ea8",
+   "omnihead/checkpoints/models_head_tracks/yolo11m_merged.torchscript": "2dea3a8c2bab4084d09cb3a475b89f8345a5d2ae310bdc855e597db2f7900b1f",
+   "omnihead/checkpoints/omnihead_finetuned.pt": "5fb01ca71bb3940ec8dded1434052f5e6df1fb23b4b31c0226116c25504438a2"
+  }
+ },
+ "third_party:omnivore": {
+  "kind": "value",
+  "value": {
+   "commit": "1d55abdc8dfc7bd5cbf69316841ab804d0acf1ca",
+   "url": "https://github.com/facebookresearch/omnivore.git"
+  }
+ },
+ "third_party:seamless_interaction": {
+  "kind": "value",
+  "value": {
+   "commit": "b61b0324461f05221659cc38a1130f854fdd2855",
+   "url": "https://github.com/facebookresearch/seamless_interaction.git"
+  }
+ },
+ "third_party:videollama2": {
+  "kind": "value",
+  "value": {
+   "commit": "c0bb03abf6b8a6b9a8dccac006fb4db5d4d9e414",
+   "url": "https://github.com/DAMO-NLP-SG/VideoLLaMA2.git"
+  }
+ }
+}

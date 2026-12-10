@@ -1,0 +1,663 @@
+file	working_tree_file	sha256_of_working_tree_file	how
+.gitignore	-	-	written for the release
+LICENSE	-	-	written for the release
+README.md	-	-	written for the release
+REGISTRY.csv	-	-	written for the release
+docs/overview.png	-	-	written for the release
+env.sh	-	-	written for the release
+envs/README.md	-	-	written for the release
+envs/env.conda.txt	-	-	written for the release
+envs/env.pip.txt	-	-	written for the release
+envs/env_ming.conda.txt	-	-	written for the release
+envs/env_ming.pip.txt	-	-	written for the release
+envs/env_oh_extra.lock.txt	-	-	written for the release
+envs/env_tex.lock.txt	-	-	written for the release
+envs/env_vl2.conda.txt	-	-	written for the release
+envs/env_vl2.pip.txt	-	-	written for the release
+envs/env_vl3_extra.lock.txt	-	-	written for the release
+envs/env_vllm.conda.txt	-	-	written for the release
+envs/env_vllm.pip.txt	-	-	written for the release
+envs/env_vllm_extra.lock.txt	-	-	written for the release
+envs/omnihead_pixi_cu124.lock.txt	-	-	written for the release
+envs/paper_end.txt	-	-	written for the release
+envs/pymupdf.lock.txt	-	-	written for the release
+expected/0_environments.json	-	-	written for the release
+expected/1_download_dataset.json	-	-	written for the release
+expected/2_prepare_data.json	-	-	written for the release
+expected/3_download_models.json	-	-	written for the release
+expected/4_train.json	-	-	written for the release
+expected/5_inference.json	-	-	written for the release
+expected/6_score.json	-	-	written for the release
+expected/7_paper.json	-	-	written for the release
+expected/paper_values.json	-	-	the 290 keys that the paper uses, with their values in the submitted sources
+jobs/03_face_crops.sbatch	-	-	written for the release
+jobs/12_omni_media.sbatch	-	-	written for the release
+jobs/20_parse_cues.sbatch	-	-	written for the release
+jobs/22_build_2afc.sbatch	-	-	written for the release
+jobs/24_run_omni.sbatch	jobs/24_run_omni.sbatch	0bec12c50eb871497f317a8cdebf7ca037c32b9a363a7da69309e63cdf486d27	scheduler wrapper: #SBATCH --exclude, #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+jobs/30_run_py.sbatch	-	-	written for the release
+jobs/30_run_py.sbatch	jobs/30_run_py.sbatch	2fd4fd3afadcf5f3dcf077874acc13e3909e2ef38cace5689da13241cb4b632d	scheduler wrapper: #SBATCH --exclude, #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+jobs/31_run_py_cpu.sbatch	-	-	written for the release
+jobs/31_run_py_cpu.sbatch	jobs/31_run_py_cpu.sbatch	24ceb4e1ca5d05840c0379f6ae19757c249f9057b07962ea21d489f3883cff67	scheduler wrapper: #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+jobs/33_run_vl2.sbatch	jobs/33_run_vl2.sbatch	6ef9666ee328cb1564d122f6f64e8f7f79354b34a5eebd8a5adefdeeef9326ef	scheduler wrapper: #SBATCH --exclude, #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+jobs/34_run_ming_py.sbatch	jobs/34_run_ming_py.sbatch	573bc83b0ee3a50c8359f1f304e4826c08ba94ea7d9786bfdf3599d243c7b54e	scheduler wrapper: #SBATCH --exclude, #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+jobs/35_run_oh.sbatch	-	-	written for the release
+jobs/36_run_nemotron.sbatch	jobs/36_run_nemotron.sbatch	35b0b36b57221a99bbd6bc6af9629babac2edb30bdf4069aa02aee3363f8694f	scheduler wrapper: #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+jobs/37_run_vllm_py.sbatch	jobs/37_run_vllm_py.sbatch	0d002b592f7167789b5f890a08e12fc8843309f5b9bf0ab99e1d897525c857f6	scheduler wrapper: #SBATCH --exclude, #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+jobs/38_run_gemma_tune.sbatch	jobs/38_run_gemma_tune.sbatch	61a4f2c69a68fdf9f0497095b91b14f8e7c49ee00ff682735c760a1a840ea402	scheduler wrapper: #SBATCH --partition lines removed; project path -> $SI_ROOT, environments -> $SI_ENVS
+lists/README.md	-	-	written for the release
+lists/components_split.csv	-	-	written for the release
+lists/cue_ontology.csv	-	-	written for the release
+lists/distractors_test.csv	-	-	written for the release
+lists/donors_replacements.csv	-	-	written for the release
+lists/instructions.csv	-	-	written for the release
+lists/prompts.csv	-	-	written for the release
+lists/qualitative_moments.csv	-	-	written for the release
+models/facedyn/g31blank_rot0/train_log.json	models/facedyn/g31blank_rot0/train_log.json	d82767cc2e6eae617d4615ed6c28ca0170c58798699b8039131985bc7ac44044	result file
+models/facedyn/g31blank_s43_rot0/train_log.json	models/facedyn/g31blank_s43_rot0/train_log.json	4a7941abe9137ef25fd98379a2f3f2b7883635456a02b4d755f177c6bc46650f	result file
+models/facedyn/g31blank_s44_rot0/train_log.json	models/facedyn/g31blank_s44_rot0/train_log.json	4ba350cb29082467419564267132818db5773b4cf7d834413e256eabcf0e85fb	result file
+models/facedyn/g31body_rot0/train_log.json	models/facedyn/g31body_rot0/train_log.json	d3b972f144a7f6a9a543b03150785e259d6299b11e9fcfe38003d5c044181e27	result file
+models/facedyn/g31body_s43_rot0/train_log.json	models/facedyn/g31body_s43_rot0/train_log.json	da7ed1a958ca294dfedb0f8438506fbe2fb8ff294b28a163c686c53b81bad1a1	result file
+models/facedyn/g31body_s44_rot0/train_log.json	models/facedyn/g31body_s44_rot0/train_log.json	fc43c4dde00832dfcb6ca63701a23603668055ab84ed615df00a66bb54009081	result file
+models/facedyn/hp_A_r64_lr2e-4_projT/train_log.json	models/facedyn/hp_A_r64_lr2e-4_projT/train_log.json	7efb8a75eff70fb72a6aaf59769d9d2a55ba22114784605f654f7139d6a89e65	result file
+models/facedyn/hp_B_r64_lr2e-4_projF/train_log.json	models/facedyn/hp_B_r64_lr2e-4_projF/train_log.json	5349a63924a99a822d3c834492dcde3f9d584b086ab20b5d1d65ae0cf464c451	result file
+models/facedyn/hp_C_r16_lr2e-4_projF/train_log.json	models/facedyn/hp_C_r16_lr2e-4_projF/train_log.json	72c19d8e13777b933f2c9908d6337aef2e010c980de5cdab6107650365ff42a1	result file
+models/facedyn/hp_D_r16_lr1e-4_projF/train_log.json	models/facedyn/hp_D_r16_lr1e-4_projF/train_log.json	3a9a185526a3543be5cce05d7dad5d16eacc547eaef0b51e3d81cf407f913deb	result file
+models/facedyn/hp_E_r16_lr1e-4_projT/train_log.json	models/facedyn/hp_E_r16_lr1e-4_projT/train_log.json	8e151cbd39bb5afdf3549ce79b69805b2aea20ccae488231a10fd575673cce0c	result file
+models/facedyn/hp_F_r64_lr5e-5_projF/train_log.json	models/facedyn/hp_F_r64_lr5e-5_projF/train_log.json	f024772bcc2ff38d502f2a40449653ed0e610c353bde8e75b9fa54822e94f2ae	result file
+models/facedyn/hp_G_r8_lr2e-4_projF_do10/train_log.json	models/facedyn/hp_G_r8_lr2e-4_projF_do10/train_log.json	3601be6a195ec50a1a0f94b1736f5e7739a03c1f16d8f3bd455957fd0b031d2d	result file
+models/facedyn/hp_H_r16_lr5e-5_projF_wd/train_log.json	models/facedyn/hp_H_r16_lr5e-5_projF_wd/train_log.json	75109612c34e8e4e9c4357ea4cadad64bf1442b8f0fd341a3bbe92b117c73e1b	result file
+models/facedyn/r1_rot0/train_log.json	models/facedyn/r1_rot0/train_log.json	54dd82b3e769843be6cbaf2cbe8696b7d692b8124928d941f2420c97892d9f07	result file
+models/facedyn/r1blank_f25_rot0/train_log.json	models/facedyn/r1blank_f25_rot0/train_log.json	bfc22a1a8ce646249d6dd5ab8b0ac55156819c482570e596289b2951483389ce	result file
+models/facedyn/r1blank_f50_rot0/train_log.json	models/facedyn/r1blank_f50_rot0/train_log.json	70ec10bd26f22d65a1971fa4f2bb6663a0103f302c8bc7d0df365203408a7282	result file
+models/facedyn/r1blank_noT_rot0/train_log.json	models/facedyn/r1blank_noT_rot0/train_log.json	7cbcc6c017f07b60488e71fc37dec254dbc85fa16f4ce114e813d04f46c6fcee	result file
+models/facedyn/r1blank_rot0/train_log.json	models/facedyn/r1blank_rot0/train_log.json	56a6e4013cf900550853eeb5d8b22f565577878578ea358f3a9f43d597951984	result file
+models/facedyn/r1blank_s43_rot0/train_log.json	models/facedyn/r1blank_s43_rot0/train_log.json	6e2e412569c5d97a6b705ecf49659a314a6b375cb46547863ea2f8fd5c90a4a0	result file
+models/facedyn/r1blank_s44_rot0/train_log.json	models/facedyn/r1blank_s44_rot0/train_log.json	c0e04c34c32624f4015c74c33adc145345a8a35858669603c3a15419396e930e	result file
+models/facedyn/r1g_f25_rot0/train_log.json	models/facedyn/r1g_f25_rot0/train_log.json	7bda37f803684bb48252993919a86a5f1c14bfa6f8a6875de3dc9f28810cb8ae	result file
+models/facedyn/r1g_f50_rot0/train_log.json	models/facedyn/r1g_f50_rot0/train_log.json	4445324239ab04202a46d3b437dab36f47cee26673b806b275a553f87b688286	result file
+models/facedyn/r1g_noT_rot0/train_log.json	models/facedyn/r1g_noT_rot0/train_log.json	988b83a41fbce4789e5994dc2b9c80633b24ad349acb1fcdadd919aae609c55c	result file
+models/facedyn/r1g_rot0/train_log.json	models/facedyn/r1g_rot0/train_log.json	587308e9c402b61293371999e9f93df6f566e22792bb6d07df41f4131b7ad9c3	result file
+models/facedyn/r1g_s43_rot0/train_log.json	models/facedyn/r1g_s43_rot0/train_log.json	60841c13989d4c255b02ab71e69e0ecc42e9272902f9b99f456ef05777b5aa7c	result file
+models/facedyn/r1g_s44_rot0/train_log.json	models/facedyn/r1g_s44_rot0/train_log.json	f7e3dbb7fc17688ea14a171bf481788e618a147218516962156b968948afa793	result file
+models/facedyn/r1oh_rot0/train_log.json	models/facedyn/r1oh_rot0/train_log.json	9821df6826c580683abed970b0c63aecfff463d5bac00a7dccc67cb8abc67fb0	result file
+models/facedyn/r1paper_rot0/train_log.json	models/facedyn/r1paper_rot0/train_log.json	4e5cd827736226cf3b9c4745388e25367606523a160c20ac15dbaae6f53214bf	result file
+models/facedyn/r2g_rot0/train_log.json	models/facedyn/r2g_rot0/train_log.json	0dc02612e256f06e940282439c4a223608216c102ed2336e34bac066a808bbf8	result file
+models/facedyn/r2g_s43_rot0/train_log.json	models/facedyn/r2g_s43_rot0/train_log.json	5cc01ea3069645b17d4e214467fcb557cc119dac3f66b0260b194a05458c76bf	result file
+models/facedyn/r2g_s44_rot0/train_log.json	models/facedyn/r2g_s44_rot0/train_log.json	4338552d23d6605adf29cf94e053434d32b1c77abfc2aa5be019b2f6870a83c4	result file
+models/facedyn/r3e_projT_rot0/train_log.json	models/facedyn/r3e_projT_rot0/train_log.json	8697e04b652f54fc5aeba282f7a53b23bbdfc0bd4ed8e329e055677c3cac5da9	result file
+models/facedyn/r3g_rot0/train_log.json	models/facedyn/r3g_rot0/train_log.json	f9b3cac8b8aa81e524364ca5d76c92a3607b0c78d1f14d79d397ed329c8d4483	result file
+models/facedyn/r3g_s43_rot0/train_log.json	models/facedyn/r3g_s43_rot0/train_log.json	6c728553bc42261327c99031577fa3d571189f71b45f5154db806393e4b27146	result file
+models/facedyn/r3g_s44_rot0/train_log.json	models/facedyn/r3g_s44_rot0/train_log.json	2c53b9b26666ab9a3e8d61c2a0dd2ef80c7653f61f86da36bb0f292c67ea62d0	result file
+models/facedyn/r4g_rot0/train_log.json	models/facedyn/r4g_rot0/train_log.json	cdbe5cce818d458421872c9324682b6767f2d926cd59aeea6333186f60cf2a67	result file
+models/facedyn/r5g_rot0/train_log.json	models/facedyn/r5g_rot0/train_log.json	6c9d249702b6a38a441f6f2e8af6910e4ad711462c325c16d46c11dc134e1001	result file
+models/facedyn/r6g_rot0/train_log.json	models/facedyn/r6g_rot0/train_log.json	bdcb1c564b0437354b681fd4c7d9bd91002d1cd20bc887c36eb4487b62e42338	result file
+models/facedyn/rface_rot0/train_log.json	models/facedyn/rface_rot0/train_log.json	810791c68cd668bcec1355080ba45f1e885a39a28a92fd22d0166190bfe462f6	result file
+paper/manuscript/plan/result_files.sha256	-	-	checksums of the shipped result files (read by the manuscript check)
+paper/manuscript/scripts/check_numbers.py	repo/ijcv-submission/scripts/check_numbers.py	4d3d7e4ca5aa06ed209533281ceb9f4f163cad262dae5110dea8215390b8490f	paper-end script as run; folder of the generator outputs: draft_v2.4 -> generated; the 52-page draft is no longer read; number files read with full values; identifiers of all qualitative moments read
+paper/manuscript/scripts/extra_summaries.py	repo/ijcv-submission/scripts/extra_summaries.py	ae7ebc36c7775a6b570015cfbe50378b4a6f3ebfe46155bf4d5f4ce2e633b2f6	paper-end script as run
+paper/manuscript/scripts/fonts/GUST-FONT-LICENSE.txt	repo/ijcv-submission/scripts/fonts/GUST-FONT-LICENSE.txt	2bd69affc3da00715116f713f57eab9707e96daf3562ad0215987b15b9c16f73	font used by the figures
+paper/manuscript/scripts/fonts/SourceSansPro-Bold.otf	repo/ijcv-submission/scripts/fonts/SourceSansPro-Bold.otf	daccddbe3dd60fe10f6e8a785eda187925da6b611141024dffa43626998dfc7c	font used by the figures
+paper/manuscript/scripts/fonts/SourceSansPro-Regular.otf	repo/ijcv-submission/scripts/fonts/SourceSansPro-Regular.otf	7134d229b15cdd0827376d8a24f6f531f616eb1b3fecd16e1cf8a86d0bf6bc51	font used by the figures
+paper/manuscript/scripts/fonts/SourceSansPro-RegularIt.otf	repo/ijcv-submission/scripts/fonts/SourceSansPro-RegularIt.otf	d38e0d70cd4f4aa072457c5ae647b987f10c3cea34bff581ee358a7c2a526053	font used by the figures
+paper/manuscript/scripts/fonts/SourceSansPro-Semibold.otf	repo/ijcv-submission/scripts/fonts/SourceSansPro-Semibold.otf	aa53ed4fc17334a0c2ee8412c1e4e728bfb732a96b119164f7354343dad8f2f2	font used by the figures
+paper/manuscript/scripts/fonts/texgyreheros-bold.otf	repo/ijcv-submission/scripts/fonts/texgyreheros-bold.otf	b170162835f4efc288886dd4231406dc47e19b614cf4416836635599d44a7d60	font used by the figures
+paper/manuscript/scripts/fonts/texgyreheros-italic.otf	repo/ijcv-submission/scripts/fonts/texgyreheros-italic.otf	6473df7fa107b3fb4be38973710afe22b0640c2ac076d5337cf126bed9aa108c	font used by the figures
+paper/manuscript/scripts/fonts/texgyreheros-regular.otf	repo/ijcv-submission/scripts/fonts/texgyreheros-regular.otf	6ae1a09d5a940367b7aaaa91ee8bd8a2c333bfe193e7096e23f931357d62081f	font used by the figures
+paper/manuscript/scripts/make_ablation_tables.py	repo/ijcv-submission/scripts/make_ablation_tables.py	122ac9cd2b5db4cddf2b3a4dd639ce74f0bc922759bb48fdfe8524699d5e7060	paper-end script as run
+paper/manuscript/scripts/make_contrast_table.py	repo/ijcv-submission/scripts/make_contrast_table.py	641b88de2a78734a66d7a047e348e9e33ce2e2c5ab526d267427f692bb182a43	paper-end script as run
+paper/manuscript/scripts/make_data_stats.py	repo/ijcv-submission/scripts/make_data_stats.py	2413486df73e3c84513725db4c05f7a9ffcd8ed3983fbf7b7e66515453a0a3a7	paper-end script as run
+paper/manuscript/scripts/make_figures.py	repo/ijcv-submission/scripts/make_figures.py	f8956f44fa3cde58ae92c874a20397cfec4217f62eed8a3136c1137f8c7294ee	paper-end script as run
+paper/manuscript/scripts/make_prompt_table.py	repo/ijcv-submission/scripts/make_prompt_table.py	f2c965e47fb15ad92c85f75b6dc2dbb7d3006ba5dceb382afce5ae0058db6998	paper-end script as run
+paper/manuscript/scripts/make_qual_success.py	repo/ijcv-submission/scripts/make_qual_success.py	884356a1d1d94d6570538f006d27786f26359013aa4c3e2213e446e85cc7d561	paper-end script as run
+paper/manuscript/scripts/make_seed_numbers.py	repo/ijcv-submission/scripts/make_seed_numbers.py	ce5422979cf3079c28b6a8bd6f532a4998927cc3cb6fb321b92720a761fdbb85	paper-end script as run
+paper/manuscript/scripts/make_sub_tables.py	repo/ijcv-submission/scripts/make_sub_tables.py	72d2f4a2ea0778726724b64dcd3a754cf48d6157176ac6730bac0b27df8e57b7	paper-end script as run
+paper/manuscript/scripts/style_tables.py	repo/ijcv-submission/scripts/style_tables.py	25f44f323f4797603b86186a86d6632a0ff022fa307f187033afd65327c182b7	paper-end script as run; folder of the generator outputs: draft_v2.4 -> generated
+paper/manuscript/tex/figures/Fig3_data.json	repo/ijcv-submission/tex/figures/Fig3_data.json	760eb1b4bc6c4c4266cb5a7df62528f9552bb68c272b4c8d1249e87b645b6899	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig3_results_overview.pdf	repo/ijcv-submission/tex/figures/Fig3_results_overview.pdf	56538b11aeb18c5f31141f4676f62108a4ef1a432202b1f66ce42b68b90d7f0c	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig4_data.json	repo/ijcv-submission/tex/figures/Fig4_data.json	339a462183730271e6d117c469f7b567a2a3287fbba076945c6dee515e0399db	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_data.pdf	repo/ijcv-submission/tex/figures/Fig_data.pdf	2053be876e08b6a4c9b61497a83f38b1e677eeea0670c126fa31ea9b16f7c66d	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_data_data.json	repo/ijcv-submission/tex/figures/Fig_data_data.json	6ffc1a648734b7326d25e89352b1ff34109c9a3a4f23c4fddc5ab1ab80da3887	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_face_inputs.pdf	repo/ijcv-submission/tex/figures/Fig_face_inputs.pdf	40a55be3ffbe890714c3e5d3b093b8daf0a13c6899e98ef0d085c9a114dfc210	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_face_inputs_data.json	repo/ijcv-submission/tex/figures/Fig_face_inputs_data.json	a22018737e98b3a83eb439a3832ee029337d956aebf4282b7cc7c7e3871d7a52	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_replacements.pdf	repo/ijcv-submission/tex/figures/Fig_replacements.pdf	d390b79ccb34f70e4d9efd9c16ef5744b3870b8b996b09919cabdcfe55c70978	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_replacements_data.json	repo/ijcv-submission/tex/figures/Fig_replacements_data.json	b5fc0f6c34ba698ca6c3e57620c12eee73593c01975b6147875a0e10436e50bf	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_transcript.pdf	repo/ijcv-submission/tex/figures/Fig_transcript.pdf	0baab43c733f623dba7516768a926f76f4732934d85d5547127e4eb9a1be5d06	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/figures/Fig_transcript_data.json	repo/ijcv-submission/tex/figures/Fig_transcript_data.json	52a0ac6fdc6e0e62893dcbce56232a9409be68da572c8459b7958b7b40fbe1dd	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/numbers.tex	repo/ijcv-submission/tex/numbers.tex	00510ee7d0b7f8125556a70cc9e4803aef0762715e98bcdcf98c3ec7faa69c61	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/numbers_data.tex	repo/ijcv-submission/tex/numbers_data.tex	44df70006359d3a17769c6f31232b572f4435b7e5beea927294d84c000c1a794	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/numbers_extra.tex	repo/ijcv-submission/tex/numbers_extra.tex	31401751eec425fa80999f3e12c6155979bcd974f3813916c9cffb65f9a569cc	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/numbers_ginterv.tex	repo/ijcv-submission/tex/numbers_ginterv.tex	9ca091ca5b2fce98b573d302b96a5cc975290a411c5b0d6a5a170d43af20bae1	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/numbers_qual.tex	repo/ijcv-submission/tex/numbers_qual.tex	f9ba165bfbe9688ad657f7a2a18cc797c9795a502462e50bb868b00080f53ae5	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/numbers_review2.tex	repo/ijcv-submission/tex/numbers_review2.tex	fadbd609cd01fbc355890a1d3cc6f6fbf39004b6199d95939d896ded78913467	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/numbers_seeds.tex	repo/ijcv-submission/tex/numbers_seeds.tex	876d810de6b6abf795af84153ae1902b0eaa467220ec561e71c1ba57a9110fb7	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/app_prompts.tex	repo/ijcv-submission/tex/tables/app_prompts.tex	c8f3fcac899befacfb993615361e44d238342721c8fd1b514cdb042188e2d676	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/app_prompts_or.tex	repo/ijcv-submission/tex/tables/app_prompts_or.tex	7a2092da04439a5f399ff51f6092c3a03739a91b60107c18c63aadec56b9ed5c	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/data_rare_cues.tex	repo/ijcv-submission/tex/tables/data_rare_cues.tex	6751b810b9c1ea6dc85e9799f1e74c771e5573a14a0cf20fbe4f4dc08f23469f	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/data_stats.tex	repo/ijcv-submission/tex/tables/data_stats.tex	44eebc18eaa37c40b4dd66f1c8a6c6f567b691463a1c70760ba1ba2bd5a353a2	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_ablation.tex	repo/ijcv-submission/tex/tables/fd_ablation.tex	2c757cfb780f9ae0dcb5a997c8d0d24a01dd5765401cfc37f46d4165abd839e1	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_backbone.tex	repo/ijcv-submission/tex/tables/fd_backbone.tex	23cce0a5ba94c9401b8bb44780e8a02ca4a6674db446c474c56822e4ed31e2ae	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_backbone_shaded.tex	repo/ijcv-submission/tex/tables/fd_backbone_shaded.tex	ad607835fc78b43d803f7a579b01a8ce3627350fb65b70deae92344c7579ca37	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_bench.tex	repo/ijcv-submission/tex/tables/fd_bench.tex	9f8de24a7eba77c10a027f2413cd97573821985d1c0321631bcf912a84105f7f	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_bench_short.tex	repo/ijcv-submission/tex/tables/fd_bench_short.tex	10274cf638845b981b6e349ec226f0d14618772724d3d1c0dd775d97e3073c2e	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_bench_short_shaded.tex	repo/ijcv-submission/tex/tables/fd_bench_short_shaded.tex	8ea4819675ca533a8a9c33aa4ac273da8b2b894aade2d0a136e1795fc4b371ae	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_contrasts.tex	repo/ijcv-submission/tex/tables/fd_contrasts.tex	9acdd5d7bab28b3d014b4590e237f8403cd4ee9e0a3af0ff4f4360c78ce43a58	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_contrasts_b.tex	repo/ijcv-submission/tex/tables/fd_contrasts_b.tex	4ed0494849e38b2ef3d3d62fef8f37258d2c65e5aff54f887e103dd030b43eb4	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_contrasts_face.tex	repo/ijcv-submission/tex/tables/fd_contrasts_face.tex	8ae2e44e7ef893ff2d6b100acd64a4d783878eee1403f995cf1f8f9f393003c3	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_interv.tex	repo/ijcv-submission/tex/tables/fd_interv.tex	753d326f3ec12cfd6af89265f4a33374e9312656d22f026a00bb41bebd77d90f	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_interv_both.tex	repo/ijcv-submission/tex/tables/fd_interv_both.tex	a3c19dba27485a2a4f7b79d99b91e3fda12d382e6e6d3afba75566056d03120b	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_interv_seeds.tex	repo/ijcv-submission/tex/tables/fd_interv_seeds.tex	58ff4e5aa182766c6ae5a98f5a3afc489194144d68867cd00513193dd7defed2	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_main.tex	repo/ijcv-submission/tex/tables/fd_main.tex	ef4e29d9a6eb14b7c51f70d98705f707365d8f27c91959e73275679c085bf74c	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_main_shaded.tex	repo/ijcv-submission/tex/tables/fd_main_shaded.tex	33cdfa07f0859b1162ee6f6e753b11aae40b80170b477d38f855b4141b535104	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_qual_idlist.tex	repo/ijcv-submission/tex/tables/fd_qual_idlist.tex	e6fa9aef1864defc8b8dd3b994e2dc8ecb398d6ec1642df497089ccf618c776f	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_qual_ids.json	repo/ijcv-submission/tex/tables/fd_qual_ids.json	5c3a616453132c11c6b64e6e021c9050840f5f627118f9d6aae98bc3906614f5	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_qual_success_id.tex	repo/ijcv-submission/tex/tables/fd_qual_success_id.tex	4d2c1a4d959522bd89df2b898a968941301f104f0259cfc71967f90412997418	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_regions.tex	repo/ijcv-submission/tex/tables/fd_regions.tex	59bfd8932e95c47b9e9d43795b8fbf91ea98436c90f55a540d4d94c827c323aa	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_size.tex	repo/ijcv-submission/tex/tables/fd_size.tex	0db4e7a50eab8c200b51c8063b54e46eb8bc0817d9ecdd933f84d89cb23886bb	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/fd_transcript.tex	repo/ijcv-submission/tex/tables/fd_transcript.tex	be56207c13831127a88c187dbae1b9bd59b2f1a81e409d286011c06424abb146	generated file of the paper as submitted (numbers, table or figure)
+paper/manuscript/tex/tables/prompt_box.tex	repo/ijcv-submission/tex/tables/prompt_box.tex	e1807cec70056d1f69a55f3f0ff9d04794f998633c94db31bba4a286fc382aa4	generated file of the paper as submitted (numbers, table or figure)
+pins/dataset.md	-	-	written for the release
+pins/licences_and_access.md	-	-	written for the release
+pins/model_files.sha256	-	-	written for the release
+pins/models.tsv	-	-	written for the release
+pins/omnihead.md	-	-	written for the release
+pins/patches/README.txt	-	-	written for the release
+pins/patches/botsort_custom_yaml.patch	-	-	written for the release
+pins/patches/videollama2_encoder.patch	-	-	written for the release
+pins/seeds.md	-	-	written for the release
+pins/third_party.md	-	-	written for the release
+pipeline/manifests/audit_report.json	pipeline/manifests/audit_report.json	dd47d884419f70896d73dc69906c9d5872dbbb67ea123623f84783a95878d1a9	result file
+pipeline/manifests/cand_2afc_report.json	pipeline/manifests/cand_2afc_report.json	d1a97340b19beb410afed2eecc7d412929dcdc4067e30ffd27e0d3e709b74519	result file
+pipeline/manifests/facedyn_split_report.json	pipeline/manifests/facedyn_split_report.json	378a7cbdc2298e81976b725843cf965e0ba2447c245ec5c01033f79f1f2f61ae	result file
+pipeline/manifests/moment_table_report.json	pipeline/manifests/moment_table_report.json	d5138755126de59d90b9f9d0e9c621a0b780685663aa64df664392ffabea384f	result file
+pipeline/manifests/paper_aggregates.json	-	-	values of the author's run for the keys that need the prepared dataset (build/restrict.py)
+pipeline/manifests/partition_report.json	pipeline/manifests/partition_report.json	26da4aff535f1caef5a0564b707ddbafd83abc48e98a836f4cce015875ebf57b	result file
+pipeline/paper/as_run/make_numbers.py	pipeline/paper/make_numbers.py	c9af38f0b31516d7ac8433e03eb5a16ce0d70c13e55841673ad2a845bd87933b	path -> ROOT (2 occurrences, 5 lines differ)
+pipeline/paper/as_run/make_tables.py	pipeline/paper/make_tables.py	7c4c12256967f7178b5d365525e0eea5fe82b3ac5c786092b3eb2b5b4eb505d5	path -> ROOT (1 occurrences, 3 lines differ)
+pipeline/paper/as_run/update_results.sh	pipeline/paper/update_results.sh	3e385b193fa8eae80654a4e7b4fbbfbbb04d33d6a22ef8e932cb3d2979b51407	the record of the scoring commands (two batch jobs); project path -> $SI_ROOT
+pipeline/paper/make_figures_fd.py	pipeline/paper/make_figures_fd.py	e57d679b5aadc4a2fe7bccf5aa08a851de2ca2b90fc269f1cc887871a3172291	path -> ROOT (1 occurrences, 3 lines differ)
+pipeline/paper/make_numbers.py	pipeline/paper/make_numbers.py	c9af38f0b31516d7ac8433e03eb5a16ce0d70c13e55841673ad2a845bd87933b	cut down by deletion of top-level statements (build/restrict.py; report in pins/make_numbers.py.cut.json); path -> ROOT
+pipeline/paper/make_tables.py	pipeline/paper/make_tables.py	7c4c12256967f7178b5d365525e0eea5fe82b3ac5c786092b3eb2b5b4eb505d5	cut down by deletion of top-level statements (build/restrict.py; report in pins/make_tables.py.cut.json); path -> ROOT
+pipeline/results/omni/e1_test/analysis_panel500.json	pipeline/results/omni/e1_test/analysis_panel500.json	ef0574e699f1c4bde5919ec32ac7a3baaea62a9d804e05696d76a6da28450220	result file
+pipeline/results/omni/e1_test/analysis_test.json	pipeline/results/omni/e1_test/analysis_test.json	8e4aa40617022850deb739bdd388618a3ac113dc7ce77868171da651fe75566e	result file
+pipeline/results/vl2/base_const_eval/gen_cues.parquet	pipeline/results/vl2/base_const_eval/gen_cues.parquet	6ee5c49629507d9724b082841ff9cd006b8ea85a5c24e74eb780ad5fd1be8f50	result file
+pipeline/results/vl2/base_const_eval/judge.parquet	pipeline/results/vl2/base_const_eval/judge.parquet	0ea5d49fac9768d1c825daff23e20a932e22b8c3522cbf79af46ea027c05334e	result file
+pipeline/results/vl2/base_const_eval/reader.csv	pipeline/results/vl2/base_const_eval/reader.csv	1febafa23777a2475930d13f676e0fabbf9616d248ad0f9836879cda18a5cd8d	result file
+pipeline/results/vl2/base_retr_eval/gen_cues.parquet	pipeline/results/vl2/base_retr_eval/gen_cues.parquet	2a4e17a1ab811018a6ca83275623e6445895ad218b9cd2af165972e231df5865	result file
+pipeline/results/vl2/base_retr_eval/judge.parquet	pipeline/results/vl2/base_retr_eval/judge.parquet	d6afa0be4a25e4487650c876cc5b44be5381e69f19993814233372b38c15a9d3	result file
+pipeline/results/vl2/base_retr_eval/reader.csv	pipeline/results/vl2/base_retr_eval/reader.csv	f0368d1a66e0918717e34a4e60311d312f75d6da70e9ec8b2fb15e9300079720	result file
+pipeline/results/vl2/bench_gemma_eval/gen_cues.parquet	pipeline/results/vl2/bench_gemma_eval/gen_cues.parquet	5d6ba518a20779072ff9852c9f28ccd2ef5d8ad66d8390c9804b7bdafa6e0b8a	result file
+pipeline/results/vl2/bench_gemma_eval/judge.parquet	pipeline/results/vl2/bench_gemma_eval/judge.parquet	e4f7200c101c2a9fbba4bd57d8f405059ff79b242a57115761f888a22394f7e7	result file
+pipeline/results/vl2/bench_gemma_eval/reader.csv	pipeline/results/vl2/bench_gemma_eval/reader.csv	ac8327bddd8607688a5180cf3100de4e4b8e641d56026611efd6ddc0312ec573	result file
+pipeline/results/vl2/bench_ming_eval/gen_cues.parquet	pipeline/results/vl2/bench_ming_eval/gen_cues.parquet	4f0b81688a041d1a5c5d2483d2885ec37c03a4ce19b7b90798679910b9a5b66f	result file
+pipeline/results/vl2/bench_ming_eval/judge.parquet	pipeline/results/vl2/bench_ming_eval/judge.parquet	312a0a1cea40c90090dc8f6fe3aa6a03daa45b4114323ad05b555977a8526411	result file
+pipeline/results/vl2/bench_ming_eval/reader.csv	pipeline/results/vl2/bench_ming_eval/reader.csv	b658911ac7c03a18e9de32e28b160048e80b2293dcb5312b457dd65923707fc3	result file
+pipeline/results/vl2/bench_nemo_eval/gen_cues.parquet	pipeline/results/vl2/bench_nemo_eval/gen_cues.parquet	c519e8aad0e04e23b64538388b7d2584275f9b1461cb07cb18c7525603523c9a	result file
+pipeline/results/vl2/bench_nemo_eval/judge.parquet	pipeline/results/vl2/bench_nemo_eval/judge.parquet	de4f26a88f96a7509d8b8fab8a8ad393aa518243abce019ace97e96e8820b1af	result file
+pipeline/results/vl2/bench_nemo_eval/reader.csv	pipeline/results/vl2/bench_nemo_eval/reader.csv	e080cac41c05f8f0aca74ed260386bf077194c3e41ea0b418a484631752d5593	result file
+pipeline/results/vl2/bench_omni_eval/gen_cues.parquet	pipeline/results/vl2/bench_omni_eval/gen_cues.parquet	7d2e1502883cf1a4486868f2470d25a9c399a9e7a7725b230b1116d727b0f101	result file
+pipeline/results/vl2/bench_omni_eval/judge.parquet	pipeline/results/vl2/bench_omni_eval/judge.parquet	772c9ecd66460882ab147912bb3087d52689d87d0e5bedf0b5a5f1565e8bd543	result file
+pipeline/results/vl2/bench_omni_eval/judge_q32.parquet	pipeline/results/vl2/bench_omni_eval/judge_q32.parquet	488b992e32c0d86c517a7c0f1d92660c1219f403989c08d4978e3c16c834e2ef	result file
+pipeline/results/vl2/bench_omni_eval/reader.csv	pipeline/results/vl2/bench_omni_eval/reader.csv	de16db8b9d50a7ff386372e031bec8ccbfc8645a75998974977b8e8f7a899200	result file
+pipeline/results/vl2/bench_vl32_eval/gen_cues.parquet	pipeline/results/vl2/bench_vl32_eval/gen_cues.parquet	c594abe33df8a46fad7932359ff2852ccfcadcd8873bf5468e0782cf8446abb9	result file
+pipeline/results/vl2/bench_vl32_eval/gen_cues_granite.parquet	pipeline/results/vl2/bench_vl32_eval/gen_cues_granite.parquet	26124c80f373ddeeae6fbba55eac49519b3d3695d2d44f10df01453a38f4ef68	result file
+pipeline/results/vl2/bench_vl32_eval/judge.parquet	pipeline/results/vl2/bench_vl32_eval/judge.parquet	8e8f4f1a9397c87a2bd56792e4551aabcc92dc1ab8622a237e8e97f1e5d3675c	result file
+pipeline/results/vl2/bench_vl32_eval/reader.csv	pipeline/results/vl2/bench_vl32_eval/reader.csv	38eac66714d171795009c75d6500731a18881e28d47c87befd89209dc0681430	result file
+pipeline/results/vl2/bench_vl3_eval/gen_cues.parquet	pipeline/results/vl2/bench_vl3_eval/gen_cues.parquet	ded4db85065515a6faedad5c985c9caf0bdd1bf88f8212f0b9de48629ab7be83	result file
+pipeline/results/vl2/bench_vl3_eval/judge.parquet	pipeline/results/vl2/bench_vl3_eval/judge.parquet	62ac7b663cc82562e5aa6f461bb5334c1222f36b08ecd47c07016d775045694d	result file
+pipeline/results/vl2/bench_vl3_eval/reader.csv	pipeline/results/vl2/bench_vl3_eval/reader.csv	ba5962de4c51e3426208bb57009f8b662cecc3240bb57867679a435e15ff0c1c	result file
+pipeline/results/vl2/bench_vl_eval/gen_cues.parquet	pipeline/results/vl2/bench_vl_eval/gen_cues.parquet	da8def209dcf6d1689465ccdf92ec3db7e96d1e636edaa3ec08172ff94c78892	result file
+pipeline/results/vl2/bench_vl_eval/gen_cues_granite.parquet	pipeline/results/vl2/bench_vl_eval/gen_cues_granite.parquet	7be133734967aefcc23cee4dcb4a457a5469ea073f87a3a784d4ff758e5a6689	result file
+pipeline/results/vl2/bench_vl_eval/judge.parquet	pipeline/results/vl2/bench_vl_eval/judge.parquet	3d3fec42cb213e3f067faf77b00ab205aee1b5f6ed62b11a3e2cec205850559c	result file
+pipeline/results/vl2/bench_vl_eval/judge_q32.parquet	pipeline/results/vl2/bench_vl_eval/judge_q32.parquet	491b9e75be99ea8c541062162ec5c4135da74bb783f96597688bb7d1543f6cda	result file
+pipeline/results/vl2/bench_vl_eval/reader.csv	pipeline/results/vl2/bench_vl_eval/reader.csv	65e97242961db4846acb1917004e52142d86ceff8a31b21cba5a7d8c18adf6b8	result file
+pipeline/results/vl2/cue_extras_rot0.json	pipeline/results/vl2/cue_extras_rot0.json	faf62dd88b6273822a652479d7e8863c9153bbcd1d05d1182657d716064ab3b5	result file
+pipeline/results/vl2/extras_rot0.json	pipeline/results/vl2/extras_rot0.json	56cec7a6106ac6c91e1f90dbeef6b1ed8e10569728264d9f174e2687253519d1	result file
+pipeline/results/vl2/g31base_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31base_rot0_eval/gen_cues.parquet	eb316c1436719a3cf8c1829dacd594b94f5964af1c7be0b84c460692905fa76f	result file
+pipeline/results/vl2/g31base_rot0_eval/judge.parquet	pipeline/results/vl2/g31base_rot0_eval/judge.parquet	35e68e551f53d7454d98cc7a05901e91e2fbd03654012fb04e4691114b219d6d	result file
+pipeline/results/vl2/g31base_rot0_eval/letter.csv	pipeline/results/vl2/g31base_rot0_eval/letter.csv	98220074b8dfa53b6b2b70b41c9852a56d50a75d61f78ef1cff47ffc8b40d1d1	result file
+pipeline/results/vl2/g31base_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31base_rot0_eval/letter_ans.csv	7114accdf00e6d038efa0622fb9d889d6be0f3d95bc2a62199a13d2c743fbc0a	result file
+pipeline/results/vl2/g31base_rot0_eval/lik.csv	pipeline/results/vl2/g31base_rot0_eval/lik.csv	5fde32d40e12e7d94cc36eeaeb94196645334a6f0d826df3f82871f33822da31	result file
+pipeline/results/vl2/g31base_rot0_eval/reader.csv	pipeline/results/vl2/g31base_rot0_eval/reader.csv	cc2835905893a6d3725d6b06d14f733c9f4d9f37efe1fb2c5d74f0e3cef7e41a	result file
+pipeline/results/vl2/g31baseblank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31baseblank_rot0_eval/gen_cues.parquet	ea1a4ab86c2d2546671de05200d914c33a34278beb77ab1c15bcbc9c4c0cc5bf	result file
+pipeline/results/vl2/g31baseblank_rot0_eval/judge.parquet	pipeline/results/vl2/g31baseblank_rot0_eval/judge.parquet	c03f70708534a7f53704d72b2ffb965247376aaca5f5aaa403929cfcf8ae7c19	result file
+pipeline/results/vl2/g31baseblank_rot0_eval/letter.csv	pipeline/results/vl2/g31baseblank_rot0_eval/letter.csv	52e4866eacbcb8a65461ea4485175bcd7192d36f3cbce48def6eb33e6d8718f5	result file
+pipeline/results/vl2/g31baseblank_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31baseblank_rot0_eval/letter_ans.csv	57f918db39cfbbdcc4a3bd1dfec99f61906db25badacaf520cf2eac67bc9be51	result file
+pipeline/results/vl2/g31baseblank_rot0_eval/lik.csv	pipeline/results/vl2/g31baseblank_rot0_eval/lik.csv	fc647dce9b89df50a0ca4612a0ed5e6d804b4aaecf96ea6ee5a4a6c86311842a	result file
+pipeline/results/vl2/g31baseblank_rot0_eval/reader.csv	pipeline/results/vl2/g31baseblank_rot0_eval/reader.csv	622bce76ad205ceb49c413cf73b0d3ce5bede8fa2e632766e45aee442fa97b6f	result file
+pipeline/results/vl2/g31blank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31blank_rot0_eval/gen_cues.parquet	a65247b55a9441a9deb3e5998441d516fbb95d31cf7939cb38ad78f64f334049	result file
+pipeline/results/vl2/g31blank_rot0_eval/judge.parquet	pipeline/results/vl2/g31blank_rot0_eval/judge.parquet	b6d44e5e0c42b4f46cce818007d8065a038c428a366b5bb69c4b006041cd2f5e	result file
+pipeline/results/vl2/g31blank_rot0_eval/letter.csv	pipeline/results/vl2/g31blank_rot0_eval/letter.csv	764c0e112f2e8de31f23afcb42b9f53e8131ee3e7df2d8141de0f07fc9022549	result file
+pipeline/results/vl2/g31blank_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31blank_rot0_eval/letter_ans.csv	212fd9ae367258b87d6c74a1d851d92a4b8e65ef191aac4a0357ccd3ceaffa98	result file
+pipeline/results/vl2/g31blank_rot0_eval/lik.csv	pipeline/results/vl2/g31blank_rot0_eval/lik.csv	660c9bdf18e53d1ee920cd617f0687e1d6f871e1927af030ae2e8e0df086467b	result file
+pipeline/results/vl2/g31blank_rot0_eval/reader.csv	pipeline/results/vl2/g31blank_rot0_eval/reader.csv	d4aee2845ec1e5f190d9064db8a00f8cfc4cff0290be0bfe7d73ad98d57c4143	result file
+pipeline/results/vl2/g31blank_s43_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31blank_s43_rot0_eval/gen_cues.parquet	2fbb90d821650d73a9a63554dd731815bc120a9745a84044de3d311cd8f6bfac	result file
+pipeline/results/vl2/g31blank_s43_rot0_eval/judge.parquet	pipeline/results/vl2/g31blank_s43_rot0_eval/judge.parquet	be160f0885e69366ad5296b38bf611400f3f06e0a48df1086c6e75fbd6844cf8	result file
+pipeline/results/vl2/g31blank_s43_rot0_eval/letter.csv	pipeline/results/vl2/g31blank_s43_rot0_eval/letter.csv	91cabadf308e96a895c88067475a64c2b00fabab7e6d2067ec8f0185a85082f8	result file
+pipeline/results/vl2/g31blank_s43_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31blank_s43_rot0_eval/letter_ans.csv	e6edf46cd02c37f3eea02bd515030b02560a90c78f601e3b76f4795480981017	result file
+pipeline/results/vl2/g31blank_s43_rot0_eval/lik.csv	pipeline/results/vl2/g31blank_s43_rot0_eval/lik.csv	0bb040a95a28e40ca153d62240e5a8811b256dc352b65ae2af9a58ce9b0a041e	result file
+pipeline/results/vl2/g31blank_s43_rot0_eval/reader.csv	pipeline/results/vl2/g31blank_s43_rot0_eval/reader.csv	59c46325e65c61b68c6f06199995aa98a6d67ba6680dfc56f296d5995e44712c	result file
+pipeline/results/vl2/g31blank_s44_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31blank_s44_rot0_eval/gen_cues.parquet	58fca1741880b834f666a59e7fd348615ae20d2f868cf0b8a25d33593e2dbbdb	result file
+pipeline/results/vl2/g31blank_s44_rot0_eval/judge.parquet	pipeline/results/vl2/g31blank_s44_rot0_eval/judge.parquet	33e35f3bf7447f85748a36ccfa4ad87033e4918775be3ae0c6fe4aa12d2d4961	result file
+pipeline/results/vl2/g31blank_s44_rot0_eval/letter.csv	pipeline/results/vl2/g31blank_s44_rot0_eval/letter.csv	51c1b8778237920450b07e64097229961482cde44b0edc132fad97adba50cd55	result file
+pipeline/results/vl2/g31blank_s44_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31blank_s44_rot0_eval/letter_ans.csv	bb235f53a19e25628b70256e00aab4ebb627a3cfe88ac2752885a7c57673931b	result file
+pipeline/results/vl2/g31blank_s44_rot0_eval/lik.csv	pipeline/results/vl2/g31blank_s44_rot0_eval/lik.csv	fb88623295283f35c9b483936cdfa3cdf6ae74d399b85fe94b7cf8b80c57e4d2	result file
+pipeline/results/vl2/g31blank_s44_rot0_eval/reader.csv	pipeline/results/vl2/g31blank_s44_rot0_eval/reader.csv	6b0d4dea9500bc72c4bfbe76b544f5545585010f762d8ad61f95bc1f0069da3b	result file
+pipeline/results/vl2/g31body_bodyblank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_bodyblank_rot0_eval/gen_cues.parquet	17de4f06d1b1ff28a0dbd08677c4df95cf43dfb1da5e7e8e3b6331bc2cfaa18a	result file
+pipeline/results/vl2/g31body_bodyblank_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_bodyblank_rot0_eval/judge.parquet	03ad4db7d7ac344eb1829529ab504648cda0eb6ad6b1ec785fec1aed737888e9	result file
+pipeline/results/vl2/g31body_bodyblank_rot0_eval/letter.csv	pipeline/results/vl2/g31body_bodyblank_rot0_eval/letter.csv	829a9246d416eaf206b1874129ef253912a08aa0c255e1fde9a977b7cc9d8f00	result file
+pipeline/results/vl2/g31body_bodyblank_rot0_eval/lik.csv	pipeline/results/vl2/g31body_bodyblank_rot0_eval/lik.csv	b48ed6645bb623dad8ad84507c9968644d3262f7194b28500fb6a96c34ff2547	result file
+pipeline/results/vl2/g31body_bodyblank_rot0_eval/reader.csv	pipeline/results/vl2/g31body_bodyblank_rot0_eval/reader.csv	0cd1f6e08c032ba35d4e40fb215c2632ff885754d5df1fef2929159c72f56ce5	result file
+pipeline/results/vl2/g31body_bodyblank_rot0_eval/replacement_map.csv	pipeline/results/vl2/g31body_bodyblank_rot0_eval/replacement_map.csv	b4b62970c41025a64f24772a1d07fdc9169c649848c1a95ef66a0920673fc60e	result file
+pipeline/results/vl2/g31body_bodyperson_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_bodyperson_rot0_eval/gen_cues.parquet	cf9f1a73507d81294064c022952420fde2de1411a4c2cae0987e0c157fdf230f	result file
+pipeline/results/vl2/g31body_bodyperson_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_bodyperson_rot0_eval/judge.parquet	02401590e68896e274218e354f0f08aec7aeaf95336ecf2307d48bc9fc2d1359	result file
+pipeline/results/vl2/g31body_bodyperson_rot0_eval/letter.csv	pipeline/results/vl2/g31body_bodyperson_rot0_eval/letter.csv	d9d7a0a746e2279c64617b880a9724fd4a0ca17defe1b82152bf9a03117a61c3	result file
+pipeline/results/vl2/g31body_bodyperson_rot0_eval/lik.csv	pipeline/results/vl2/g31body_bodyperson_rot0_eval/lik.csv	d3e0bbc6ecce1152b819d9a786cf5fd98bf623be7d0e8f8b76779db4885dc500	result file
+pipeline/results/vl2/g31body_bodyperson_rot0_eval/reader.csv	pipeline/results/vl2/g31body_bodyperson_rot0_eval/reader.csv	fe9c1b246537d26f1bf6a0c28a59d2a717271fa4fbad3d03dcef49ed5ac187e3	result file
+pipeline/results/vl2/g31body_bodyperson_rot0_eval/replacement_map.csv	pipeline/results/vl2/g31body_bodyperson_rot0_eval/replacement_map.csv	b4b62970c41025a64f24772a1d07fdc9169c649848c1a95ef66a0920673fc60e	result file
+pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/gen_cues.parquet	b4028606a44e2901a5cb0629d223a54c9a3fdabc4bff5bc20540b6c4f87106d5	result file
+pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/judge.parquet	d0061756b31a8f2794533d540a05012f36f04a18d3183ae4373fadd0421a4883	result file
+pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/letter.csv	pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/letter.csv	4a282750171033f10f13c964ae7a123dee60d86342d4e410fd0cae2f61a0a9a5	result file
+pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/lik.csv	pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/lik.csv	bbe89f36ed661f13682892bb47b23983e62cd63be2b4784d939f4200dbddd7b4	result file
+pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/reader.csv	pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/reader.csv	3eb6fd55531418777cc7a5c7d6687bb76dd1db9ba46d78f275cadbdc0cf2bc24	result file
+pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/replacement_map.csv	pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/replacement_map.csv	b4b62970c41025a64f24772a1d07fdc9169c649848c1a95ef66a0920673fc60e	result file
+pipeline/results/vl2/g31body_bodystatic_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_bodystatic_rot0_eval/gen_cues.parquet	3cbfe583633a0cd0e7a72203ef3dcaf7fafe67d21111dcaf42b05ab1d4b8b034	result file
+pipeline/results/vl2/g31body_bodystatic_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_bodystatic_rot0_eval/judge.parquet	e397c5b552bf60a953fe790b1fb87b72107015a665d2529efa94327e7344d1d0	result file
+pipeline/results/vl2/g31body_bodystatic_rot0_eval/letter.csv	pipeline/results/vl2/g31body_bodystatic_rot0_eval/letter.csv	860e4f37cd6cf2786176623d520bb59cfea180bf0b2b6b699ef486b1f8bf8340	result file
+pipeline/results/vl2/g31body_bodystatic_rot0_eval/lik.csv	pipeline/results/vl2/g31body_bodystatic_rot0_eval/lik.csv	e6098cf45a80356487ea31ba58403d1349a0ad77c6dad223d2bb4b08f237aaf3	result file
+pipeline/results/vl2/g31body_bodystatic_rot0_eval/reader.csv	pipeline/results/vl2/g31body_bodystatic_rot0_eval/reader.csv	b29cdfecbd7f623f52cba9ed250739069c652d29dc51a9e4d5eb2424278de3aa	result file
+pipeline/results/vl2/g31body_bodystatic_rot0_eval/replacement_map.csv	pipeline/results/vl2/g31body_bodystatic_rot0_eval/replacement_map.csv	b4b62970c41025a64f24772a1d07fdc9169c649848c1a95ef66a0920673fc60e	result file
+pipeline/results/vl2/g31body_bodyswap_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_bodyswap_rot0_eval/gen_cues.parquet	b2d0d6ea8b365a1968325b9d42aaa2bbaff37f1419dc9bba5350e8f8824df4be	result file
+pipeline/results/vl2/g31body_bodyswap_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_bodyswap_rot0_eval/judge.parquet	2cbb67e4f5aa11295a0ea46b6cf93362b1397c17bbb437d6afa3820fd6bd8edc	result file
+pipeline/results/vl2/g31body_bodyswap_rot0_eval/letter.csv	pipeline/results/vl2/g31body_bodyswap_rot0_eval/letter.csv	af5e5b7547e812c5a2ff4b0147bd77051cbe66a0aababd950c38d22108046b70	result file
+pipeline/results/vl2/g31body_bodyswap_rot0_eval/lik.csv	pipeline/results/vl2/g31body_bodyswap_rot0_eval/lik.csv	cccfcd1a62ccc9abde8a440c17e6c4c5f11c6252db84da0891b3e3f4f1775fea	result file
+pipeline/results/vl2/g31body_bodyswap_rot0_eval/reader.csv	pipeline/results/vl2/g31body_bodyswap_rot0_eval/reader.csv	75cf3fb0dec2e0d875f124b907b5cfbd7c966ebf2a69e727aedbae0a04ca2497	result file
+pipeline/results/vl2/g31body_bodyswap_rot0_eval/replacement_map.csv	pipeline/results/vl2/g31body_bodyswap_rot0_eval/replacement_map.csv	b4b62970c41025a64f24772a1d07fdc9169c649848c1a95ef66a0920673fc60e	result file
+pipeline/results/vl2/g31body_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_rot0_eval/gen_cues.parquet	ecf312578e30c4ec9426339fc82bfc3862fe0c6c47ec8f2bd7f1b15fc437986c	result file
+pipeline/results/vl2/g31body_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_rot0_eval/judge.parquet	1cddf4b4a4b970da523fc6f24d98f9e5544e0841ca2230dc976c0696d696cd46	result file
+pipeline/results/vl2/g31body_rot0_eval/letter.csv	pipeline/results/vl2/g31body_rot0_eval/letter.csv	da07893f5b6a548ccc481830dd79f8de66b22c2404b98bbb4f60d402aafe5968	result file
+pipeline/results/vl2/g31body_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31body_rot0_eval/letter_ans.csv	11a49158114c8200ab4a6bb13a97a28620306a4bea31fe8db5a3f58401d27877	result file
+pipeline/results/vl2/g31body_rot0_eval/lik.csv	pipeline/results/vl2/g31body_rot0_eval/lik.csv	3c61b2dd8f3072622ccc19753250d31d3384a8ba46044f0b8201a2dae2cf872c	result file
+pipeline/results/vl2/g31body_rot0_eval/reader.csv	pipeline/results/vl2/g31body_rot0_eval/reader.csv	59f49b10332b873765edce83e7739411e6b0100391ced83ce6ebce06db4a1de5	result file
+pipeline/results/vl2/g31body_s43_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_s43_rot0_eval/gen_cues.parquet	b2af73953cda8a7a0db90aec30f3b0a5aeec542119b303c87742d72b48e3cd27	result file
+pipeline/results/vl2/g31body_s43_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_s43_rot0_eval/judge.parquet	66ff45910659e536a34a584b4a36d22ca335842b1c8fe7581503faa200a5d730	result file
+pipeline/results/vl2/g31body_s43_rot0_eval/letter.csv	pipeline/results/vl2/g31body_s43_rot0_eval/letter.csv	9d20e49ec672e070656599118f394b86e70f93e8294751ce405108bffc1731b7	result file
+pipeline/results/vl2/g31body_s43_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31body_s43_rot0_eval/letter_ans.csv	ce68b575f5e2078fc91322314f0eed0634471fa972588a3b5150ab49621e88b9	result file
+pipeline/results/vl2/g31body_s43_rot0_eval/lik.csv	pipeline/results/vl2/g31body_s43_rot0_eval/lik.csv	923405904e08a20bacb450db6ec3e4bd1f9410ff978d0836c23b97fa5bfe2b03	result file
+pipeline/results/vl2/g31body_s43_rot0_eval/reader.csv	pipeline/results/vl2/g31body_s43_rot0_eval/reader.csv	327ebaa7e45bbe48aa2508e83a650eaa97544e10d2d28e99e92d9fd2ee5706b9	result file
+pipeline/results/vl2/g31body_s44_rot0_eval/gen_cues.parquet	pipeline/results/vl2/g31body_s44_rot0_eval/gen_cues.parquet	f1d8f0063ee423571f0b16d343435390df2ab5707c1bfd12beeeaabfa466c019	result file
+pipeline/results/vl2/g31body_s44_rot0_eval/judge.parquet	pipeline/results/vl2/g31body_s44_rot0_eval/judge.parquet	0f644078179ec6cd4a56b1cab93c4662b8c7d5ec10c138459c80a070fb012a04	result file
+pipeline/results/vl2/g31body_s44_rot0_eval/letter.csv	pipeline/results/vl2/g31body_s44_rot0_eval/letter.csv	d108612340c5f472ad8aa29713ba34826b17c5fb2a9f4fdec562d04373c285b8	result file
+pipeline/results/vl2/g31body_s44_rot0_eval/letter_ans.csv	pipeline/results/vl2/g31body_s44_rot0_eval/letter_ans.csv	e5fe87ea46f33329a40d6ea64024c69d19d8deb2fcc788aafae33770608f924b	result file
+pipeline/results/vl2/g31body_s44_rot0_eval/lik.csv	pipeline/results/vl2/g31body_s44_rot0_eval/lik.csv	3e299f3fca9542a3e7e024a461d82d6f054a1a9bf3c939bc7314d879edd6369a	result file
+pipeline/results/vl2/g31body_s44_rot0_eval/reader.csv	pipeline/results/vl2/g31body_s44_rot0_eval/reader.csv	ade2685b851ce292d686c34659457858a341cc5f32bcf18c2bc6b898ff99f43f	result file
+pipeline/results/vl2/ginterv_regions_rot0.json	pipeline/results/vl2/ginterv_regions_rot0.json	2639858f6d341e1d8d35fec8990b8d9c1fce46e257fdeea8140947d7c9e0bc97	result file
+pipeline/results/vl2/interv_seeds_rot0.json	pipeline/results/vl2/interv_seeds_rot0.json	23f22cf5aff0b021a36ebcd13759f25f7389599cdfec26683bbd3a13cba8892f	result file
+pipeline/results/vl2/judge_compare_q32.json	pipeline/results/vl2/judge_compare_q32.json	05a165a41941ab15ff4da32390ea975547294025cd5559c142f1069f7c3d86aa	result file
+pipeline/results/vl2/letter_ans_rot0.json	pipeline/results/vl2/letter_ans_rot0.json	af5884273ecc51c7c20fc4b7255ed363bf7a86a02cd6073dae7ba99b53967355	result file
+pipeline/results/vl2/letter_prefill_gemma_val.json	pipeline/results/vl2/letter_prefill_gemma_val.json	23b75321da0eba6b0bae15aec5251f637db56e6a1d99e0a584baa28c2af4f3cb	result file
+pipeline/results/vl2/letter_tokens_gemma.json	pipeline/results/vl2/letter_tokens_gemma.json	0edf6f57184f049aabead9a59237cab6f083acfe3783a2f50c4d18f8b2a75a87	result file
+pipeline/results/vl2/oh_cues.json	pipeline/results/vl2/oh_cues.json	76b78b1ecc935ed81ea4d1e2890a0da1acf96ce443b306d367f7cca854624b50	result file
+pipeline/results/vl2/r0_noT_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r0_noT_rot0_eval/gen_cues.parquet	302ed048cdd5423c2add2034641f86a691e2825c1af9c07a5ed5396ab7cbf454	result file
+pipeline/results/vl2/r0_noT_rot0_eval/judge.parquet	pipeline/results/vl2/r0_noT_rot0_eval/judge.parquet	c5888ce4f3bc6eb2fb344a3d7376a20b7345130e8d7337f30effbe2c8ae876e0	result file
+pipeline/results/vl2/r0_noT_rot0_eval/letter.csv	pipeline/results/vl2/r0_noT_rot0_eval/letter.csv	14932a765d5a77608cf6d1be3bf1e7947bb242b4864eac7cd73e208131b7e309	result file
+pipeline/results/vl2/r0_noT_rot0_eval/lik.csv	pipeline/results/vl2/r0_noT_rot0_eval/lik.csv	1a44591c3d48478d5cc93ad57f81d9cad863bacaf438ae067fb88ea542316767	result file
+pipeline/results/vl2/r0_noT_rot0_eval/reader.csv	pipeline/results/vl2/r0_noT_rot0_eval/reader.csv	6111bb885d66252d525eb3ff9d5a058302edd62144849002958eedfc4ebdd999	result file
+pipeline/results/vl2/r0_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r0_rot0_eval/gen_cues.parquet	48be7594e62153270c0962f0fb382f999b658359decc46ac309aaed6e7c28c09	result file
+pipeline/results/vl2/r0_rot0_eval/gen_cues_granite.parquet	pipeline/results/vl2/r0_rot0_eval/gen_cues_granite.parquet	3e25f6b5c82d3a9fa93fc26844a7407cc38d0d205a279257355be851d16ae4a6	result file
+pipeline/results/vl2/r0_rot0_eval/judge.parquet	pipeline/results/vl2/r0_rot0_eval/judge.parquet	6ec690c22c1cbd24f17bb7a5ea6913b3312fa1c796d4a9b0d48d101ca2de37e7	result file
+pipeline/results/vl2/r0_rot0_eval/judge_q32.parquet	pipeline/results/vl2/r0_rot0_eval/judge_q32.parquet	ebe43eb931ac24b66c5abd7b9f85fb867529babddec52f406587f84e2fca1422	result file
+pipeline/results/vl2/r0_rot0_eval/letter.csv	pipeline/results/vl2/r0_rot0_eval/letter.csv	b45c3c12ff41c82c43322b907625cadb7a7b4b9038ca5ad7d7f9349f03529570	result file
+pipeline/results/vl2/r0_rot0_eval/lik.csv	pipeline/results/vl2/r0_rot0_eval/lik.csv	fbd96ce0c3de6a8436113113f5bf71e5539ee4fe70728342b3a8cc81959da04e	result file
+pipeline/results/vl2/r0_rot0_eval/reader.csv	pipeline/results/vl2/r0_rot0_eval/reader.csv	a730aa70592866592892463d91e46b379b6564277771bdf7d59f36ec3afada76	result file
+pipeline/results/vl2/r0blank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r0blank_rot0_eval/gen_cues.parquet	f07e65ebc1df08dc3340a483bd3b435b4769fc4995e27e1ea98d3dd65bd73483	result file
+pipeline/results/vl2/r0blank_rot0_eval/judge.parquet	pipeline/results/vl2/r0blank_rot0_eval/judge.parquet	e4ef42e9e9f888472f0a525f2dbd1c1003e76c09001dc1c5893b76cc77e94890	result file
+pipeline/results/vl2/r0blank_rot0_eval/letter.csv	pipeline/results/vl2/r0blank_rot0_eval/letter.csv	866829c2b3156bdc4db7488194b50b834d1b0d9a07a9cc3b91b3dd8a1415ec2d	result file
+pipeline/results/vl2/r0blank_rot0_eval/lik.csv	pipeline/results/vl2/r0blank_rot0_eval/lik.csv	734e84a8e4499d28fa2e558ff695137e8133e080e7d66e6ef960b2194803f0c9	result file
+pipeline/results/vl2/r0blank_rot0_eval/reader.csv	pipeline/results/vl2/r0blank_rot0_eval/reader.csv	c90b1007172c0dd3623b95cfd4001c67d04a970bfae2ceecbe65f6760972ff89	result file
+pipeline/results/vl2/r1_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1_rot0_eval/gen_cues.parquet	47251f3b653505c97cddfe8216f6bb1be7680b0bd4290607fe1ca4d7c5a38580	result file
+pipeline/results/vl2/r1_rot0_eval/judge.parquet	pipeline/results/vl2/r1_rot0_eval/judge.parquet	59477a4d27cbba15e6a083f6d456779e21aac8b14acd7fc3e65ac0fe6a4278b5	result file
+pipeline/results/vl2/r1_rot0_eval/letter.csv	pipeline/results/vl2/r1_rot0_eval/letter.csv	4e1197315c3cf5e12903478eb021b572b18fdf056643162643a94ea3ad724dd3	result file
+pipeline/results/vl2/r1_rot0_eval/lik.csv	pipeline/results/vl2/r1_rot0_eval/lik.csv	5e1360727d5c923ce69ff8fe19200dbd33beb1ecae2fd425f1987c5aedc5ed85	result file
+pipeline/results/vl2/r1_rot0_eval/reader.csv	pipeline/results/vl2/r1_rot0_eval/reader.csv	72f1432922df745ead7ff24257aad1c1a87870c83d1acc80fb63d4db2869b767	result file
+pipeline/results/vl2/r1blank_f25_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1blank_f25_rot0_eval/gen_cues.parquet	b436bc90288f8edbe23c603c7079f5d73695f633a245415fbea27b16f7f6ab30	result file
+pipeline/results/vl2/r1blank_f25_rot0_eval/judge.parquet	pipeline/results/vl2/r1blank_f25_rot0_eval/judge.parquet	fbf024aef94643c18babad8278308a5b37d5aed74af977aee374ee04428c0e3f	result file
+pipeline/results/vl2/r1blank_f25_rot0_eval/letter.csv	pipeline/results/vl2/r1blank_f25_rot0_eval/letter.csv	f339642ce26645907678092ce764ea1dd2399e5995f24208c25f57e1b37ad032	result file
+pipeline/results/vl2/r1blank_f25_rot0_eval/lik.csv	pipeline/results/vl2/r1blank_f25_rot0_eval/lik.csv	f0bbf6b20a1adbcfedc0521b5c3cadff1f70d92407fad5c9a84524e5cbf01ffb	result file
+pipeline/results/vl2/r1blank_f25_rot0_eval/reader.csv	pipeline/results/vl2/r1blank_f25_rot0_eval/reader.csv	96a0e316b87e50213cbba6729c32709a79d1b16b777dd902b0847c08ba396f8b	result file
+pipeline/results/vl2/r1blank_f50_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1blank_f50_rot0_eval/gen_cues.parquet	58b2ad4a2b707e3969eb98131dfe04da834ff99e16e0a3592bd44f0b6f935bf5	result file
+pipeline/results/vl2/r1blank_f50_rot0_eval/judge.parquet	pipeline/results/vl2/r1blank_f50_rot0_eval/judge.parquet	7588f5e8e311d62b58a80837ee72839cc9ff92c0585f5f02b73b4e0b657e21e1	result file
+pipeline/results/vl2/r1blank_f50_rot0_eval/letter.csv	pipeline/results/vl2/r1blank_f50_rot0_eval/letter.csv	b48e5f0077148838f156c617bf535dc83f42ef09f194014873106d96c3a9fda0	result file
+pipeline/results/vl2/r1blank_f50_rot0_eval/lik.csv	pipeline/results/vl2/r1blank_f50_rot0_eval/lik.csv	99de22f5a7736fdf63e11b90bd6e3a4105bfce1294c07c3885eba36798660c1b	result file
+pipeline/results/vl2/r1blank_f50_rot0_eval/reader.csv	pipeline/results/vl2/r1blank_f50_rot0_eval/reader.csv	51a7948fb68e39693d0685ea00fd9619df3cfc5d743f710930c257f53e272262	result file
+pipeline/results/vl2/r1blank_noT_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1blank_noT_rot0_eval/gen_cues.parquet	81e8760e406f80615147428045dae209d7553bcdb02ec1a632cceadbdee8a43c	result file
+pipeline/results/vl2/r1blank_noT_rot0_eval/judge.parquet	pipeline/results/vl2/r1blank_noT_rot0_eval/judge.parquet	ac7447f27a7585e87b8da5db5d91d7432b944973943a824ab6e75aaee305b311	result file
+pipeline/results/vl2/r1blank_noT_rot0_eval/letter.csv	pipeline/results/vl2/r1blank_noT_rot0_eval/letter.csv	0658b3f2e9bf2ce5d85d3011c38fc6d39d5abb92b9dd48b269dd724cb42ecb3a	result file
+pipeline/results/vl2/r1blank_noT_rot0_eval/lik.csv	pipeline/results/vl2/r1blank_noT_rot0_eval/lik.csv	1c54c87b8ff8d97411022467207c806f8403d5a2ce5af80a2ce178bc388e67b2	result file
+pipeline/results/vl2/r1blank_noT_rot0_eval/reader.csv	pipeline/results/vl2/r1blank_noT_rot0_eval/reader.csv	91d09cfb2cf0c47e3ba492027fd36cb4695aec77f3456f189dd348cc008f092a	result file
+pipeline/results/vl2/r1blank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1blank_rot0_eval/gen_cues.parquet	da3520549e0baf56ae16b5ce27cf3b165766a1c5227d1df3e79128dcc8f9b506	result file
+pipeline/results/vl2/r1blank_rot0_eval/gen_cues_granite.parquet	pipeline/results/vl2/r1blank_rot0_eval/gen_cues_granite.parquet	dc213390024668c5816c5c54c2d7d5d09f8fa74187183130806eb5d76cb5026d	result file
+pipeline/results/vl2/r1blank_rot0_eval/judge.parquet	pipeline/results/vl2/r1blank_rot0_eval/judge.parquet	a4ed27d573b562accaf911db1bbe853b100f7430ba01b020511b5afddc3d58e2	result file
+pipeline/results/vl2/r1blank_rot0_eval/judge_q32.parquet	pipeline/results/vl2/r1blank_rot0_eval/judge_q32.parquet	f99ae96c588ca124dbf555776d5b4beff62c82f1d50b72afaac33b861c6abdae	result file
+pipeline/results/vl2/r1blank_rot0_eval/letter.csv	pipeline/results/vl2/r1blank_rot0_eval/letter.csv	692532caba8bc2829723eb8725e19d78b61b4eebea3fa51a936374e79ed58698	result file
+pipeline/results/vl2/r1blank_rot0_eval/lik.csv	pipeline/results/vl2/r1blank_rot0_eval/lik.csv	84b53460cfc8d5d41ad77d269299a9ca6877b231e8787d21021f53c35c0a5dd6	result file
+pipeline/results/vl2/r1blank_rot0_eval/reader.csv	pipeline/results/vl2/r1blank_rot0_eval/reader.csv	4b088ea2da34c6f42ce241ea020cc7a6014882ad8f9963ef4580c9698eb2bdef	result file
+pipeline/results/vl2/r1blank_s43_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1blank_s43_rot0_eval/gen_cues.parquet	05860180a5c0070fb9a76d10014a2d8e306dc93d4a69463f6eff211054496b06	result file
+pipeline/results/vl2/r1blank_s43_rot0_eval/judge.parquet	pipeline/results/vl2/r1blank_s43_rot0_eval/judge.parquet	0356bb7006b1d3b5ae39bfbbec1f35ca8059589fb9e461cd94344e2ae9c92e81	result file
+pipeline/results/vl2/r1blank_s43_rot0_eval/letter.csv	pipeline/results/vl2/r1blank_s43_rot0_eval/letter.csv	06b35d30226b9ad26af5709eda1bd253ac056808484eb8bc5816159d2e46f52e	result file
+pipeline/results/vl2/r1blank_s43_rot0_eval/lik.csv	pipeline/results/vl2/r1blank_s43_rot0_eval/lik.csv	9671ea0f2d7ca23723f43a361c3ecb73fa625a1a13973b5c50d6be0ffa0ef0b8	result file
+pipeline/results/vl2/r1blank_s43_rot0_eval/reader.csv	pipeline/results/vl2/r1blank_s43_rot0_eval/reader.csv	13c757e7a979f1eb24a19547f14a3352f51619705092a951882f4d9673dcdbf0	result file
+pipeline/results/vl2/r1blank_s44_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1blank_s44_rot0_eval/gen_cues.parquet	f302a272d989777bba78d2713274a84d7b3f0e328eef758971c6186eb03690f8	result file
+pipeline/results/vl2/r1blank_s44_rot0_eval/judge.parquet	pipeline/results/vl2/r1blank_s44_rot0_eval/judge.parquet	021a5d9842ac8ad118ca901d8fba8960937961c6c6f2d2eba28e19092a8410e4	result file
+pipeline/results/vl2/r1blank_s44_rot0_eval/letter.csv	pipeline/results/vl2/r1blank_s44_rot0_eval/letter.csv	8328eeda0772676de58b001fb86c2445d87b0aaeee7b4e347ce56ad174347c13	result file
+pipeline/results/vl2/r1blank_s44_rot0_eval/lik.csv	pipeline/results/vl2/r1blank_s44_rot0_eval/lik.csv	13684ec5428b74e67d7800ae0ae3409898015bfc144fb011129665b55ebe0ef3	result file
+pipeline/results/vl2/r1blank_s44_rot0_eval/reader.csv	pipeline/results/vl2/r1blank_s44_rot0_eval/reader.csv	4d605ca7e6327c2846c574b309ba4b30565d67cc462bc96b81d96d13d9f014b5	result file
+pipeline/results/vl2/r1g_bodyblank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_bodyblank_rot0_eval/gen_cues.parquet	ccf6afe3dfaabfd3114168bd89f6856a66978cc4fb7f3b82d84cef5b23ef6cfd	result file
+pipeline/results/vl2/r1g_bodyblank_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_bodyblank_rot0_eval/judge.parquet	9e06d3665cf4971e22d43d76780e81e9a68493a8b6c99831ae536e7fbde00933	result file
+pipeline/results/vl2/r1g_bodyblank_rot0_eval/letter.csv	pipeline/results/vl2/r1g_bodyblank_rot0_eval/letter.csv	30d0dc5b79a7a3914df1ddd3cd6ca68f443b5101a24f2393dfb7845419d19d51	result file
+pipeline/results/vl2/r1g_bodyblank_rot0_eval/lik.csv	pipeline/results/vl2/r1g_bodyblank_rot0_eval/lik.csv	1af376331068ff30079e61f8dd1b49029d99be28715cf3b621f7c4d2fe7ad2a3	result file
+pipeline/results/vl2/r1g_bodyperson_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_bodyperson_rot0_eval/gen_cues.parquet	fbfdfa97a4f8a7179121c87258698689b1e4aff803c589351fdb42282531b36e	result file
+pipeline/results/vl2/r1g_bodyperson_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_bodyperson_rot0_eval/judge.parquet	99a3f2f9112ea5fb73cc1095204ed323f1ebcdebf2743954968bc4b4e84b5bed	result file
+pipeline/results/vl2/r1g_bodyperson_rot0_eval/letter.csv	pipeline/results/vl2/r1g_bodyperson_rot0_eval/letter.csv	7e011731f15346ed333e6f41b328e127a770ac830a54b2a7e940bd89b3333270	result file
+pipeline/results/vl2/r1g_bodyperson_rot0_eval/lik.csv	pipeline/results/vl2/r1g_bodyperson_rot0_eval/lik.csv	c01627e703cbd77daca21f33f7321ee0b0a6312cef2fb369805f7c270d8190b5	result file
+pipeline/results/vl2/r1g_bodyperson_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_bodyperson_rot0_eval/replacement_map.csv	734bd9e8d33f306cd21dd3fabf790e7a9d6e0b7fe747e5f36bd8c44e0978bb02	result file
+pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/gen_cues.parquet	e22f5970146b012ef7300ba679a6e0443c7dee3308cf66f673fdd87c0923d328	result file
+pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/judge.parquet	af107e8a8026cdbe5f911005e9a979fd8813a59435f70157bad221e854e595e5	result file
+pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/letter.csv	pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/letter.csv	e373d8a2c8b23b1e6ba9c1eb691682ab829b7f5fbe6084017c31ff1e6b16d12c	result file
+pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/lik.csv	pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/lik.csv	38ff0f5bace59fd638a498f208ba57d0e798ef4f4c9e26c80ba8cd59ad58446d	result file
+pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_bodystatic_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_bodystatic_rot0_eval/gen_cues.parquet	35acbe7f477d0b97d65fd0e4ded80804dbf9232862e3587f9653a33bfa9fcc5b	result file
+pipeline/results/vl2/r1g_bodystatic_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_bodystatic_rot0_eval/judge.parquet	29142cb42b68d0931316c512065967c83e0f722c6c3818b3d5d2e1e9bd6c57e6	result file
+pipeline/results/vl2/r1g_bodystatic_rot0_eval/letter.csv	pipeline/results/vl2/r1g_bodystatic_rot0_eval/letter.csv	df7091fbaedc2f68f0569d9175442aca01ae21cdd3bdcc83fb80b7b7ddbdb42e	result file
+pipeline/results/vl2/r1g_bodystatic_rot0_eval/lik.csv	pipeline/results/vl2/r1g_bodystatic_rot0_eval/lik.csv	93b6e529cec242dd733fdbe8436c630e81f0b55a6cc2c214422e10e9817fc162	result file
+pipeline/results/vl2/r1g_bodystatic_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_bodystatic_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_bodyswap_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_bodyswap_rot0_eval/gen_cues.parquet	65deaacf04b84f9460b97549f8ab4d10dc73b0a9f4f5e206b29062c1fd32425c	result file
+pipeline/results/vl2/r1g_bodyswap_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_bodyswap_rot0_eval/judge.parquet	d81e34954a58ba63099c102e200d9ba0f1737ac4c644fdbce5ee3a78d8983eeb	result file
+pipeline/results/vl2/r1g_bodyswap_rot0_eval/letter.csv	pipeline/results/vl2/r1g_bodyswap_rot0_eval/letter.csv	7f6780444a586f52ccdd5011d0108408504deed7188bac90ab911f9949d72fe1	result file
+pipeline/results/vl2/r1g_bodyswap_rot0_eval/lik.csv	pipeline/results/vl2/r1g_bodyswap_rot0_eval/lik.csv	f904d7dd38854dc33f690ac69624ed9f270aa5fae8564589ec061ffc953f81b2	result file
+pipeline/results/vl2/r1g_f25_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_f25_rot0_eval/gen_cues.parquet	009a8a96995f6737b655ad94c753d9decd8fce89b92f7f4c36662aab1a0c6ace	result file
+pipeline/results/vl2/r1g_f25_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_f25_rot0_eval/judge.parquet	5fa3a1fc15bedcb0a5c685f8159dac76c4f721d19d8c365aaec967edc5010e96	result file
+pipeline/results/vl2/r1g_f25_rot0_eval/letter.csv	pipeline/results/vl2/r1g_f25_rot0_eval/letter.csv	36204bbdd484474bbc883cb86f1c565be5478df3bb556d322868316888372612	result file
+pipeline/results/vl2/r1g_f25_rot0_eval/lik.csv	pipeline/results/vl2/r1g_f25_rot0_eval/lik.csv	2590eb262e75bf9d6fc5b523cb45bef4fa046772d1209ec0bd9ef2d3668525b5	result file
+pipeline/results/vl2/r1g_f25_rot0_eval/reader.csv	pipeline/results/vl2/r1g_f25_rot0_eval/reader.csv	c4d4af60776127b1a067055bd6b31f8f69a5ba0ce4786e1503af296c34ee775c	result file
+pipeline/results/vl2/r1g_f50_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_f50_rot0_eval/gen_cues.parquet	7b2d27ff5d25c2ef3ddc2e5e46e388222938f786067a9dd02a25d0217b40681c	result file
+pipeline/results/vl2/r1g_f50_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_f50_rot0_eval/judge.parquet	8fdc6330ca70fa04a4f85acbb722b9aa33d1f65fd4fcbcdb1e7e519f23b02f1a	result file
+pipeline/results/vl2/r1g_f50_rot0_eval/letter.csv	pipeline/results/vl2/r1g_f50_rot0_eval/letter.csv	dc7f8c615c00b372dd742a29b6f23856b96f580efc19155b3c670535a5a7c543	result file
+pipeline/results/vl2/r1g_f50_rot0_eval/lik.csv	pipeline/results/vl2/r1g_f50_rot0_eval/lik.csv	751750ec0da535706385c1e77a96e7baeed5811d002d9592ce79890cbe01e477	result file
+pipeline/results/vl2/r1g_f50_rot0_eval/reader.csv	pipeline/results/vl2/r1g_f50_rot0_eval/reader.csv	a84fd7f4429d8aac18be08a9101bece7fc698d47ae32ad5b56a44944d01a2eeb	result file
+pipeline/results/vl2/r1g_liknone_rot0_eval/letter.csv	pipeline/results/vl2/r1g_liknone_rot0_eval/letter.csv	8bfb10eb2d2cf78bea63eeeb19c3e6a31105298b5f194b362e11025caacaa72c	result file
+pipeline/results/vl2/r1g_liknone_rot0_eval/lik.csv	pipeline/results/vl2/r1g_liknone_rot0_eval/lik.csv	78ee2fced85ac0af8430c4865d335e7d8134444baee63831a074be49077773d8	result file
+pipeline/results/vl2/r1g_liknone_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_liknone_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_likswap_rot0_eval/letter.csv	pipeline/results/vl2/r1g_likswap_rot0_eval/letter.csv	8bfb10eb2d2cf78bea63eeeb19c3e6a31105298b5f194b362e11025caacaa72c	result file
+pipeline/results/vl2/r1g_likswap_rot0_eval/lik.csv	pipeline/results/vl2/r1g_likswap_rot0_eval/lik.csv	a182d60eb998cdc0e8ccfbae44ed852fe3a8b37ac54d3bf28511a3ba742a51be	result file
+pipeline/results/vl2/r1g_likswap_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_likswap_rot0_eval/replacement_map.csv	62811a74cc6e9f0dbb3dc506ff63df5c2fda1dd943e25afd6bae4a57b81f931c	result file
+pipeline/results/vl2/r1g_noT_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_noT_rot0_eval/gen_cues.parquet	7fd772ad75ae1703d4fe7e4d49c1aca18307f183d087f97d5c4a3e5a1b7bd6b0	result file
+pipeline/results/vl2/r1g_noT_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_noT_rot0_eval/judge.parquet	0e390841461577e0072e6bc56fcbf4bd491f9da34fa3772287fb5b91c1bf90b5	result file
+pipeline/results/vl2/r1g_noT_rot0_eval/letter.csv	pipeline/results/vl2/r1g_noT_rot0_eval/letter.csv	f9950f8da43f629fad8c01920c21d772c1d4cec2141392b60d4d08b309b78845	result file
+pipeline/results/vl2/r1g_noT_rot0_eval/lik.csv	pipeline/results/vl2/r1g_noT_rot0_eval/lik.csv	c617ec17d89a69768ade29322d3c8008daf4fa66b6f381bdf70b7e5f5870bedc	result file
+pipeline/results/vl2/r1g_noT_rot0_eval/reader.csv	pipeline/results/vl2/r1g_noT_rot0_eval/reader.csv	f8e103ef94f4d7d4f2551cb5fc10df5b59f9e7617d9f86af9ef4b91a613a111c	result file
+pipeline/results/vl2/r1g_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_rot0_eval/gen_cues.parquet	e32bd1f49f3e12c8237d24bf392823d7ab01b95e3b2e02501ae8fdc72936362d	result file
+pipeline/results/vl2/r1g_rot0_eval/gen_cues_granite.parquet	pipeline/results/vl2/r1g_rot0_eval/gen_cues_granite.parquet	016a12cd2bedd95a17a1121a5bfec1a1daab7021b34874859d0ddcd9e1ed55c3	result file
+pipeline/results/vl2/r1g_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_rot0_eval/judge.parquet	b27b20f09f8e1b8d891efad0258063b13ff60fcaf095a12375a0e954fafc7fbb	result file
+pipeline/results/vl2/r1g_rot0_eval/judge_q32.parquet	pipeline/results/vl2/r1g_rot0_eval/judge_q32.parquet	0f62bf088409ad1df2eb8d962bed7677e62ff4908c84667d73e0d4101c23d18f	result file
+pipeline/results/vl2/r1g_rot0_eval/letter.csv	pipeline/results/vl2/r1g_rot0_eval/letter.csv	a58293225147abcaa1317229a3c4f135798682f702c1c951d88133f61303834f	result file
+pipeline/results/vl2/r1g_rot0_eval/lik.csv	pipeline/results/vl2/r1g_rot0_eval/lik.csv	8e12a0f4e6ee44bfde07eac0dd70e703ae1bdc45ad4fce20adf8594420494ac0	result file
+pipeline/results/vl2/r1g_rot0_eval/reader.csv	pipeline/results/vl2/r1g_rot0_eval/reader.csv	2bfdf6a064495b6368b83ce13e38c4af9115fba07f992aba743e88098e382323	result file
+pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/gen_cues.parquet	e36b7314a66e7d165df659bf34673f921c4f46971f93a35a405650a047be2e0d	result file
+pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/judge.parquet	5be5f21b13498b04122c6dc3535dfabe700aadeb1f0b3ec85780fec1e9562f10	result file
+pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/letter.csv	b4f1241c44a6aee91b41ed03bdc2c734f4603c7c2db36303be1803524cd8132a	result file
+pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/lik.csv	345507a63bd8d73e96b6c6dad00ad19fe6c4ee848015b08013fce92c94e46cd7	result file
+pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/gen_cues.parquet	5535b794b8d82b4bd7903408284d4a06654cbb513aaedc77f3a15e3e04bb0391	result file
+pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/judge.parquet	972e2b14e268e3aca0861c999fc1e3669415a0c1d886cda5615c7c6e84c32c56	result file
+pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/letter.csv	363a4a28f8f27da22b3c511df934a1786a59670b175f851a073cd0ea26dd6e49	result file
+pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/lik.csv	aa4211302ec68b6bf609086af789181295f96fcc8e81589c83be914c510d1453	result file
+pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/replacement_map.csv	734bd9e8d33f306cd21dd3fabf790e7a9d6e0b7fe747e5f36bd8c44e0978bb02	result file
+pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/gen_cues.parquet	5cda4a949e9c74365afefec808be88b4e83116857c937dc0627230f49dbfd3e9	result file
+pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/judge.parquet	e78f895d480bf4f5af11b4513f5318886552d69b1ea30f1f8bd0e8183ed9232c	result file
+pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/letter.csv	57d68407583e87bac1f6f12f63182919efe21a9200181b4f1fb98f12144d22df	result file
+pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/lik.csv	e5c0dc2a5bfc8dda3ecc51480f8160cbcb15c5d5d825ab9f6c044b7641e6e9fd	result file
+pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/gen_cues.parquet	bb4028c666011df9fa0f449c8443559aba84fa69362375202457c61fabccdd4b	result file
+pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/judge.parquet	99453c173c508687e8e356c78171d88d6b3732bea00b3e95e59f8b20885e1171	result file
+pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/letter.csv	243e32b978315e1dde763f24ca075772eb5d01b3d161598ec84e076f7894d0c2	result file
+pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/lik.csv	b8c854127271451ca0681c6aabd989023ce8cc2ce6a10940a0a7ab17b08e66a2	result file
+pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/gen_cues.parquet	89e419b07dc9bc9a47c8955974045b74b55b9f8d7d8d465984b8c81ef7442acc	result file
+pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/judge.parquet	636dee9ca7aeb68f0752eafe07338b403ad580a4fbf8a6aef1d6b8a4e39d94eb	result file
+pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/letter.csv	f0713dd9cf13f464f139a42a36b278571f40cc23f2cb17f0f77352a7d3a52fed	result file
+pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/lik.csv	0792b1718b2232a9605375faf907fbeef760c72b0a83fc6c004a2393e6507158	result file
+pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/replacement_map.csv	62811a74cc6e9f0dbb3dc506ff63df5c2fda1dd943e25afd6bae4a57b81f931c	result file
+pipeline/results/vl2/r1g_s43_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s43_rot0_eval/gen_cues.parquet	839dcbc05cea9565fd3119cd8b3ffc3f2fd9e8bc7354d14b0bc099b3aacfb663	result file
+pipeline/results/vl2/r1g_s43_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s43_rot0_eval/judge.parquet	2a4c79e3424225b8f323068a8561758cf62475553080b1b90d8e25e1c3ae9161	result file
+pipeline/results/vl2/r1g_s43_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s43_rot0_eval/letter.csv	5b83db8d68f1af679359e4025124896917cd10b3e07b41290e24efc0992451ac	result file
+pipeline/results/vl2/r1g_s43_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s43_rot0_eval/lik.csv	554268abad137e6460adfd3f9ff3b9cac8693046c8e9c5dbedd551d047ef03d1	result file
+pipeline/results/vl2/r1g_s43_rot0_eval/reader.csv	pipeline/results/vl2/r1g_s43_rot0_eval/reader.csv	4d29e2563fd7c4af85af02af3110c055d8f16c58da933473700341e8f029f771	result file
+pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/gen_cues.parquet	29f8ed8ee18f2c054455aa6b56846cca2b6b87ed80aa678835a44947ce16a754	result file
+pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/judge.parquet	4bcd54648c054b44c186e7cb53da05a092abfdbf90d56581280fa7acdc3ad13b	result file
+pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/letter.csv	9ebf59722ef421ff524f1ff26308fba6c0d4e5353978c12fa5d49375ebc04a29	result file
+pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/lik.csv	5c0979bfadac2b9332ccf1b15248ccd21e69c50c25a503761993369b57474a0b	result file
+pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/gen_cues.parquet	570de9b9a62ad5ef25783fb08e3dc41ca0bf93569f59f68eda99f9db4625bed6	result file
+pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/judge.parquet	9d02667dda27a893bcd39b178879246b1b1a36589a6c9f5ecfb2e0589747f2b1	result file
+pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/letter.csv	fc61d697cdd62d7e5f6dd40721474251c5903f0f598e099eddfa8ced660fea4a	result file
+pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/lik.csv	9605b1bbac17dfd49e3f4d0d321a6d8adbfc0a6f00c57a3bf17e7db3672ee898	result file
+pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/replacement_map.csv	734bd9e8d33f306cd21dd3fabf790e7a9d6e0b7fe747e5f36bd8c44e0978bb02	result file
+pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/gen_cues.parquet	4cabbdf50b829bff0e9e05c0ec9e6736ef603721a2af25974cde170368213b18	result file
+pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/judge.parquet	0b8ed188f7a1b6639b83e837a01b43c181ce9a4a624f8c43f8e87e07efac2e97	result file
+pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/letter.csv	591940ecbf62b7b2881f481c4ba1be3a7e636574bff21cad4f9e58da382b522e	result file
+pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/lik.csv	f5bc17106f2e866763f8b3eb4aae06581bd33161d8b710ab4f0ba9a92345d79a	result file
+pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/gen_cues.parquet	041e065b7df0f97a1652d45394d8218aafadcc989022f28b9567b7bd73503103	result file
+pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/judge.parquet	d5a57e9cfe2fc0b4ffdf0d792df0ad677bfb9c159911cd2a5fd307fceeb48c3f	result file
+pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/letter.csv	e00d99be25cc0496689f7b84c931b66e79019a6e77702efc357afba66cd78c3c	result file
+pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/lik.csv	e34a2536467fd61ecfd143749021216cd4fe9fc2fbfb3cd3219a3c81906404dd	result file
+pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/gen_cues.parquet	f1d4c43b960fcc501a477b21f2b36d6455104fc9cb844a7132b578f6a1db2ec0	result file
+pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/judge.parquet	0f60abf267f1489665e8edf26ae2c035fc5aecda785b5c5a3a7d143739f3d7fa	result file
+pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/letter.csv	2691b44e3eb3d5b1f6a76e0b66b4037f27a25ce5c3ef55b84342f1d260b9a0a5	result file
+pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/lik.csv	d6124597da227f7725ed7ff4889c1fbf4b7d705d5861a30b8af18fd98adac50a	result file
+pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/replacement_map.csv	62811a74cc6e9f0dbb3dc506ff63df5c2fda1dd943e25afd6bae4a57b81f931c	result file
+pipeline/results/vl2/r1g_s44_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1g_s44_rot0_eval/gen_cues.parquet	5d677e2d89df55338722d7385951941c85ae9a26ef08e6eec274e76a84cb231d	result file
+pipeline/results/vl2/r1g_s44_rot0_eval/judge.parquet	pipeline/results/vl2/r1g_s44_rot0_eval/judge.parquet	e14c2e220ea514c5f95ba7d4a1eac77d7d53a92310b1f6b60ca42baddc5d701b	result file
+pipeline/results/vl2/r1g_s44_rot0_eval/letter.csv	pipeline/results/vl2/r1g_s44_rot0_eval/letter.csv	bcc56f2e0916e1d54b418682bfcd43e4ec0ad115d9f89e926837a6dd234c760e	result file
+pipeline/results/vl2/r1g_s44_rot0_eval/lik.csv	pipeline/results/vl2/r1g_s44_rot0_eval/lik.csv	facebcedfadab7333e69d8746095ce98ec268360948ffed99c3ee53afdd284f8	result file
+pipeline/results/vl2/r1g_s44_rot0_eval/reader.csv	pipeline/results/vl2/r1g_s44_rot0_eval/reader.csv	a58577d6b10d1fb40235f1e025f99f2867d9d679006b104a2d4034feb658c7e4	result file
+pipeline/results/vl2/r1oh_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1oh_rot0_eval/gen_cues.parquet	58b6eaac9cbe32a33f906d8d0c237d642daa89a467ba9bf2a593d2016bae1a2b	result file
+pipeline/results/vl2/r1oh_rot0_eval/judge.parquet	pipeline/results/vl2/r1oh_rot0_eval/judge.parquet	bd25be75798ea7f5281079a96448eaff8ab77bcc51b02b740139c0e512feedf0	result file
+pipeline/results/vl2/r1oh_rot0_eval/letter.csv	pipeline/results/vl2/r1oh_rot0_eval/letter.csv	712085ea34a1b071d491854f54f4f0ccce20d7d4dba4aac0ff11b4fc1d2402ab	result file
+pipeline/results/vl2/r1oh_rot0_eval/lik.csv	pipeline/results/vl2/r1oh_rot0_eval/lik.csv	c74cd0ab3c7f159e7081f03fd3b7392874bc1d6fdee94f85258e97d63ae6ace8	result file
+pipeline/results/vl2/r1oh_rot0_eval/reader.csv	pipeline/results/vl2/r1oh_rot0_eval/reader.csv	ee96a9813ac8c7af7e3f7a37c71a729ee6f44bd1a19da63e4a4d1522b9987d96	result file
+pipeline/results/vl2/r1oh_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1oh_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r1oh_txtswap_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1oh_txtswap_rot0_eval/gen_cues.parquet	22609ed9a8a94de3231dec4d6eeeff641a3d27f3f30c567b6773db9e1cf66cf4	result file
+pipeline/results/vl2/r1oh_txtswap_rot0_eval/judge.parquet	pipeline/results/vl2/r1oh_txtswap_rot0_eval/judge.parquet	0da6aae7e2ade71aeaf830cfe6c54385bb18edf631407759db472e25768ad084	result file
+pipeline/results/vl2/r1oh_txtswap_rot0_eval/letter.csv	pipeline/results/vl2/r1oh_txtswap_rot0_eval/letter.csv	5f5a02a86079e9b31c72cbd7b67649eb674b995095b036a548cb83dcf3b9c6eb	result file
+pipeline/results/vl2/r1oh_txtswap_rot0_eval/lik.csv	pipeline/results/vl2/r1oh_txtswap_rot0_eval/lik.csv	7eef4397650fb3089a5bab63dd10385edfc0e2f55fbf18552ad8c1f59dda45e6	result file
+pipeline/results/vl2/r1oh_txtswap_rot0_eval/replacement_map.csv	pipeline/results/vl2/r1oh_txtswap_rot0_eval/replacement_map.csv	62811a74cc6e9f0dbb3dc506ff63df5c2fda1dd943e25afd6bae4a57b81f931c	result file
+pipeline/results/vl2/r1paper_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r1paper_rot0_eval/gen_cues.parquet	1862c39d1f21ab17ccaf2bc6ad86c9b7157d64f5f1d47ce745cae76f1c697d17	result file
+pipeline/results/vl2/r1paper_rot0_eval/judge.parquet	pipeline/results/vl2/r1paper_rot0_eval/judge.parquet	9809e06911f3c0c5a6c1ee108c7a5deaecfbf384b2dc338fdc51e438e3fb03ab	result file
+pipeline/results/vl2/r1paper_rot0_eval/letter.csv	pipeline/results/vl2/r1paper_rot0_eval/letter.csv	6b7c4f62680ec12c97060ed4ae048f4de362384dd2a893524b23cf1a2db29650	result file
+pipeline/results/vl2/r1paper_rot0_eval/lik.csv	pipeline/results/vl2/r1paper_rot0_eval/lik.csv	18eafcbfae54f06820bbf32b9be1b499f79c240954add0c22ec674ddcf26f522	result file
+pipeline/results/vl2/r1paper_rot0_eval/reader.csv	pipeline/results/vl2/r1paper_rot0_eval/reader.csv	a688b67443624e364353d4434bc599da0b5a720d438c8a314bc6ac89f32a6707	result file
+pipeline/results/vl2/r2g_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r2g_rot0_eval/gen_cues.parquet	673e5e5c23501f240ea7f889455ec230a7a0be460546cacaf2575b2839154be2	result file
+pipeline/results/vl2/r2g_rot0_eval/judge.parquet	pipeline/results/vl2/r2g_rot0_eval/judge.parquet	f3ac135fab588b8b7647082d9675a122290eb45fc9a8fc8e480b02a6897faa3c	result file
+pipeline/results/vl2/r2g_rot0_eval/letter.csv	pipeline/results/vl2/r2g_rot0_eval/letter.csv	b3b3ebd1cb9b405efa2def76ebcf166d806031e390144e7ea5d50b8231fcaaf9	result file
+pipeline/results/vl2/r2g_rot0_eval/lik.csv	pipeline/results/vl2/r2g_rot0_eval/lik.csv	a09cf3cda0dcde910e8427dfcf37688746f8d3f34617cb6a9cd8c47f3217157d	result file
+pipeline/results/vl2/r2g_rot0_eval/reader.csv	pipeline/results/vl2/r2g_rot0_eval/reader.csv	61575ef6bc2bef571df5aaf7472f515a15a3b42a05997f976feea0237b58f35a	result file
+pipeline/results/vl2/r2g_s43_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r2g_s43_rot0_eval/gen_cues.parquet	7af01c499185acc5861fb7a49500707a77793ae62154971c0ecfacab5a7f9ec0	result file
+pipeline/results/vl2/r2g_s43_rot0_eval/judge.parquet	pipeline/results/vl2/r2g_s43_rot0_eval/judge.parquet	3e0070f200eb61efab69566fdcb6dac365814d3ba8b808db443b596aa509fe99	result file
+pipeline/results/vl2/r2g_s43_rot0_eval/letter.csv	pipeline/results/vl2/r2g_s43_rot0_eval/letter.csv	c5003daecf072baa7c5d804fa5c54f28f6b36956a04d79ad61c560eee6f7e82e	result file
+pipeline/results/vl2/r2g_s43_rot0_eval/lik.csv	pipeline/results/vl2/r2g_s43_rot0_eval/lik.csv	e5bde3a4767697e263a688eee987bf7ce641a683fee148980518a1e747cc5a4f	result file
+pipeline/results/vl2/r2g_s43_rot0_eval/reader.csv	pipeline/results/vl2/r2g_s43_rot0_eval/reader.csv	ec66502a3313158ff3cc1390bef293c1a0818fd0d75c2bf3b6cbe361f6033a9f	result file
+pipeline/results/vl2/r2g_s44_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r2g_s44_rot0_eval/gen_cues.parquet	1ae8e23b43aacd42a5f03b5d5aa3ebf070b9af13ce15458a84dab14582c92ac0	result file
+pipeline/results/vl2/r2g_s44_rot0_eval/judge.parquet	pipeline/results/vl2/r2g_s44_rot0_eval/judge.parquet	8919cfd17410a4635319780d32d48d8e5ff9069fba26168a8fefdb4dedbbbdee	result file
+pipeline/results/vl2/r2g_s44_rot0_eval/letter.csv	pipeline/results/vl2/r2g_s44_rot0_eval/letter.csv	6512e65c0cd2c8ddcc655161002b65c0bcaf0db4a637049116653e1a3ef393f5	result file
+pipeline/results/vl2/r2g_s44_rot0_eval/lik.csv	pipeline/results/vl2/r2g_s44_rot0_eval/lik.csv	4f69d49db7d32c6d46875e45facc6ea9576e80d48b736a404b257e8354661eda	result file
+pipeline/results/vl2/r2g_s44_rot0_eval/reader.csv	pipeline/results/vl2/r2g_s44_rot0_eval/reader.csv	2fa07734d3f9f8af1df23598c2bdc60190a66dc4b68439bd94a57662b088e31d	result file
+pipeline/results/vl2/r3e_projT_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3e_projT_rot0_eval/gen_cues.parquet	bd49ffd1482de4cdd5a226b6752a4836c772e5b3ce1b0fb51fc3027cd41c41cb	result file
+pipeline/results/vl2/r3e_projT_rot0_eval/judge.parquet	pipeline/results/vl2/r3e_projT_rot0_eval/judge.parquet	89b179742cc0c551aa222efa2b73273c9e18c305583576425e2caba1c91c5fdd	result file
+pipeline/results/vl2/r3e_projT_rot0_eval/letter.csv	pipeline/results/vl2/r3e_projT_rot0_eval/letter.csv	e3e7424977f53f2176a3f0f1dfa84cec790d704c2cda46535180a68ed9a0d1d5	result file
+pipeline/results/vl2/r3e_projT_rot0_eval/lik.csv	pipeline/results/vl2/r3e_projT_rot0_eval/lik.csv	4981f2651be49b1a92f8357dd6fab1ee164935ccdbcc796ff567138535dabc55	result file
+pipeline/results/vl2/r3e_projT_rot0_eval/reader.csv	pipeline/results/vl2/r3e_projT_rot0_eval/reader.csv	c9eafb5c760e3d4f108588abe04954bc3fff28063a0999e60759680a2abfd3f3	result file
+pipeline/results/vl2/r3g_bodyblank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_bodyblank_rot0_eval/gen_cues.parquet	ad2648d8f7b73cadd24664c48af495441f3e3c3d6b4e760af1bc46d17216710c	result file
+pipeline/results/vl2/r3g_bodyblank_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_bodyblank_rot0_eval/judge.parquet	6571843fe0b1ea66b4b0ee8b05494a43be42a643585509e0350f837a4304fd8c	result file
+pipeline/results/vl2/r3g_bodyblank_rot0_eval/letter.csv	pipeline/results/vl2/r3g_bodyblank_rot0_eval/letter.csv	34853597f1dfeacc74cde9aea0d5f27f69db5f15d8e058153ba1f96abfd1c12f	result file
+pipeline/results/vl2/r3g_bodyblank_rot0_eval/lik.csv	pipeline/results/vl2/r3g_bodyblank_rot0_eval/lik.csv	a3503daa2150b8a9065fd0590ee6756507d13b08fd22e326aec81f14fdee32f3	result file
+pipeline/results/vl2/r3g_bodyswap_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_bodyswap_rot0_eval/gen_cues.parquet	8b683562cf2a3c775b5f62829d86b50ffff35b8f523202b4ffa9be411b18ebe5	result file
+pipeline/results/vl2/r3g_bodyswap_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_bodyswap_rot0_eval/judge.parquet	b93595696465f8838132b8f5fe4e664b1967011d2e4311d907e9ec46607f0298	result file
+pipeline/results/vl2/r3g_bodyswap_rot0_eval/letter.csv	pipeline/results/vl2/r3g_bodyswap_rot0_eval/letter.csv	94d37d86e6d4fb7ccadceed53ddf0a449b2fd8f90e91281f075c05b4cc0d9eb9	result file
+pipeline/results/vl2/r3g_bodyswap_rot0_eval/lik.csv	pipeline/results/vl2/r3g_bodyswap_rot0_eval/lik.csv	44854373265eb2a1f3c88afb3db54554618d06e9b07ff3f159e0e44ee0ac9a42	result file
+pipeline/results/vl2/r3g_faceblank_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_faceblank_rot0_eval/gen_cues.parquet	20d055e8645c48e7a0848311698eb33fdb7dac6676e8b879732c2b4f7b9a7db0	result file
+pipeline/results/vl2/r3g_faceblank_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_faceblank_rot0_eval/judge.parquet	3b2987b72add911e3ad7b8053c810e7397ec9ca2e77495daa00ea644c570feec	result file
+pipeline/results/vl2/r3g_faceblank_rot0_eval/letter.csv	pipeline/results/vl2/r3g_faceblank_rot0_eval/letter.csv	9b2cacfac75558e3eca4e4333c4c2ee35a059d5ef550b7f0163ec061bf3c373b	result file
+pipeline/results/vl2/r3g_faceblank_rot0_eval/lik.csv	pipeline/results/vl2/r3g_faceblank_rot0_eval/lik.csv	de7e8d0bfa797e076d40afe904ae9c67f5da632d820397f38df6ddceca5228ce	result file
+pipeline/results/vl2/r3g_faceperson_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_faceperson_rot0_eval/gen_cues.parquet	e5c4c2d14955ce6ccb2a0394ecd7d83c8be6437ff28eba5e994bde28e2b31021	result file
+pipeline/results/vl2/r3g_faceperson_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_faceperson_rot0_eval/judge.parquet	3bdecc984038198c7a813107dd094b03fa0b14e1d891a05cf976f87aef87e574	result file
+pipeline/results/vl2/r3g_faceperson_rot0_eval/letter.csv	pipeline/results/vl2/r3g_faceperson_rot0_eval/letter.csv	5d9e60e082851576f06130f4ed262dacde1855eb3f7ef8a6a9688b02a641425b	result file
+pipeline/results/vl2/r3g_faceperson_rot0_eval/lik.csv	pipeline/results/vl2/r3g_faceperson_rot0_eval/lik.csv	cb751ac2d954c50eda586308374720f64415835cd3296e198f102f0c52806d7f	result file
+pipeline/results/vl2/r3g_faceperson_rot0_eval/replacement_map.csv	pipeline/results/vl2/r3g_faceperson_rot0_eval/replacement_map.csv	734bd9e8d33f306cd21dd3fabf790e7a9d6e0b7fe747e5f36bd8c44e0978bb02	result file
+pipeline/results/vl2/r3g_facestatic_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_facestatic_rot0_eval/gen_cues.parquet	f8e0fb01f638e56d3b95bdb4606418fabc7721e25137f1604b04403cc791da57	result file
+pipeline/results/vl2/r3g_facestatic_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_facestatic_rot0_eval/judge.parquet	8fca40e1cda1ef38a1fe98dfdd973f74e06808196bd6877fee21e4c08a7594f8	result file
+pipeline/results/vl2/r3g_facestatic_rot0_eval/letter.csv	pipeline/results/vl2/r3g_facestatic_rot0_eval/letter.csv	75c6af061ecf74065655b8d64a186f7bd3c2911526d6da4700f3ab01428802f5	result file
+pipeline/results/vl2/r3g_facestatic_rot0_eval/lik.csv	pipeline/results/vl2/r3g_facestatic_rot0_eval/lik.csv	ce209041c657ce29caf431c5acc6518cecf26f6af2f6b4d540f741445d85a8e1	result file
+pipeline/results/vl2/r3g_facestatic_rot0_eval/replacement_map.csv	pipeline/results/vl2/r3g_facestatic_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r3g_faceswap_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_faceswap_rot0_eval/gen_cues.parquet	57787098c571ed4ea3d2e9eac2b30f542d2a78ef5a994e4771f3613b4097606a	result file
+pipeline/results/vl2/r3g_faceswap_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_faceswap_rot0_eval/judge.parquet	4437fc47cd425e7a7b89e8d02930faf903d2d353e7549847a215df644180043b	result file
+pipeline/results/vl2/r3g_faceswap_rot0_eval/letter.csv	pipeline/results/vl2/r3g_faceswap_rot0_eval/letter.csv	0bc8242e7161eddc57e1808e2afb1b368644d237cfcb4b2412cd59e1e6bcdf8d	result file
+pipeline/results/vl2/r3g_faceswap_rot0_eval/lik.csv	pipeline/results/vl2/r3g_faceswap_rot0_eval/lik.csv	ef694e8fd8a9219be3c6616ef2a548b89cb8bfbe4204895a0d15141646a38c67	result file
+pipeline/results/vl2/r3g_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_rot0_eval/gen_cues.parquet	4ce63f4af180d836950f905dfb6b3137e8a3c040fb623c210ec13ce6ea006193	result file
+pipeline/results/vl2/r3g_rot0_eval/gen_cues_granite.parquet	pipeline/results/vl2/r3g_rot0_eval/gen_cues_granite.parquet	e6ba7c36d0f76e7eeaff8cbb16f3e13e7febe735eb33ec7900761430c57b6fee	result file
+pipeline/results/vl2/r3g_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_rot0_eval/judge.parquet	56c3d36f96496788368644dea1243cec7f0bbc61be615647eb6f80bdbc6a8bd7	result file
+pipeline/results/vl2/r3g_rot0_eval/judge_q32.parquet	pipeline/results/vl2/r3g_rot0_eval/judge_q32.parquet	59731bd9eb64f7f262da5d2b80f89651b3f92b8b67483260d2302d47e720fe9b	result file
+pipeline/results/vl2/r3g_rot0_eval/letter.csv	pipeline/results/vl2/r3g_rot0_eval/letter.csv	8c9eaf125fde5d50013dc6fa7ea0279a36300aee1977514b6d8c481864fa6a19	result file
+pipeline/results/vl2/r3g_rot0_eval/lik.csv	pipeline/results/vl2/r3g_rot0_eval/lik.csv	dc6b97ed0858e6fc14372d2670e6f8301a3abe2913f5ecc6aa74a7965d325ac4	result file
+pipeline/results/vl2/r3g_rot0_eval/reader.csv	pipeline/results/vl2/r3g_rot0_eval/reader.csv	984269f46286352f0599f73c3eea7a4ef011c727829533f42cfc4840210edc89	result file
+pipeline/results/vl2/r3g_s43_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_s43_rot0_eval/gen_cues.parquet	e684f0b10b25a35d9015ead5d59fc150bbaf5d96766a7bcb22ea0aa6ebd55a7f	result file
+pipeline/results/vl2/r3g_s43_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_s43_rot0_eval/judge.parquet	9ecd01b893da67579d5f340504f8a232d282915245aece2ae3dca1483dba14ca	result file
+pipeline/results/vl2/r3g_s43_rot0_eval/letter.csv	pipeline/results/vl2/r3g_s43_rot0_eval/letter.csv	64cda489fb05eca5310db9b526da4031d948854955c3709432b5a5703746853a	result file
+pipeline/results/vl2/r3g_s43_rot0_eval/lik.csv	pipeline/results/vl2/r3g_s43_rot0_eval/lik.csv	31aa0e326c3b5c71fbfddba8abb5a872bd9d993210271dab00a546e85b0d080f	result file
+pipeline/results/vl2/r3g_s43_rot0_eval/reader.csv	pipeline/results/vl2/r3g_s43_rot0_eval/reader.csv	8b678692c447cebf674ddba4c010ebc4ae2f9e679da9885d8dc0b667f75008eb	result file
+pipeline/results/vl2/r3g_s44_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r3g_s44_rot0_eval/gen_cues.parquet	4d0779bcc1cc32417f0e2ebf0c44879625daf97cbbd5ef2f89728b2d1c086cb9	result file
+pipeline/results/vl2/r3g_s44_rot0_eval/judge.parquet	pipeline/results/vl2/r3g_s44_rot0_eval/judge.parquet	e5dc27372506b2071e86b9a546cbd2a3b7fcf5691dda7c70ae0649b09d71f149	result file
+pipeline/results/vl2/r3g_s44_rot0_eval/letter.csv	pipeline/results/vl2/r3g_s44_rot0_eval/letter.csv	7219e05f59a6512974ba79b4940440b2f9f31269f849ad393e72a7a03e92d14c	result file
+pipeline/results/vl2/r3g_s44_rot0_eval/lik.csv	pipeline/results/vl2/r3g_s44_rot0_eval/lik.csv	124ac7382f4aef0359faf91903e297a7b9cf8197feb55f1c6116d344fa77023f	result file
+pipeline/results/vl2/r3g_s44_rot0_eval/reader.csv	pipeline/results/vl2/r3g_s44_rot0_eval/reader.csv	7702ac95e18e288fe5a7079bf1f622d78de0c7995bdce16b7a6590e950338992	result file
+pipeline/results/vl2/r4g_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r4g_rot0_eval/gen_cues.parquet	2ec74a0900bb45b19b3325fab9a3bbe03d0d36483b9fba8b364e63afce988eb6	result file
+pipeline/results/vl2/r4g_rot0_eval/judge.parquet	pipeline/results/vl2/r4g_rot0_eval/judge.parquet	03167b091b54ac71586507212300bc400e315b25d6cb58c5b57e35fae655c338	result file
+pipeline/results/vl2/r4g_rot0_eval/letter.csv	pipeline/results/vl2/r4g_rot0_eval/letter.csv	06e44add1d0ae5d1b257cbd03ce68c81125d9cf9080df1e38f52db4127b6d484	result file
+pipeline/results/vl2/r4g_rot0_eval/lik.csv	pipeline/results/vl2/r4g_rot0_eval/lik.csv	c7831ec65632c0c42da38c98f425354ea243180c4220067dc50764cf19d6fd15	result file
+pipeline/results/vl2/r4g_rot0_eval/reader.csv	pipeline/results/vl2/r4g_rot0_eval/reader.csv	157d231fecbfb7efb3a9577102ce8040a98d29f4df3092a2ad4c4f0996eba983	result file
+pipeline/results/vl2/r5g_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r5g_rot0_eval/gen_cues.parquet	5554bc3db4a4f93b8df643107afab890353d7bb970aa348969f563f4269228b1	result file
+pipeline/results/vl2/r5g_rot0_eval/judge.parquet	pipeline/results/vl2/r5g_rot0_eval/judge.parquet	f089a09a60710ce52dd349fbb0845383cc4177adf6f6243299ff0000b0b764c0	result file
+pipeline/results/vl2/r5g_rot0_eval/letter.csv	pipeline/results/vl2/r5g_rot0_eval/letter.csv	810f80ad80c1def6b24fdf007e55eb44da1b44d1c4396a8075bca3e9a679fa0a	result file
+pipeline/results/vl2/r5g_rot0_eval/lik.csv	pipeline/results/vl2/r5g_rot0_eval/lik.csv	e9689a2283ca1516439cbe656ef9bb12a37a66a78e2ffb94042c4d22f6f5a02c	result file
+pipeline/results/vl2/r5g_rot0_eval/reader.csv	pipeline/results/vl2/r5g_rot0_eval/reader.csv	a56ee2575bd51f4ca9c230827838de71e7e9a375e7e3ffc310cdb0d71899beec	result file
+pipeline/results/vl2/r5g_rot0_eval/replacement_map.csv	pipeline/results/vl2/r5g_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r6g_ep2_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r6g_ep2_rot0_eval/gen_cues.parquet	c88368ba63ce3426d8c613a93e05d3ee1d77bdc0ee6604708b7e26ec21400a30	result file
+pipeline/results/vl2/r6g_ep2_rot0_eval/judge.parquet	pipeline/results/vl2/r6g_ep2_rot0_eval/judge.parquet	e1631bce936a63de4b455124adf4033b8ed973e87c78251b1e004a3119567505	result file
+pipeline/results/vl2/r6g_ep2_rot0_eval/letter.csv	pipeline/results/vl2/r6g_ep2_rot0_eval/letter.csv	9ce7e6930d6bf9075817d6f263b05007d4421c270b17cf0f4075e0cececb3bab	result file
+pipeline/results/vl2/r6g_ep2_rot0_eval/lik.csv	pipeline/results/vl2/r6g_ep2_rot0_eval/lik.csv	06707025430d14c118b0cfbf846c7df9b3d3118a447d34b887fea497d098a857	result file
+pipeline/results/vl2/r6g_ep2_rot0_eval/replacement_map.csv	pipeline/results/vl2/r6g_ep2_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/r6g_rot0_eval/gen_cues.parquet	pipeline/results/vl2/r6g_rot0_eval/gen_cues.parquet	8b9533c2fd6c0aeebecc1381fd9862f163b1ef1dc83cec0451ed09c248bcd017	result file
+pipeline/results/vl2/r6g_rot0_eval/judge.parquet	pipeline/results/vl2/r6g_rot0_eval/judge.parquet	c707eada71ee43d422b436e8aac00f623bbd5f1ec7f556e4b7c1a038e16856af	result file
+pipeline/results/vl2/r6g_rot0_eval/letter.csv	pipeline/results/vl2/r6g_rot0_eval/letter.csv	e1537f08f6b2d0945ec45273eab31efcd1435d79b106b9827e1ecca6074dcd05	result file
+pipeline/results/vl2/r6g_rot0_eval/lik.csv	pipeline/results/vl2/r6g_rot0_eval/lik.csv	01fcc1044e106c78a9bdf3694c5477771fa4844fd2ea5a28a6ea82afd09c87a1	result file
+pipeline/results/vl2/r6g_rot0_eval/reader.csv	pipeline/results/vl2/r6g_rot0_eval/reader.csv	02327405cd0323d5e88f57203f1f972c2c8334727e0f4c6677aa20a29bff1f7d	result file
+pipeline/results/vl2/r6g_rot0_eval/replacement_map.csv	pipeline/results/vl2/r6g_rot0_eval/replacement_map.csv	f8fce7285c480765aab7fcb3f28eac01bd556636148fc2ae7dff68b47d0832f4	result file
+pipeline/results/vl2/reader_rot0.json	pipeline/results/vl2/reader_rot0.json	ee8df01e3234ae36955acd6fb8c9adae99d504ca1997f7d5f16fcc8d6ac3bea7	result file
+pipeline/results/vl2/review2_rot0.json	pipeline/results/vl2/review2_rot0.json	83ed19999880f97a765a525c9cc2f5a1883529a89323e0396adb3dcbb65b3a26	result file
+pipeline/results/vl2/review_nli_rot0.json	pipeline/results/vl2/review_nli_rot0.json	0b270e92f11beed10de2bd8d4f9957da53531389776ce68f1b6efd186f37f5ab	result file
+pipeline/results/vl2/review_rot0.json	pipeline/results/vl2/review_rot0.json	41e106e7f46ebef16e442e65b2de4dfa84c4d76907bbcbdec1ae4293c7e19601	result file
+pipeline/results/vl2/rface_rot0_eval/gen_cues.parquet	pipeline/results/vl2/rface_rot0_eval/gen_cues.parquet	943828214a98d631343c4a941cde42ff6218f42338863102a3a65bea07b7cb87	result file
+pipeline/results/vl2/rface_rot0_eval/judge.parquet	pipeline/results/vl2/rface_rot0_eval/judge.parquet	89f82906816e05634d690214911f9a9ba5ba483f53de41fe566431a41747aa2a	result file
+pipeline/results/vl2/rface_rot0_eval/letter.csv	pipeline/results/vl2/rface_rot0_eval/letter.csv	aeb573705fc1c5265cf9c51e63bcfe678ee33f06704a5932200002fe53dbff3e	result file
+pipeline/results/vl2/rface_rot0_eval/lik.csv	pipeline/results/vl2/rface_rot0_eval/lik.csv	b15b6b65de28805db4d2fb8e692be38f6301553756d0c326ea2627f9c83a682e	result file
+pipeline/results/vl2/rface_rot0_eval/reader.csv	pipeline/results/vl2/rface_rot0_eval/reader.csv	2f5ed5c6a2e7d28363a028643642644231b317899edf68a2cc44c5daa3bdd302	result file
+pipeline/results/vl2/score_extra_rot0.json	pipeline/results/vl2/score_extra_rot0.json	452af76e815162b0c8636400772939ed9675bf2f65481973bb9f69d55ddd91aa	result file
+pipeline/results/vl2/score_ginterv_rot0.json	pipeline/results/vl2/score_ginterv_rot0.json	76c655988d1f4afaa85bc484bb7e167c3025d581040d8b08b7844191dfd4ff27	result file
+pipeline/results/vl2/score_ladder_rot0.json	pipeline/results/vl2/score_ladder_rot0.json	5e845ba8d819b4978c83d487c146c20535254259cf5038bc224b4c9320e80aef	result file
+pipeline/results/vl2/tem_order_rot0.json	pipeline/results/vl2/tem_order_rot0.json	ec2663fa442eabf3fd6d6f188feb7522c4ba65d2e7592e66af612aae4efc90cb	result file
+pipeline/results/vl2/token_counts.json	pipeline/results/vl2/token_counts.json	5cae06968c37c199767ee8691957e2733457f98a679887464453c05708696ef9	result file
+pipeline/scripts/download_streams.py	-	-	written for the release
+pipeline/scripts/download_streams.py	pipeline/scripts/download_streams.py	8d97ad772a262bed4969efeee4c3f099fb44adfab85c381c5c8a530b70b88836	unchanged
+pipeline/scripts/make_acquisition_filelist.py	-	-	written for the release
+pipeline/si_moments/analysis_common.py	pipeline/si_moments/analysis_common.py	b161d6f4027f6e306a9d6d9428cb6f630321972d3109b886eb1b101ce31ec765	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/analysis_e1.py	pipeline/si_moments/analysis_e1.py	b0c674708c67868090d39bd651e168c446242ea3148340943588bbecca78b629	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/audit_manifest.py	pipeline/si_moments/audit_manifest.py	4727192b99b1bc181e4103aeee60d2ef9470cfba093b848cd8ef52c0d332b60e	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/baselines_cheap.py	pipeline/si_moments/baselines_cheap.py	e0e54db534d0d37c30d0916b1790638afea86bf012e3a6b7f2a8451ac6848832	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/build_2afc.py	pipeline/si_moments/build_2afc.py	d508e7a1fede020149560d0b68e3883b0322cd5a674fa46f21a39fc892c0a7f2	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/build_facedyn_data.py	pipeline/si_moments/build_facedyn_data.py	4e1b23d56dec1e58e5d8b05cbfe1df3d42d7c680c7453fed550fa3ef45616d0a	unchanged
+pipeline/si_moments/build_facedyn_split.py	pipeline/si_moments/build_facedyn_split.py	cd224aa6f058d43a00a4e97c1b412a49bb8266e5450813b4796695baddfa551f	wording rule of export_repo.py (1 lines differ)
+pipeline/si_moments/build_folds.py	pipeline/si_moments/build_folds.py	63740ebc198f1f87f0829b29408d5e023183bc518f38da925be1ae8f14f12b44	unchanged
+pipeline/si_moments/build_moment_table.py	pipeline/si_moments/build_moment_table.py	cd32d3f76588250e31b8e04741bb8f7c7687b97a763149a1ed0a3fc97e9a59b6	unchanged
+pipeline/si_moments/build_partition.py	pipeline/si_moments/build_partition.py	5f1d1206f7a858c9335fcec6c5dcae66329f9a0e7f3b97b86f58ef05db7e72de	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/crop_faces.py	pipeline/si_moments/crop_faces.py	b915bdaa0a76248439b041d4c5ffcd1d9862c2e180d36e2ed725d9ef89c8b995	unchanged
+pipeline/si_moments/cue_extras.py	pipeline/si_moments/cue_extras.py	b6e7c4f686940348ef995c099227d40e964e5f6eaea2dd226eb28a25cf582382	unchanged
+pipeline/si_moments/cue_ontology.py	pipeline/si_moments/cue_ontology.py	cda9efa26c229fe64488818cd9d6d2e58c0c6c53046db425a0f9a4f1137f340f	unchanged
+pipeline/si_moments/cut_upperbody.py	pipeline/si_moments/cut_upperbody.py	d69167fa790b3f4352b4782c1bca0c3e40f2edcfc766f8aa362c8d3b9b252e13	unchanged
+pipeline/si_moments/eval_gemma.py	pipeline/si_moments/eval_gemma.py	ca4c101608a85aceb59dece31c36f36767fc3eeea1709e5bfc5f004c9157fe26	unchanged
+pipeline/si_moments/eval_selected.py	pipeline/si_moments/eval_selected.py	fd3a6436c399d510657d6f40a71b4bc7a82428a80a90c7623ab61a232542057e	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/eval_vl2.py	pipeline/si_moments/eval_vl2.py	165551ade4144b4e4ac4840b3ecad15cd8f5e61fb8dc7f22497d5f93ad28cc1d	unchanged
+pipeline/si_moments/fx_core.py	pipeline/si_moments/fx_core.py	3444f64d1a220060c9ae84c669fcb78f6905a08444cee242ba07a0ea5a8f1fc7	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/gap_closure_vl2.py	pipeline/si_moments/gap_closure_vl2.py	83513d3f0eaef58e2292b7446cb89569cbdd2f60004e3add05568861d1e8f500	unchanged
+pipeline/si_moments/gemma_core.py	pipeline/si_moments/gemma_core.py	af3fcb98637b58c23bde4437e1dbdfe57011494f16d5b50637878b9cf5ba9016	unchanged
+pipeline/si_moments/gen_bench.py	pipeline/si_moments/gen_bench.py	18f69a8412536b5e6039addcd56a2c4a9bfe7dfa0bd351d99a5d90dc835f83ba	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/ginterv_score.py	pipeline/si_moments/ginterv_score.py	7bd61b68835819296294b9776d55c3fb68f8b26e953eabc00161f0a2aa19ec8e	unchanged
+pipeline/si_moments/hp_summary.py	pipeline/si_moments/hp_summary.py	5fd2bec70a9cabba6775994e992b86cb677b7e36a4caa5d642a198c37a5f0787	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/interv_seeds_score.py	pipeline/si_moments/interv_seeds_score.py	f396c89076254edd78654504ced385e83eb4a25130d7fa47109c83c1181f5b64	unchanged
+pipeline/si_moments/judge_compare.py	pipeline/si_moments/judge_compare.py	03286df480f20a83d3a22c86abb72b6d0a2e4d1bd91a2c32d3a952a7b77c2b3f	unchanged
+pipeline/si_moments/judge_vl2.py	pipeline/si_moments/judge_vl2.py	f348603c63adc93f334d221de197e2d2082b7801dfc84290027b9ba08894655b	unchanged
+pipeline/si_moments/letter_ans_score.py	pipeline/si_moments/letter_ans_score.py	73baa09d89bc61c7b6de3276af363f943de96501964161da84a73ccef01c5361	unchanged
+pipeline/si_moments/letter_prefill_gemma.py	pipeline/si_moments/letter_prefill_gemma.py	1bf43c8efba574cef27b589a7c360a38d1c8dbe172bef59fe6d3bf5e32371859	unchanged
+pipeline/si_moments/letter_start_gemma.py	pipeline/si_moments/letter_start_gemma.py	66f731ad11d73c290c642f3e70f667946aa07ceeb13a62aaa36f08f5068188ab	unchanged
+pipeline/si_moments/letter_tokens_gemma.py	pipeline/si_moments/letter_tokens_gemma.py	51f222ace463523adff5ebcb8439ddce751260507e4a44749f36b159ef8e509d	unchanged
+pipeline/si_moments/make_crop_retry.py	pipeline/si_moments/make_crop_retry.py	8b3dbe2aa0fd713816db34dc16630eb7527486afb66e15bdb8f6d3fcfa0cd409	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/make_crop_tasks.py	pipeline/si_moments/make_crop_tasks.py	d737edd1d8bd45e9489f6bdaae91d0d93a72e823183540ef82086240d21f70c3	unchanged
+pipeline/si_moments/make_face_track.py	pipeline/si_moments/make_face_track.py	637925d981fd543b90bf23752f71458ce553778b59ae0939682615a12b2d61d4	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/make_fixed_face.py	pipeline/si_moments/make_fixed_face.py	7852f1cfda989c3fd202360a9746fda65eda638d2ff0bed34ff285c4868af13e	unchanged
+pipeline/si_moments/make_fx_features.py	pipeline/si_moments/make_fx_features.py	96b9f67de7f25d86e3459c072edae60795b585993bd514e03df236a002b8dd9e	unchanged
+pipeline/si_moments/make_oh_features.py	pipeline/si_moments/make_oh_features.py	95599784897bd3cef6311de7084ff33cbf167910a432add6bf1794f0b4b9fafb	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/make_oh_text.py	pipeline/si_moments/make_oh_text.py	070bcc825ee8f1267584f03d2a74565eb53d0c596d4ae4ecd331acc75e861e09	unchanged
+pipeline/si_moments/make_omni_media.py	pipeline/si_moments/make_omni_media.py	8217ae3d1ba4b6a8ecc0517ca7014750a44a5e8d4560b6e49b2fe1e4cce1a519	unchanged
+pipeline/si_moments/make_qual_faces.py	pipeline/si_moments/make_qual_faces.py	ea568810d984bb45113b817127b608490e4b6644ee2ac8b7b469995d0e4d1a40	unchanged
+pipeline/si_moments/make_stream_status.py	pipeline/si_moments/make_stream_status.py	032b2d3f17f367ed79953113fabcbe23f7139676ed9bfcd9802cfa7dfd2c7a92	unchanged
+pipeline/si_moments/make_text_baselines.py	pipeline/si_moments/make_text_baselines.py	fd97227fcd66849ca6f38ddc3a9814cd2ff1bd8dc47f6dc368f40ac0251628e7	unchanged
+pipeline/si_moments/materialize_ming.py	pipeline/si_moments/materialize_ming.py	b1672d568cb2581bd4e06648e7819ff738868d2a2a45f8d730ca38ab66675d39	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/oh_cue_agreement.py	pipeline/si_moments/oh_cue_agreement.py	1cd97046a21873c620fc775cf649414c130207436602af48dc428a1cb269b6be	unchanged
+pipeline/si_moments/omni_core.py	pipeline/si_moments/omni_core.py	f9f970f8598bc4f17cf24115dafd2f22620a9a65b4f8e3a4678f98179047c686	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/parse_cues.py	pipeline/si_moments/parse_cues.py	1c071318c53ba678c80030badc55e6b17674be97378135277bd18eda248ea3e5	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/parse_cues.py (marker)	pipeline/si_moments/parse_cues.py	-	one observer's note replaced by a marker; restored by steps/restore_note.py
+pipeline/si_moments/parse_gen_cues.py	pipeline/si_moments/parse_gen_cues.py	aacabbb309c6d8c0ad0d5c422c9a688b4064934ef3e761e650b71bb1463ae9b4	unchanged
+pipeline/si_moments/reader_vl2.py	pipeline/si_moments/reader_vl2.py	41d4a32691f7b245856481753d9ac78e6b36805eeb4428dd56db29d7c4c90710	unchanged
+pipeline/si_moments/review2_analyses.py	pipeline/si_moments/review2_analyses.py	c1e12fb806facf2187681230bb88cca7fbad33c166b42e634170a070c948aee4	unchanged
+pipeline/si_moments/review_extras.py	pipeline/si_moments/review_extras.py	097f479a126e7931dd7c47c940adc013198101c1784ea21982332d554b14c96f	unchanged
+pipeline/si_moments/run_omni.py	pipeline/si_moments/run_omni.py	0ccb9106bacfeb0619399720d8f4573b80e93af599d120fdb64a0e1005cdf619	path -> ROOT (1 occurrences, 3 lines differ)
+pipeline/si_moments/score_vl2.py	pipeline/si_moments/score_vl2.py	fa1b7ded794054fbf1472edda8cba3e616cf7c6de0027ed642fda0c2e37d34f1	unchanged
+pipeline/si_moments/si_root.py	-	-	written for the release (root of all paths)
+pipeline/si_moments/state_match_nli.py	pipeline/si_moments/state_match_nli.py	e348c9d9d372419ddf17684ac3a1e40685bf7b02796a106a58711f490cd20aad	unchanged
+pipeline/si_moments/tem_order.py	pipeline/si_moments/tem_order.py	52e27e307384fb801e1bf656794e215d452b5686349c63bdd27e88d199f68b56	unchanged
+pipeline/si_moments/test_extras.py	pipeline/si_moments/test_extras.py	3de53ef21e01976937fb679e1b86b496898dc73ca3c70afb3237d600d86f3695	unchanged
+pipeline/si_moments/token_counts.py	pipeline/si_moments/token_counts.py	c88306159e436de70f15d55a74adb2184c3974d5a9dfa776ae2e6c88442bfc7f	path -> ROOT (1 occurrences, 2 lines differ)
+pipeline/si_moments/train_gemma.py	pipeline/si_moments/train_gemma.py	d0ba5d4f9101d00e610198fbd62395a74b885bbc703ec9476a9007ef8c610b04	unchanged
+pipeline/si_moments/train_vl2.py	pipeline/si_moments/train_vl2.py	1307d37158c09866b709f93d3e7c311404e229f2ccbe9fa67d39ff9b6769818a	unchanged
+pipeline/si_moments/vl2_core.py	pipeline/si_moments/vl2_core.py	58155f294fe46c763a628a1669e786b4d545c26d71ee6d03cf4e588e8f8c489f	path -> ROOT (1 occurrences, 2 lines differ)
+steps/0_environments.sh	-	-	written for the release
+steps/1_download_dataset.sh	-	-	written for the release
+steps/2_prepare_data.sh	-	-	written for the release
+steps/3_download_models.sh	-	-	written for the release
+steps/4_train.sh	-	-	written for the release
+steps/5_inference.sh	-	-	written for the release
+steps/6_score.sh	-	-	written for the release
+steps/7_paper.sh	-	-	written for the release
+steps/manifest.py	-	-	written for the release
+steps/new_root.sh	-	-	written for the release
+steps/paper_end.py	-	-	written for the release
+steps/restore_note.py	-	-	written for the release
+steps/run_registry.py	-	-	written for the release
+steps/specs/1_download_dataset.json	-	-	written for the release
+steps/specs/1_download_dataset_audio.json	-	-	written for the release
+steps/specs/1_download_dataset_smplh.json	-	-	written for the release
+steps/specs/2_prepare_data.json	-	-	written for the release
+steps/specs/4_train.json	-	-	written for the release
+steps/specs/5_inference.json	-	-	written for the release
+steps/specs/6_score.json	-	-	written for the release

@@ -1,0 +1,22 @@
+# outputs of running the steps in this folder
+manifests_out/
+paper/rebuild/
+paper/_work/
+pipeline/paper/ijcv/
+jobs/logs/
+__pycache__/
+# created by the reader: dataset, third-party code, model cache, environments
+/data/
+/code/
+/models/hf/
+/env/
+/env_vl2/
+/env_vllm/
+/env_vllm_extra/
+/env_ming/
+/env_vl3_extra/
+/env_oh_extra/
+/env_tex/
+/omnihead/
+# marker of the build script (not part of the release)
+/.release_build

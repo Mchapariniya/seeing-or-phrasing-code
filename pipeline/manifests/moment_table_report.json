@@ -1,0 +1,46 @@
+{
+  "rows_retrieved": {
+    "1P-IS": 660,
+    "1P-R": 660,
+    "3P-IS": 4976,
+    "3P-R": 4976,
+    "3P-V": 4972
+  },
+  "exact_duplicate_rows_dropped": 0,
+  "reversed_rows": {
+    "total": 36,
+    "repaired": 36,
+    "invalid": 0
+  },
+  "events_total": 4974,
+  "events_paired_1p3p": 655,
+  "overlapping_event_pairs": 14,
+  "events_with_target_vad": 4956,
+  "unique_spans": {
+    "3P-IS": 4971,
+    "1P-IS": 655
+  },
+  "zero_duration_spans": {
+    "3P": 198,
+    "1P": 4
+  },
+  "positive_duration_spans": {
+    "3P": 4761,
+    "1P": 651
+  },
+  "median_span_s": {
+    "3P": 3.0,
+    "1P": 4.0
+  },
+  "span_kind_counts": {
+    "interval": 4764,
+    "point": 198,
+    "repaired": 12
+  },
+  "vad_state_counts": {
+    "listening": 1449,
+    "both": 2199,
+    "speaking": 1243,
+    "neither": 65
+  }
+}

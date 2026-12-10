@@ -1,0 +1,183 @@
+{
+ "env": {
+  "kind": "value",
+  "value": {
+   "ffmpeg": "9.0.2",
+   "key": {
+    "accelerate": "1.15.0",
+    "av": "13.1.0",
+    "huggingface_hub": "2.4.0",
+    "marlin-pytorch": "0.3.4",
+    "matplotlib": "3.10.7",
+    "numpy": "2.5.4",
+    "opencv-python": "4.12.0.88",
+    "pandas": "2.3.3",
+    "peft": "0.21.2",
+    "pyarrow": "25.0.0",
+    "qwen-omni-utils": "0.0.9",
+    "safetensors": "0.8.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "sentence-transformers": "6.2.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.6.0+cu124",
+    "torchaudio": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "transformers": "5.22.1"
+   },
+   "python": "3.12.16",
+   "torch_cuda": "12.4"
+  }
+ },
+ "env.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 146,
+   "packages_sha256": "ad99ddd7e287044aff96c286c93f6e07bd9a4db5cf6fd1ffd1547abb6813d008"
+  }
+ },
+ "env_ming": {
+  "kind": "value",
+  "value": {
+   "ffmpeg": "9.0.2",
+   "key": {
+    "accelerate": "1.15.0",
+    "decord": "0.6.0",
+    "flash-attn": "2.3.6",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4",
+    "peft": "0.13.2",
+    "tokenizers": "0.20.3",
+    "torch": "2.1.2+cu121",
+    "torchvision": "0.16.2+cu121",
+    "transformers": "4.45.0"
+   },
+   "python": "3.10.22",
+   "torch_cuda": "12.1"
+  }
+ },
+ "env_ming.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 100,
+   "packages_sha256": "7fab2a94018579e8648e21d846be5601172aa37bb46e1c146871bedc1c2585d8"
+  }
+ },
+ "env_oh_extra.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 6,
+   "packages_sha256": "8847d3d83347d00abfe8d7c787788be67b99172a02742d7b3933b862ed2c5b76"
+  }
+ },
+ "env_tex": {
+  "kind": "value",
+  "value": {
+   "tectonic": "Tectonic 0.17.0"
+  }
+ },
+ "env_vl2": {
+  "kind": "value",
+  "value": {
+   "ffmpeg": "9.0.2",
+   "key": {
+    "accelerate": "0.26.1",
+    "decord": "0.6.0",
+    "imageio": "2.34.0",
+    "numpy": "1.24.4",
+    "opencv-python-headless": "4.9.0.80",
+    "peft": "0.10.0",
+    "timm": "1.0.3",
+    "tokenizers": "0.19.1",
+    "torch": "2.2.0+cu121",
+    "torchvision": "0.17.0+cu121",
+    "transformers": "4.40.0"
+   },
+   "python": "3.10.22",
+   "torch_cuda": "12.1"
+  }
+ },
+ "env_vl2.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 74,
+   "packages_sha256": "17deed59eb9afd609ec8b351d32a42b8cb560af11e56c9b7e319c6017cf182da"
+  }
+ },
+ "env_vl3_extra.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 4,
+   "packages_sha256": "0e54976ee25a4e34cf8eb471fc6e866f9eb143188a60909ed4494d28c73146f0"
+  }
+ },
+ "env_vllm": {
+  "kind": "value",
+  "value": {
+   "ffmpeg": null,
+   "key": {
+    "av": "19.0.2",
+    "flashinfer-python": "0.7.0.post1",
+    "huggingface_hub": "2.4.0",
+    "numpy": "2.3.5",
+    "openai": "3.59.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.13.0",
+    "torchvision": "0.28.0",
+    "transformers": "5.19.0",
+    "triton": "3.7.1",
+    "vllm": "0.32.0"
+   },
+   "python": "3.12.16",
+   "torch_cuda": "13.0"
+  }
+ },
+ "env_vllm.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 206,
+   "packages_sha256": "ab6b4299482c17e56107d5341b340c1abc2a2901edaa9d8af4be9c3cca7cf06d"
+  }
+ },
+ "env_vllm_extra.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 2,
+   "packages_sha256": "dac06343fc50a713fbfa7ed4545ed63928476054a39c9c0c843d8b35b011b944"
+  }
+ },
+ "omnihead": {
+  "kind": "value",
+  "value": {
+   "ffmpeg": null,
+   "key": {
+    "av": "17.1.0",
+    "lmdb": "2.3.0",
+    "numpy": "2.2.6",
+    "omnihead": "0.1.0",
+    "opencv-python": "5.0.0.93",
+    "timm": "1.0.28",
+    "torch": "2.5.1",
+    "torchvision": "0.20.1",
+    "ultralytics": "8.4.108"
+   },
+   "python": "3.10.14",
+   "torch_cuda": "12.4"
+  }
+ },
+ "omnihead.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 95,
+   "packages_sha256": "746b9f98602145377639114a19a350de97ee17c882fb0c0b438f196c627ca975"
+  }
+ },
+ "pymupdf.packages": {
+  "kind": "value",
+  "value": {
+   "n_packages": 1,
+   "packages_sha256": "a5ef33e9604217081f104d39e3be5b7ba4efad2c9c496e148461772673b9f02d"
+  }
+ }
+}

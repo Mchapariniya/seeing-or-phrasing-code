@@ -1,0 +1,109 @@
+{
+ "args": {
+  "tag": "r1blank_f50_rot0",
+  "rung": "R1",
+  "rotation": 0,
+  "epochs": 4,
+  "bs": 2,
+  "accum": 16,
+  "lr": 0.0002,
+  "proj_lr": 2e-05,
+  "rank": 8,
+  "alpha": 16,
+  "limit": 0,
+  "no_transcript": false,
+  "seed": 42,
+  "dry_run": false,
+  "save_epochs": true,
+  "hold_frac": 0.2,
+  "hold_by": "events",
+  "train_frac": 0.5,
+  "freeze_projector": true,
+  "dropout": 0.1,
+  "weight_decay": 0.0,
+  "val_every": 25,
+  "val_n": 300,
+  "val_letter": 150,
+  "no_save": false,
+  "face_proj_lr": 0.0001,
+  "split_seed": null,
+  "face_only": false,
+  "blank_video": true
+ },
+ "n_train": 1564,
+ "n_val": 820,
+ "log": [
+  {
+   "step": 0,
+   "val_loss": 3.023430137634277,
+   "val_letter": 0.5933333333333334
+  },
+  {
+   "step": 25,
+   "epoch_frac": 0.512,
+   "val_loss": 1.3439710438251495
+  },
+  {
+   "epoch": 1,
+   "step": 49,
+   "train_loss": 1.569456560227572,
+   "val_loss": 1.3060551170508068,
+   "val_letter": 0.7466666666666667,
+   "seconds": 1542.1119899749756
+  },
+  {
+   "step": 50,
+   "epoch_frac": 1.02,
+   "val_loss": 1.3049651718139648
+  },
+  {
+   "step": 75,
+   "epoch_frac": 1.532,
+   "val_loss": 1.2923921970526377
+  },
+  {
+   "epoch": 2,
+   "step": 98,
+   "train_loss": 1.1904256558021926,
+   "val_loss": 1.2931161963939666,
+   "val_letter": 0.74,
+   "seconds": 3165.4861238002777
+  },
+  {
+   "step": 100,
+   "epoch_frac": 2.041,
+   "val_loss": 1.3047492281595865
+  },
+  {
+   "step": 125,
+   "epoch_frac": 2.552,
+   "val_loss": 1.3970087416966757
+  },
+  {
+   "epoch": 3,
+   "step": 147,
+   "train_loss": 0.8703216795268875,
+   "val_loss": 1.3776843734582265,
+   "val_letter": 0.72,
+   "seconds": 4894.689911842346
+  },
+  {
+   "step": 150,
+   "epoch_frac": 3.061,
+   "val_loss": 1.3920887541770934
+  },
+  {
+   "step": 175,
+   "epoch_frac": 3.573,
+   "val_loss": 1.5496279104550679
+  },
+  {
+   "epoch": 4,
+   "step": 196,
+   "train_loss": 0.6029804853527138,
+   "val_loss": 1.5465766636530558,
+   "val_letter": 0.72,
+   "seconds": 6522.591955900192
+  }
+ ]
+}

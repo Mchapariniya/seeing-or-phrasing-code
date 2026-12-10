@@ -1,0 +1,40 @@
+{
+ "args": {
+  "tag": "r1_rot0",
+  "rung": "R1",
+  "rotation": 0,
+  "epochs": 3,
+  "bs": 2,
+  "accum": 16,
+  "lr": 0.0002,
+  "proj_lr": 2e-05,
+  "rank": 64,
+  "alpha": 128,
+  "limit": 0,
+  "no_transcript": false,
+  "seed": 42,
+  "dry_run": false
+ },
+ "n_train": 3735,
+ "n_val": 213,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 1.3872722472508918,
+   "val_loss": 1.6242391657829285,
+   "seconds": 3203.983017206192
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.8848369227646505,
+   "val_loss": 1.7149146831035613,
+   "seconds": 6247.1779708862305
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3262793706187568,
+   "val_loss": 2.103727263212204,
+   "seconds": 9410.786320209503
+  }
+ ]
+}

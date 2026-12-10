@@ -1,0 +1,837 @@
+{
+ "cue_parse_of_answers": {
+  "files": {
+   "pipeline/results/vl2/base_const_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/base_retr_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_gemma_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_ming_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_nemo_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_omni_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_vl32_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_vl3_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_vl_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31base_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31baseblank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31blank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31blank_s43_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31blank_s44_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyblank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyperson_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodystatic_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyswap_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_s43_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_s44_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r0_noT_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r0_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r0blank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_f25_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_f50_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_noT_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_s43_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_s44_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyblank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyperson_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodystatic_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyswap_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_f25_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_f50_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_noT_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1oh_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1oh_txtswap_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1paper_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r2g_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r2g_s43_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r2g_s44_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3e_projT_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_bodyblank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_bodyswap_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_faceblank_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_faceperson_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_facestatic_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_faceswap_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_s43_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_s44_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r4g_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r5g_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r6g_ep2_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r6g_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/rface_rot0_eval/gen_cues.parquet": {
+    "moments": 782,
+    "rows": 782
+   }
+  },
+  "glob": "pipeline/results/vl2/*/gen_cues.parquet",
+  "kind": "rows_glob",
+  "n": 74
+ },
+ "judge": {
+  "files": {
+   "pipeline/results/vl2/base_const_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/base_retr_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_gemma_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_ming_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_nemo_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_omni_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_vl32_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_vl3_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/bench_vl_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31base_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31baseblank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31blank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31blank_s43_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31blank_s44_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyblank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyperson_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodystatic_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_bodyswap_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_s43_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/g31body_s44_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r0_noT_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r0_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r0blank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_f25_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_f50_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_noT_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_s43_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1blank_s44_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyblank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyperson_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyshuffle_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodystatic_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_bodyswap_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_f25_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_f50_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_noT_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyblank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyperson_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyshuffle_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodystatic_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_bodyswap_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s43_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyblank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyperson_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyshuffle_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodystatic_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_bodyswap_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1g_s44_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1oh_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1oh_txtswap_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r1paper_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r2g_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r2g_s43_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r2g_s44_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3e_projT_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_bodyblank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_bodyswap_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_faceblank_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_faceperson_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_facestatic_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_faceswap_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_s43_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r3g_s44_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r4g_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r5g_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r6g_ep2_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/r6g_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   },
+   "pipeline/results/vl2/rface_rot0_eval/judge.parquet": {
+    "moments": 782,
+    "rows": 782
+   }
+  },
+  "glob": "pipeline/results/vl2/*/judge.parquet",
+  "kind": "rows_glob",
+  "n": 74
+ },
+ "summary_files": {
+  "files": {
+   "pipeline/results/vl2/cue_extras_rot0.json": "faf62dd88b6273822a652479d7e8863c9153bbcd1d05d1182657d716064ab3b5",
+   "pipeline/results/vl2/extras_rot0.json": "56cec7a6106ac6c91e1f90dbeef6b1ed8e10569728264d9f174e2687253519d1",
+   "pipeline/results/vl2/ginterv_regions_rot0.json": "2639858f6d341e1d8d35fec8990b8d9c1fce46e257fdeea8140947d7c9e0bc97",
+   "pipeline/results/vl2/interv_seeds_rot0.json": "23f22cf5aff0b021a36ebcd13759f25f7389599cdfec26683bbd3a13cba8892f",
+   "pipeline/results/vl2/letter_ans_rot0.json": "af5884273ecc51c7c20fc4b7255ed363bf7a86a02cd6073dae7ba99b53967355",
+   "pipeline/results/vl2/oh_cues.json": "76b78b1ecc935ed81ea4d1e2890a0da1acf96ce443b306d367f7cca854624b50",
+   "pipeline/results/vl2/reader_rot0.json": "ee8df01e3234ae36955acd6fb8c9adae99d504ca1997f7d5f16fcc8d6ac3bea7",
+   "pipeline/results/vl2/review2_rot0.json": "83ed19999880f97a765a525c9cc2f5a1883529a89323e0396adb3dcbb65b3a26",
+   "pipeline/results/vl2/review_rot0.json": "41e106e7f46ebef16e442e65b2de4dfa84c4d76907bbcbdec1ae4293c7e19601",
+   "pipeline/results/vl2/score_extra_rot0.json": "452af76e815162b0c8636400772939ed9675bf2f65481973bb9f69d55ddd91aa",
+   "pipeline/results/vl2/score_ginterv_rot0.json": "76c655988d1f4afaa85bc484bb7e167c3025d581040d8b08b7844191dfd4ff27",
+   "pipeline/results/vl2/score_ladder_rot0.json": "5e845ba8d819b4978c83d487c146c20535254259cf5038bc224b4c9320e80aef",
+   "pipeline/results/vl2/tem_order_rot0.json": "ec2663fa442eabf3fd6d6f188feb7522c4ba65d2e7592e66af612aae4efc90cb"
+  },
+  "kind": "sha256"
+ },
+ "text_reader": {
+  "files": {
+   "pipeline/results/vl2/base_const_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/base_retr_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/bench_gemma_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/bench_ming_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/bench_nemo_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/bench_omni_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/bench_vl32_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/bench_vl3_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/bench_vl_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31base_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31baseblank_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31blank_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31blank_s43_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31blank_s44_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_bodyblank_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_bodyperson_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_bodyshuffle_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_bodystatic_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_bodyswap_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_s43_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/g31body_s44_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r0_noT_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r0_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r0blank_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1blank_f25_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1blank_f50_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1blank_noT_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1blank_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1blank_s43_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1blank_s44_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1g_f25_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1g_f50_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1g_noT_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1g_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1g_s43_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1g_s44_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1oh_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r1paper_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r2g_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r2g_s43_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r2g_s44_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r3e_projT_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r3g_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r3g_s43_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r3g_s44_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r4g_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r5g_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/r6g_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   },
+   "pipeline/results/vl2/rface_rot0_eval/reader.csv": {
+    "moments": 782,
+    "rows": 9384
+   }
+  },
+  "glob": "pipeline/results/vl2/*/reader.csv",
+  "kind": "rows_glob",
+  "n": 51
+ }
+}

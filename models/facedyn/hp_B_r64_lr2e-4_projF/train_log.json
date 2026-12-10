@@ -1,0 +1,116 @@
+{
+ "args": {
+  "tag": "hp_B_r64_lr2e-4_projF",
+  "rung": "R1",
+  "rotation": 0,
+  "epochs": 3,
+  "bs": 2,
+  "accum": 16,
+  "lr": 0.0002,
+  "proj_lr": 2e-05,
+  "rank": 64,
+  "alpha": 128,
+  "limit": 0,
+  "no_transcript": false,
+  "seed": 42,
+  "dry_run": false,
+  "save_epochs": false,
+  "hold_frac": 0.2,
+  "hold_by": "events",
+  "freeze_projector": true,
+  "dropout": 0.05,
+  "weight_decay": 0.0,
+  "val_every": 25,
+  "val_n": 300,
+  "val_letter": 150,
+  "no_save": true
+ },
+ "n_train": 3128,
+ "n_val": 820,
+ "log": [
+  {
+   "step": 0,
+   "val_loss": 2.9918759552637737,
+   "val_letter": 0.6533333333333333
+  },
+  {
+   "step": 25,
+   "epoch_frac": 0.256,
+   "val_loss": 1.3439027047157288
+  },
+  {
+   "step": 50,
+   "epoch_frac": 0.512,
+   "val_loss": 1.2629211727778118
+  },
+  {
+   "step": 75,
+   "epoch_frac": 0.767,
+   "val_loss": 1.2691353452205658
+  },
+  {
+   "epoch": 1,
+   "step": 98,
+   "train_loss": 1.3979457106507953,
+   "val_loss": 1.2567595593134562,
+   "val_letter": 0.7466666666666667,
+   "seconds": 3010.7642822265625
+  },
+  {
+   "step": 100,
+   "epoch_frac": 1.02,
+   "val_loss": 1.2431669012705484
+  },
+  {
+   "step": 125,
+   "epoch_frac": 1.276,
+   "val_loss": 1.3073799264431
+  },
+  {
+   "step": 150,
+   "epoch_frac": 1.532,
+   "val_loss": 1.292091226975123
+  },
+  {
+   "step": 175,
+   "epoch_frac": 1.788,
+   "val_loss": 1.2696525367101033
+  },
+  {
+   "epoch": 2,
+   "step": 196,
+   "train_loss": 0.881595828725249,
+   "val_loss": 1.2776877828439077,
+   "val_letter": 0.75,
+   "seconds": 6001.026575803757
+  },
+  {
+   "step": 200,
+   "epoch_frac": 2.041,
+   "val_loss": 1.3682734672228496
+  },
+  {
+   "step": 225,
+   "epoch_frac": 2.297,
+   "val_loss": 1.560770792166392
+  },
+  {
+   "step": 250,
+   "epoch_frac": 2.552,
+   "val_loss": 1.5951711014906564
+  },
+  {
+   "step": 275,
+   "epoch_frac": 2.808,
+   "val_loss": 1.596498673359553
+  },
+  {
+   "epoch": 3,
+   "step": 294,
+   "train_loss": 0.3267006149082004,
+   "val_loss": 1.5964019374052683,
+   "val_letter": 0.7633333333333333,
+   "seconds": 8981.456099033356
+  }
+ ]
+}

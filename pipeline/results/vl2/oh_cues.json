@@ -1,0 +1,175 @@
+{
+ "_n": 4730,
+ "rows": [
+  {
+   "cue": "head_nod",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.7563837513608258,
+   "lo": 0.7284112834134037,
+   "hi": 0.7874144454366928,
+   "n_pos": 383,
+   "n_comp_pos": 23
+  },
+  {
+   "cue": "head_shake",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.7934441332993902,
+   "lo": 0.7650506579772867,
+   "hi": 0.8216708152309682,
+   "n_pos": 279,
+   "n_comp_pos": 20
+  },
+  {
+   "cue": "head_tilt",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.640854721044278,
+   "lo": 0.6241006011213797,
+   "hi": 0.6609753773145178,
+   "n_pos": 823,
+   "n_comp_pos": 20
+  },
+  {
+   "cue": "head_turn_away",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.6566958189266932,
+   "lo": 0.6309847887699516,
+   "hi": 0.6935031681348689,
+   "n_pos": 271,
+   "n_comp_pos": 19
+  },
+  {
+   "cue": "brows_raise",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.6910577941063053,
+   "lo": 0.6623117298590606,
+   "hi": 0.723718303266837,
+   "n_pos": 739,
+   "n_comp_pos": 19
+  },
+  {
+   "cue": "brows_frown",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.694856966334939,
+   "lo": 0.661835605189418,
+   "hi": 0.7219397933686423,
+   "n_pos": 561,
+   "n_comp_pos": 19
+  },
+  {
+   "cue": "mouth_smile",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.794030767569173,
+   "lo": 0.7624512940245416,
+   "hi": 0.8216139219869397,
+   "n_pos": 437,
+   "n_comp_pos": 20
+  },
+  {
+   "cue": "mouth_laugh",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.8127147589555771,
+   "lo": 0.760940846059848,
+   "hi": 0.8562007788493722,
+   "n_pos": 159,
+   "n_comp_pos": 20
+  },
+  {
+   "cue": "mouth_lip_press",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.5318843387499091,
+   "lo": 0.4879321470337663,
+   "hi": 0.5655463675690692,
+   "n_pos": 357,
+   "n_comp_pos": 19
+  },
+  {
+   "cue": "eyes_close_or_blink",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.5816455013615897,
+   "lo": 0.5378671891149313,
+   "hi": 0.6165235654075517,
+   "n_pos": 317,
+   "n_comp_pos": 19
+  },
+  {
+   "cue": "eyes_look_away",
+   "condition": "improvised",
+   "n": 3827,
+   "auc": 0.6633904145868775,
+   "lo": 0.6343762484937986,
+   "hi": 0.6843289598566913,
+   "n_pos": 596,
+   "n_comp_pos": 23
+  },
+  {
+   "cue": "head_nod",
+   "condition": "naturalistic",
+   "n": 903,
+   "auc": 0.7556180946424849,
+   "lo": 0.6835187835061328,
+   "hi": 0.8146210708552816,
+   "n_pos": 123,
+   "n_comp_pos": 36
+  },
+  {
+   "cue": "head_tilt",
+   "condition": "naturalistic",
+   "n": 903,
+   "auc": 0.6366149052716217,
+   "lo": 0.549001760213226,
+   "hi": 0.7380665663416008,
+   "n_pos": 99,
+   "n_comp_pos": 26
+  },
+  {
+   "cue": "brows_raise",
+   "condition": "naturalistic",
+   "n": 903,
+   "auc": 0.7067078215490358,
+   "lo": 0.6214990550531916,
+   "hi": 0.7812668464219921,
+   "n_pos": 76,
+   "n_comp_pos": 25
+  },
+  {
+   "cue": "mouth_smile",
+   "condition": "naturalistic",
+   "n": 903,
+   "auc": 0.7155629768975502,
+   "lo": 0.6538686204542677,
+   "hi": 0.7798525327124998,
+   "n_pos": 121,
+   "n_comp_pos": 35
+  },
+  {
+   "cue": "mouth_laugh",
+   "condition": "naturalistic",
+   "n": 903,
+   "auc": 0.7975561933137625,
+   "lo": 0.7302471053483268,
+   "hi": 0.8652945139724635,
+   "n_pos": 116,
+   "n_comp_pos": 35
+  },
+  {
+   "cue": "eyes_look_away",
+   "condition": "naturalistic",
+   "n": 903,
+   "auc": 0.6720043437238531,
+   "lo": 0.6156247229966324,
+   "hi": 0.7215871360021279,
+   "n_pos": 149,
+   "n_comp_pos": 43
+  }
+ ]
+}

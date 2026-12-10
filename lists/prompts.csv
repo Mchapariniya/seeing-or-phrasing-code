@@ -1,0 +1,65 @@
+name,source,text
+answer_form,pipeline/si_moments/build_facedyn_data.py:19,"Answer in exactly this form:
+Behaviour: <one or two sentences>
+State: <one sentence>"
+opening_sentence,pipeline/si_moments/vl2_core.py:54,The video shows the TARGET person in a two-person conversation; it ends at the moment of interest.
+opening_sentence_with_face_stream,pipeline/si_moments/vl2_core.py:55,The video shows the TARGET person in a two-person conversation; it ends at the moment of interest. A second video shows a close-up of the TARGET person's face over the same seconds.
+letter_readout_question,pipeline/si_moments/eval_vl2.py:17,Which option best matches an observer's interpretation of the TARGET person's internal state at the moment of interest?
+cue_parser_system,pipeline/si_moments/parse_cues.py:17,You are a careful annotator of nonverbal behaviour. You output only JSON.
+judge_event_extraction,pipeline/si_moments/judge_vl2.py:24,"Below is a description of a video clip:
+Video Description: {caption}
+
+Extract at most 10 key events related to visible behaviour (facial actions, gaze, head, hand and body movements) from the above video description paragraph. Requirements:
+- An event must include a specific action or motion (NOT STATIC INFORMATION). DON'T repeat same events.
+- Every event is represented by a brief sentence within 10 words, with a subject, a predicate, and optionally an object, avoid unnecessary appearance descriptions.
+- Every event must be atomic, meaning that it cannot be further split into multiple events.
+- Scene cuts and camera motions are NOT events.
+- Substitute pronouns by the nouns they refer to.
+
+Please generate the response in the form of a Python dictionary string with keys ""events"". The value of ""events"" is a List(str), of which each item is an event. DO NOT PROVIDE ANY OTHER OUTPUT TEXT OR EXPLANATION. Only provide the Python dictionary string. For example, your response should look like this: {{""events"": [event1, event2, ...]}}"
+judge_event_relation,pipeline/si_moments/judge_vl2.py:35,"Given two lists of events. For each pair of events (one from each list), classify the relationship between the events into three classes: Same Meaning, Opposite Meaning, No Relation.
+- ""Same Meaning"" means that the first event and the second event share similar facial actions or emotions, even if not identical in overall meaning.
+- ""Opposite Meaning"" means that the first event and the second event have opposite meanings.
+- ""No Relation"" means that there is no clear relation between the first event and the second event.
+
+List 1 (Pred Events):
+{pred}
+
+List 2 (GT Events):
+{gt}
+
+Output a JSON formed as:
+{{""event_pairs"": [
+{{""pred_event"": ""copy an event from List 1 here"",
+""gt_events"": [
+{{""gt_event"": ""copy an event from List 2 here"",
+""relationship"": ""put class name here""}}, ... ]
+}}, ... ]}}"
+judge_alignment,pipeline/si_moments/judge_vl2.py:41,"You are an AI assistant that reformats generated text to match the reference text format while preserving the original meaning. Your task is to ensure that the 'generated_text' is aligned with the 'reference_text' in both formatting and expression style. The final output should be a single sentence, matching the style of the reference. Reference Text: {reference} Generated Text: {predicted}."
+judge_visual_question,pipeline/si_moments/judge_vl2.py:78,"Please evaluate the following video-based question-answer pair:
+
+Question: {question}
+Correct Answer: {answer}
+Predicted Answer: {pred}
+
+{tail}DO NOT PROVIDE ANY OTHER OUTPUT TEXT OR EXPLANATION. Only provide the Python dictionary string. For example, your response should look like this: {{''score': 4.8}}."
+frozen_study_state_question,pipeline/si_moments/run_omni.py:27,Which option best matches an observer's interpretation of the TARGET participant's internal state during the marked interval?
+cue_parser_prompt_rules,pipeline/si_moments/parse_cues.py:18,"Below is a description of a person's visible behaviour during a moment of a two-person conversation, written by a human observer about the TARGET participant.
+
+Extract every visible behaviour of the TARGET as a list of cues from this closed ontology (region -> action):
+{ontology}
+
+Rules:
+- ""region"" MUST be one of: head, brows, eyes, mouth, hands, posture. Shoulders, torso, breathing and sitting belong to ""posture""; arms belong to ""hands""; eyebrows/forehead belong to ""brows"".
+- ""action"" MUST be one of the listed actions for that region, or ""other"".
+- hands/self_touch = any hand placed on or touching the person's OWN body: face, chin, cheek, head, hair, neck, chest, heart, belly, knee. hands/clasp = the two hands holding, folding, clasping or clenching EACH OTHER. ""hand near the belly"" or ""hands on the head"" is self_touch, not clasp.
+- Turning the head to look somewhere is eyes/look_away (or eyes/look_at_partner), not head/tilt. head/tilt is only a sideways or forward tilt.
+- hands/gesture = moving, waving, raising or spreading the hands or arms while talking or reacting; hands/fidget = small restless repetitive movements (tapping, picking, rubbing fingers). ""moved their arms"" is gesture.
+- Shoulders tensed, raised, dropped or slumped = posture/shift. Lean back only when the text says lean/sit back.
+- Staring or looking at the other person = eyes/look_at_partner. Pouting or pursing = mouth/lip_press.
+- One cue per (region, action). Do not add a cue the text does not state.
+- ""negated"": true if the text says the behaviour did NOT happen.
+- ""partner"": true if the behaviour belongs to the other person, not the target.
+- ""inferential"": true if the phrase names a mental state rather than a visible movement (""nervously"", ""looked confused""). Pure state words with no movement are not cues.
+- ""modifier"": a short string for intensity, repetition or direction if stated, else null.
+[three worked examples omitted here; see the source]"

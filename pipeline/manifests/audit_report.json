@@ -1,0 +1,71 @@
+{
+ "events_total": 4974,
+ "events_core": 4733,
+ "explanation_4974_vs_4971": {
+  "unique_3p_is_spans": 4971,
+  "events_with_3p_v_only": 3,
+  "events_with_3p_is_but_no_3p_v": 3
+ },
+ "exclusion_reason_counts": {
+  "span:point": 198,
+  "target_stream_missing": 18,
+  "vad:unknown": 18,
+  "partner_stream_missing": 17,
+  "span:repaired": 12,
+  "dur:gt25": 9,
+  "qa:clipped": 5,
+  "text:3p_v_empty": 3,
+  "text:3p_is_empty": 3,
+  "media:dyad_missing": 3,
+  "media:dyad_missing_src": 2,
+  "dur:nonpositive": 1,
+  "media:ffmpeg_error": 1,
+  "media:solo_missing": 1
+ },
+ "excluded_events": 241,
+ "core_by_condition_vendor": {
+  "V00": {
+   "improvised": 3627,
+   "naturalistic": 349
+  },
+  "V03": {
+   "improvised": 202,
+   "naturalistic": 555
+  }
+ },
+ "core_components_by_condition": {
+  "improvised": 27,
+  "naturalistic": 76
+ },
+ "core_participants_by_condition": {
+  "improvised": 67,
+  "naturalistic": 144
+ },
+ "core_largest_component_share": 0.17599830974012254,
+ "core_top3_component_share": 0.414958799915487,
+ "core_paired_1p3p": 640,
+ "core_vad_by_condition": {
+  "both": {
+   "improvised": 1808,
+   "naturalistic": 233
+  },
+  "listening": {
+   "improvised": 1143,
+   "naturalistic": 270
+  },
+  "neither": {
+   "improvised": 48,
+   "naturalistic": 11
+  },
+  "speaking": {
+   "improvised": 830,
+   "naturalistic": 390
+  }
+ },
+ "core_overlap_flag_kept": 21,
+ "core_canon_dur": {
+  "median": 3.0,
+  "p90": 6.0,
+  "max": 25.0
+ }
+}

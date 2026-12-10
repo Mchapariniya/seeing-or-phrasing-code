@@ -1,0 +1,366 @@
+{
+ "moments_all": {
+  "kind": "ids",
+  "file": "pipeline/manifests/moment_table.parquet",
+  "column": "event_id"
+ },
+ "moments_core": {
+  "kind": "ids",
+  "file": "pipeline/manifests/core_events.parquet",
+  "column": "event_id",
+  "where": {
+   "core": true
+  }
+ },
+ "moments_with_frames": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_data.parquet",
+  "column": "event_id",
+  "where": {
+   "has_frames": true
+  }
+ },
+ "set_train": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "column": "event_id",
+  "where": {
+   "split": "train"
+  }
+ },
+ "set_validation": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "column": "event_id",
+  "where": {
+   "split": "val"
+  }
+ },
+ "set_test": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "column": "event_id",
+  "where": {
+   "split": "test"
+  }
+ },
+ "components_all": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "column": "component_id"
+ },
+ "components_train": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "column": "component_id",
+  "where": {
+   "split": "train"
+  }
+ },
+ "components_validation": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "column": "component_id",
+  "where": {
+   "split": "val"
+  }
+ },
+ "components_test": {
+  "kind": "ids",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "column": "component_id",
+  "where": {
+   "split": "test"
+  }
+ },
+ "components_of_moment_table": {
+  "kind": "ids",
+  "file": "pipeline/manifests/moment_table.parquet",
+  "column": "component_id"
+ },
+ "moments_without_face_track": {
+  "kind": "ids",
+  "file": "data/facedyn/face_track_status_core.csv",
+  "column": "event_id",
+  "where": {
+   "status": "no_face"
+  }
+ },
+ "table_moment_table_metadata": {
+  "kind": "table",
+  "file": "pipeline/manifests/moment_table.parquet",
+  "columns": [
+   "event_id",
+   "target_file_id",
+   "partner_file_id",
+   "vendor",
+   "session",
+   "interaction_key",
+   "prompt_hash",
+   "interaction_type",
+   "prompt_octant_a",
+   "prompt_octant_b",
+   "condition",
+   "official_split",
+   "target_key",
+   "partner_key",
+   "start_ts",
+   "end_ts",
+   "canon_start",
+   "canon_end",
+   "span_kind",
+   "video_duration_s",
+   "n_3p_is",
+   "n_3p_r",
+   "n_3p_v",
+   "n_1p_is",
+   "n_1p_r",
+   "relationship",
+   "qa_flags",
+   "paired_1p_3p",
+   "target_streams_missing",
+   "partner_streams_missing",
+   "target_voiced_frac",
+   "partner_voiced_frac",
+   "vad_state",
+   "component_id",
+   "fold"
+  ],
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "table_core_events_flags": {
+  "kind": "table",
+  "file": "pipeline/manifests/core_events.parquet",
+  "columns": [
+   "event_id",
+   "canon_dur",
+   "exclude_reasons",
+   "core"
+  ],
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "table_partition": {
+  "kind": "table",
+  "file": "pipeline/manifests/partition.parquet",
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "table_participant_folds": {
+  "kind": "table",
+  "file": "pipeline/manifests/participant_folds.csv",
+  "sort_by": [
+   "participant_key"
+  ]
+ },
+ "table_crop_tasks": {
+  "kind": "table",
+  "file": "pipeline/manifests/crop_tasks.csv",
+  "sort_by": [
+   "crop_id"
+  ]
+ },
+ "table_crop_map": {
+  "kind": "table",
+  "file": "pipeline/manifests/crop_map.csv",
+  "sort_by": [
+   "event_id",
+   "role"
+  ]
+ },
+ "table_durations": {
+  "kind": "table",
+  "file": "pipeline/manifests/durations.csv",
+  "sort_by": [
+   "file_id"
+  ]
+ },
+ "table_stream_status": {
+  "kind": "table",
+  "file": "pipeline/manifests/stream_status.csv",
+  "sort_by": [
+   "file_id",
+   "stream"
+  ]
+ },
+ "table_facedyn_split": {
+  "kind": "table",
+  "file": "pipeline/manifests/facedyn_split.parquet",
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "table_facedyn_data_without_text": {
+  "kind": "table",
+  "file": "pipeline/manifests/facedyn_data.parquet",
+  "columns": [
+   "event_id",
+   "fold",
+   "condition",
+   "vendor",
+   "component_id",
+   "vad_state",
+   "paired_1p_3p",
+   "instruction",
+   "format",
+   "has_frames"
+  ],
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "table_distractors_all_core": {
+  "kind": "table",
+  "file": "pipeline/manifests/cand_2afc_3pis.parquet",
+  "columns": [
+   "event_id",
+   "split",
+   "condition",
+   "d_rank",
+   "d_event_id",
+   "pool",
+   "n_pos_texts",
+   "true_first"
+  ],
+  "sort_by": [
+   "event_id",
+   "d_rank"
+  ]
+ },
+ "textsum_moment_table_notes": {
+  "kind": "table",
+  "file": "pipeline/manifests/moment_table.parquet",
+  "columns": [
+   "event_id",
+   "text_3p_is",
+   "text_3p_r",
+   "text_3p_v",
+   "text_1p_is",
+   "text_1p_r"
+  ],
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "textsum_facedyn_data_transcripts_and_targets": {
+  "kind": "table",
+  "file": "pipeline/manifests/facedyn_data.parquet",
+  "columns": [
+   "event_id",
+   "transcript",
+   "behaviour",
+   "state",
+   "target"
+  ],
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "textsum_cue_parse_qwen": {
+  "kind": "table",
+  "file": "pipeline/manifests/cues_3pv.parquet",
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "textsum_cue_parse_granite": {
+  "kind": "table",
+  "file": "pipeline/manifests/cues_3pv_granite.parquet",
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "textsum_face_label_text": {
+  "kind": "table",
+  "file": "pipeline/manifests/oh_text.parquet",
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "files_face_crops": {
+  "kind": "bytes",
+  "glob": "data/face_crops/*/*.mp4"
+ },
+ "files_window_clips": {
+  "kind": "bytes",
+  "glob": "data/upperbody_720p/*/*.mp4"
+ },
+ "files_clips_solo": {
+  "kind": "bytes",
+  "glob": "data/omni_media/solo/*.mp4"
+ },
+ "files_clips_dyad": {
+  "kind": "bytes",
+  "glob": "data/omni_media/dyad/*.mp4"
+ },
+ "files_frames_tracked": {
+  "kind": "count",
+  "glob": "data/facedyn/frames/*.npz"
+ },
+ "files_frames_fixed_box": {
+  "kind": "count",
+  "glob": "data/facedyn/frames_fixed/*.npz"
+ },
+ "files_face_label_features": {
+  "kind": "count",
+  "glob": "data/facedyn/oh/*.npz"
+ },
+ "files_facexformer_features": {
+  "kind": "bytes",
+  "glob": "data/facedyn/fx_feat.npy"
+ },
+ "files_omnihead_tokens": {
+  "kind": "bytes",
+  "glob": "data/facedyn/oh_feat.npy"
+ },
+ "table_facexformer_index": {
+  "kind": "table",
+  "file": "data/facedyn/fx_index.parquet",
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "table_open_model_inputs": {
+  "kind": "table",
+  "file": "pipeline/manifests/bench_inputs.parquet",
+  "columns": [
+   "event_id",
+   "exists"
+  ],
+  "sort_by": [
+   "event_id"
+  ]
+ },
+ "frames_sample": {
+  "kind": "npz_sample",
+  "file": "pipeline/manifests/facedyn_data.parquet",
+  "column": "event_id",
+  "where": {
+   "has_frames": true
+  },
+  "dir": "data/facedyn/frames",
+  "every": 95,
+  "arrays": [
+   "body",
+   "face"
+  ]
+ },
+ "decoder_versions": {
+  "kind": "versions",
+  "packages": [
+   "opencv-python",
+   "numpy",
+   "pandas",
+   "pyarrow"
+  ],
+  "commands": [
+   "ffmpeg",
+   "ffprobe"
+  ],
+  "cv2_backend": true
+ }
+}

@@ -1,0 +1,6 @@
+# Lock file of the environment `env_tex` (no Python): the LaTeX engine of the manuscript build.
+# conda create -y -p env_tex -c conda-forge tectonic   (2026-11-15; conda 25.3.0). Installed: tectonic 0.17.0 (build tectonic-0.17.0-h23eabc0_2, `tectonic --version`: Tectonic 0.17.0).
+# Used by: the build of the manuscript PDF (scripts/build.sh of the manuscript, pipeline/paper/build.sh) with XDG_CACHE_HOME=<envs>/env_tex/cache.
+# Tectonic downloads the LaTeX support files it needs from its bundle on first use (network access needed once; the bundle version is not recorded).
+# Conda spec (not pip):
+tectonic=0.17.0

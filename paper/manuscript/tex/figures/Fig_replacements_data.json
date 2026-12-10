@@ -1,0 +1,202 @@
+{
+ "VideoLLaMA2|Cue F1, all cues|Own frames": [
+  0.24123202565488686,
+  0.2182813852306108,
+  0.2566581951170126
+ ],
+ "VideoLLaMA2|Cue F1, all cues|Blank frames": [
+  0.1308441820255357,
+  0.11821475076851955,
+  0.1554090831090179
+ ],
+ "VideoLLaMA2|Cue F1, all cues|Another person": [
+  0.13875875223331155,
+  0.12613882784451358,
+  0.15858211124797109
+ ],
+ "VideoLLaMA2|Cue F1, all cues|Same person, another moment": [
+  0.1721623356099106,
+  0.15526771159234765,
+  0.18278717995850902
+ ],
+ "VideoLLaMA2|Cue F1, all cues|One repeated frame": [
+  0.20788110552493208,
+  0.18898834609197646,
+  0.22345258721657085
+ ],
+ "VideoLLaMA2|Cue F1, all cues|Random order": [
+  0.22324349385776412,
+  0.20459435283943359,
+  0.23585371506521627
+ ],
+ "VideoLLaMA2|Cue F1, all cues|control": 0.1811113895473062,
+ "VideoLLaMA2|F1 of hand cues|Own frames": [
+  0.3361690539567968,
+  0.29693382098327,
+  0.39440457252555516
+ ],
+ "VideoLLaMA2|F1 of hand cues|Blank frames": [
+  0.08635362438924148,
+  0.06526628863247694,
+  0.14702102330615455
+ ],
+ "VideoLLaMA2|F1 of hand cues|Another person": [
+  0.16066998263670598,
+  0.13433889627793924,
+  0.19357874971314307
+ ],
+ "VideoLLaMA2|F1 of hand cues|Same person, another moment": [
+  0.1777162099827796,
+  0.13567693508877918,
+  0.24948670344283638
+ ],
+ "VideoLLaMA2|F1 of hand cues|One repeated frame": [
+  0.23811338805351792,
+  0.19579217282665562,
+  0.29104700138936357
+ ],
+ "VideoLLaMA2|F1 of hand cues|Random order": [
+  0.29861265162516953,
+  0.2610071528767202,
+  0.35276098418780283
+ ],
+ "VideoLLaMA2|F1 of hand cues|control": 0.2161708570575566,
+ "VideoLLaMA2|F1 of face cues|Own frames": [
+  0.2217054347210424,
+  0.1884755423523347,
+  0.23719421164598672
+ ],
+ "VideoLLaMA2|F1 of face cues|Blank frames": [
+  0.15441997136623611,
+  0.1329907408376139,
+  0.1809579650051377
+ ],
+ "VideoLLaMA2|F1 of face cues|Another person": [
+  0.13640173290832422,
+  0.11751146957873042,
+  0.15951328589328967
+ ],
+ "VideoLLaMA2|F1 of face cues|Same person, another moment": [
+  0.18665000164686626,
+  0.1387207976872995,
+  0.21281984361779285
+ ],
+ "VideoLLaMA2|F1 of face cues|One repeated frame": [
+  0.2165336487140629,
+  0.1736447012481542,
+  0.239366974185528
+ ],
+ "VideoLLaMA2|F1 of face cues|Random order": [
+  0.21922060958240067,
+  0.18673519585777748,
+  0.23381964216948467
+ ],
+ "VideoLLaMA2|F1 of face cues|control": 0.16820815544821102,
+ "Gemma 4 31B|Cue F1, all cues|Own frames": [
+  0.2711698482623593,
+  0.2550910252927368,
+  0.28679048860864825
+ ],
+ "Gemma 4 31B|Cue F1, all cues|Blank frames": [
+  0.16487634274294277,
+  0.1519372636339851,
+  0.19140641034978179
+ ],
+ "Gemma 4 31B|Cue F1, all cues|Another person": [
+  0.15301882180395993,
+  0.11873690093614643,
+  0.17346105457747313
+ ],
+ "Gemma 4 31B|Cue F1, all cues|Same person, another moment": [
+  0.18019323671497586,
+  0.1621222798629643,
+  0.193479220372851
+ ],
+ "Gemma 4 31B|Cue F1, all cues|One repeated frame": [
+  0.22406234778373113,
+  0.21509432212966495,
+  0.23822001384778815
+ ],
+ "Gemma 4 31B|Cue F1, all cues|Random order": [
+  0.2536537032449839,
+  0.23881554775255182,
+  0.2739420277735675
+ ],
+ "Gemma 4 31B|Cue F1, all cues|control": 0.18717586044318718,
+ "Gemma 4 31B|F1 of hand cues|Own frames": [
+  0.3562901744719927,
+  0.3301348863978099,
+  0.3915680875316447
+ ],
+ "Gemma 4 31B|F1 of hand cues|Blank frames": [
+  0.10198300283286119,
+  0.07233827327511992,
+  0.18453626494650716
+ ],
+ "Gemma 4 31B|F1 of hand cues|Another person": [
+  0.13419117647058823,
+  0.10661678268486077,
+  0.16666666666666666
+ ],
+ "Gemma 4 31B|F1 of hand cues|Same person, another moment": [
+  0.20108695652173914,
+  0.15884804061376986,
+  0.23847700613262318
+ ],
+ "Gemma 4 31B|F1 of hand cues|One repeated frame": [
+  0.25439503619441567,
+  0.21871194911767577,
+  0.29927272865229065
+ ],
+ "Gemma 4 31B|F1 of hand cues|Random order": [
+  0.32228360957642727,
+  0.27540831109416697,
+  0.3752906826130133
+ ],
+ "Gemma 4 31B|F1 of hand cues|control": 0.20245398773006135,
+ "Gemma 4 31B|F1 of face cues|Own frames": [
+  0.261878453038674,
+  0.23398834730504423,
+  0.2918576629324411
+ ],
+ "Gemma 4 31B|F1 of face cues|Blank frames": [
+  0.2089704383282365,
+  0.18112336903370466,
+  0.2269198764550325
+ ],
+ "Gemma 4 31B|F1 of face cues|Another person": [
+  0.17727025557368137,
+  0.12160851297040555,
+  0.2131767623076735
+ ],
+ "Gemma 4 31B|F1 of face cues|Same person, another moment": [
+  0.18359587180879955,
+  0.12996877105686003,
+  0.2104096916689025
+ ],
+ "Gemma 4 31B|F1 of face cues|One repeated frame": [
+  0.23221757322175732,
+  0.21137104743083004,
+  0.2502805808878191
+ ],
+ "Gemma 4 31B|F1 of face cues|Random order": [
+  0.24057649667405764,
+  0.21955449159403465,
+  0.26551040156756295
+ ],
+ "Gemma 4 31B|F1 of face cues|control": 0.18294425917103385,
+ "_axis_ticks": [
+  "0.0",
+  "0.1",
+  "0.10",
+  "0.15",
+  "0.2",
+  "0.20",
+  "0.25",
+  "0.3",
+  "0.30",
+  "0.35",
+  "0.4",
+  "0.5"
+ ]
+}

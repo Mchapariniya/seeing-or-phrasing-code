@@ -1,0 +1,23 @@
+{
+ "train": {
+  "events": 3128,
+  "components": 53,
+  "improvised": 2658,
+  "naturalistic": 470,
+  "paired": 337
+ },
+ "val": {
+  "events": 820,
+  "components": 25,
+  "improvised": 574,
+  "naturalistic": 246,
+  "paired": 146
+ },
+ "test": {
+  "events": 782,
+  "components": 20,
+  "improvised": 595,
+  "naturalistic": 187,
+  "paired": 156
+ }
+}

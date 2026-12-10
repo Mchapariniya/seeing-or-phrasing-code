@@ -1,0 +1,31 @@
+{
+ "vl2": {
+  "connector": "stc_connector",
+  "frames": 16,
+  "visual_tokens_per_stream": 1521,
+  "text_tokens_median": 132,
+  "text_tokens_p10": 109,
+  "text_tokens_p90": 170,
+  "label_line_tokens_median": 95,
+  "n_moments": 4730
+ },
+ "gemma": {
+  "moments": 40,
+  "video_tokens_median": 1056,
+  "video_tokens_min": 1056,
+  "video_tokens_max": 1056,
+  "non_text_tokens_median": 1212,
+  "non_text_tokens_min": 1212,
+  "non_text_tokens_max": 1212,
+  "text_tokens_median_of_these": 131,
+  "soft_tokens_per_frame": null,
+  "keys": [
+   "attention_mask",
+   "input_ids",
+   "mm_token_type_ids",
+   "num_frames_per_video",
+   "pixel_values_videos",
+   "video_position_ids"
+  ]
+ }
+}

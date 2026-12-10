@@ -1,0 +1,37 @@
+{
+ "3P-IS": {
+  "n_query": 4733,
+  "n_with_1": 4733,
+  "n_with_k": 4732,
+  "pool": {
+   "interaction": 9553,
+   "person": 4070,
+   "cond": 575
+  },
+  "by_condition_with_1": {
+   "improvised": 3829,
+   "naturalistic": 904
+  },
+  "cosine_median": 0.4972338378429413,
+  "true_first_rate": 0.5020425412029863
+ },
+ "1P-IS": {
+  "n_query": 640,
+  "n_with_1": 583,
+  "n_with_k": 489,
+  "pool": {
+   "person": 1508,
+   "partner": 97
+  },
+  "by_condition_with_1": {
+   "naturalistic": 435,
+   "improvised": 148
+  },
+  "cosine_median": 0.22586992383003235,
+  "true_first_rate": 0.5040498442367601
+ },
+ "k": 3,
+ "max_cos": 0.6,
+ "max_nli": 0.5,
+ "seed": 42
+}

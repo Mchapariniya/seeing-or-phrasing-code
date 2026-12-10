@@ -1,0 +1,76 @@
+{
+ "acquisition_list_rows": {
+  "kind": "rows",
+  "file": "pipeline/manifests/acquisition_filelist.csv"
+ },
+ "acquisition_list_recordings_in_order": {
+  "kind": "ids",
+  "file": "pipeline/manifests/acquisition_filelist.csv",
+  "column": "file_id",
+  "ordered": true
+ },
+ "acquisition_list_interactions": {
+  "kind": "ids",
+  "file": "pipeline/manifests/acquisition_filelist.csv",
+  "column": "interaction_key"
+ },
+ "acquisition_list_table": {
+  "kind": "table",
+  "file": "pipeline/manifests/acquisition_filelist.csv"
+ },
+ "official_file_lists": {
+  "kind": "sha256",
+  "files": [
+   "code/seamless_interaction/assets/filelist.csv",
+   "code/seamless_interaction/assets/interactions.csv",
+   "code/seamless_interaction/assets/participants.csv",
+   "code/seamless_interaction/assets/relationships.csv"
+  ],
+  "fallback": {
+   "code/seamless_interaction/assets/filelist.csv": "code/seamless_minimal_build_code/seamless_interaction/assets/filelist.csv",
+   "code/seamless_interaction/assets/interactions.csv": "code/seamless_minimal_build_code/seamless_interaction/assets/interactions.csv",
+   "code/seamless_interaction/assets/participants.csv": "code/seamless_minimal_build_code/seamless_interaction/assets/participants.csv",
+   "code/seamless_interaction/assets/relationships.csv": "code/seamless_minimal_build_code/seamless_interaction/assets/relationships.csv"
+  }
+ },
+ "files_annotations_3P-IS": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/annotations/3P-IS/*.json"
+ },
+ "files_annotations_3P-R": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/annotations/3P-R/*.json"
+ },
+ "files_annotations_3P-V": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/annotations/3P-V/*.json"
+ },
+ "files_annotations_1P-IS": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/annotations/1P-IS/*.json"
+ },
+ "files_annotations_1P-R": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/annotations/1P-R/*.json"
+ },
+ "files_metadata_vad": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/metadata/vad/*.jsonl"
+ },
+ "files_metadata_transcript": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/metadata/transcript/*.jsonl"
+ },
+ "files_keypoints": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/boxes_and_keypoints/keypoints/*.npy"
+ },
+ "files_keypoint_boxes": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/boxes_and_keypoints/box/*.npy"
+ },
+ "files_keypoint_box_valid": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/boxes_and_keypoints/is_valid_box/*.npy"
+ }
+}

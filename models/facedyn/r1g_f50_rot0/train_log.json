@@ -1,0 +1,109 @@
+{
+ "args": {
+  "tag": "r1g_f50_rot0",
+  "rung": "R1",
+  "rotation": 0,
+  "epochs": 4,
+  "bs": 2,
+  "accum": 16,
+  "lr": 0.0002,
+  "proj_lr": 2e-05,
+  "rank": 8,
+  "alpha": 16,
+  "limit": 0,
+  "no_transcript": false,
+  "seed": 42,
+  "dry_run": false,
+  "save_epochs": true,
+  "hold_frac": 0.2,
+  "hold_by": "events",
+  "train_frac": 0.5,
+  "freeze_projector": true,
+  "dropout": 0.1,
+  "weight_decay": 0.0,
+  "val_every": 25,
+  "val_n": 300,
+  "val_letter": 150,
+  "no_save": false,
+  "face_proj_lr": 0.0001,
+  "split_seed": null,
+  "face_only": false,
+  "blank_video": false
+ },
+ "n_train": 1564,
+ "n_val": 820,
+ "log": [
+  {
+   "step": 0,
+   "val_loss": 2.9922783390680947,
+   "val_letter": 0.6533333333333333
+  },
+  {
+   "step": 25,
+   "epoch_frac": 0.512,
+   "val_loss": 1.3208301667372386
+  },
+  {
+   "epoch": 1,
+   "step": 49,
+   "train_loss": 1.5429125788724025,
+   "val_loss": 1.2797794409592946,
+   "val_letter": 0.76,
+   "seconds": 831.869470834732
+  },
+  {
+   "step": 50,
+   "epoch_frac": 1.02,
+   "val_loss": 1.2799016658465068
+  },
+  {
+   "step": 75,
+   "epoch_frac": 1.532,
+   "val_loss": 1.26771932721138
+  },
+  {
+   "epoch": 2,
+   "step": 98,
+   "train_loss": 1.139053707080119,
+   "val_loss": 1.2644468760490417,
+   "val_letter": 0.75,
+   "seconds": 1621.172700881958
+  },
+  {
+   "step": 100,
+   "epoch_frac": 2.041,
+   "val_loss": 1.2760010675589244
+  },
+  {
+   "step": 125,
+   "epoch_frac": 2.552,
+   "val_loss": 1.374265183210373
+  },
+  {
+   "epoch": 3,
+   "step": 147,
+   "train_loss": 0.7939097211336541,
+   "val_loss": 1.3580830546220144,
+   "val_letter": 0.7233333333333334,
+   "seconds": 2411.9594321250916
+  },
+  {
+   "step": 150,
+   "epoch_frac": 3.061,
+   "val_loss": 1.3745958761374155
+  },
+  {
+   "step": 175,
+   "epoch_frac": 3.573,
+   "val_loss": 1.5418163919448853
+  },
+  {
+   "epoch": 4,
+   "step": 196,
+   "train_loss": 0.5171575070075367,
+   "val_loss": 1.5401947096983593,
+   "val_letter": 0.71,
+   "seconds": 3203.5672771930695
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# Lock file of the environment `env_vl3_extra` as it was used for the paper (package list of 2026-12-08, one `name==version` per line).
+# Overlay for env_ming: 4 packages in a plain folder (pip --no-deps --target). Python 3.10 (same as env_ming).
+# Used by: VideoLLaMA3-7B (gen_bench.py --model vl3). The PYTHONPATH that put this folder in front of env_ming is NOT in any job script (the caller set it);
+#   the author's run log says "env_ming + env_vl3_extra on PYTHONPATH". steps/0_environments.sh and the jobs of the release set it explicitly.
+# Names are written with `_` as in the installed metadata; pip treats `_` and `-` alike.
+# Lines with a package: 4.
+ffmpeg_python==0.2.0
+future==1.0.0
+imageio==2.38.0
+opencv_python_headless==4.10.0.84

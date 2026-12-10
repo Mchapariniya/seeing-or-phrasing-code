@@ -1,0 +1,35 @@
+# Packages of the shared environment `env` (same versions) that the last step needs on a laptop: numbers, tables, figures, manuscript check.
+# Python 3.12 (the shared environment used 3.12.16). Install: python -m venv .venv ; .venv/bin/pip install --no-deps -r envs/paper_end.txt   (then check with steps/7_paper.sh --check).
+# Found by reading the imports of pipeline/paper/make_numbers.py, make_tables.py, make_figures_fd.py, of the manuscript scripts extra_summaries, make_seed_numbers,
+# make_ablation_tables, make_contrast_table, make_sub_tables, style_tables, make_qual_success, make_prompt_table, make_figures, check_numbers, and of the modules they import
+# (score_vl2.py through extra_summaries.py, analysis_common.py, cue_ontology.py). All other imports are the standard library.
+#   numpy, pandas (+ pyarrow for read_parquet), scipy (analysis_common.py), matplotlib (figures), pillow (make_qual_success.py, lazily in the figure scripts),
+#   fitz = PyMuPDF (check_numbers.py only; the vendored version is envs/pymupdf.lock.txt, which is NOT the version of the shared environment: the shared environment has none).
+# Not pip packages: tectonic 0.17.0 (envs/env_tex.lock.txt) for the PDF, and the fonts below. The step does not need torch, transformers or any GPU package.
+numpy==2.5.4
+pandas==2.3.3
+pyarrow==25.0.0
+scipy==1.18.1
+matplotlib==3.10.7
+pillow==13.0.0
+# dependencies of matplotlib and pandas at the versions of the shared environment
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.61.0
+kiwisolver==1.4.9
+packaging==26.3
+pyparsing==3.2.5
+python-dateutil==2.9.0.post0
+pytz==2025.2
+six==1.17.0
+tzdata==2025.2
+# PyMuPDF for check_numbers.py: the vendored version (pip install --no-deps --target <folder>)
+pymupdf==2.2
+#
+# Fonts that make_figures.py loads (matplotlib font_manager.addfont for every *.otf in scripts/fonts; no download):
+#   SourceSansPro-Regular.otf, SourceSansPro-RegularIt.otf, SourceSansPro-Semibold.otf, SourceSansPro-Bold.otf
+#       Source Sans Pro 3.006, (c) 2010-2019 Adobe Systems Incorporated, Reserved Font Name 'Source'; licence named in the font files: SIL Open Font License 1.1
+#   texgyreheros-regular.otf, texgyreheros-italic.otf, texgyreheros-bold.otf
+#       TeX Gyre Heros 2.004, (c) 2006, 2009 B. Jackowski and J.M. Nowacki (GUST); licence: GUST Font License (LPPL-based; the folder holds GUST-FONT-LICENSE.txt,
+#       which asks, but does not require, that derived fonts be renamed)
+#   The folder holds no licence text for Source Sans Pro (only the name of the licence inside the font files).

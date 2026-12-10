@@ -1,0 +1,4 @@
+{"answers": {"kind": "rows_glob", "glob": "pipeline/results/vl2/*/gen.csv", "column": "event_id"},
+ "letter_readout": {"kind": "rows_glob", "glob": "pipeline/results/vl2/*/letter.csv", "column": "event_id"},
+ "likelihood_readout": {"kind": "rows_glob", "glob": "pipeline/results/vl2/*/lik.csv", "column": "event_id"},
+ "letter_readout_with_answer_start": {"kind": "rows_glob", "glob": "pipeline/results/vl2/*/letter_ans.csv", "column": "event_id"}}

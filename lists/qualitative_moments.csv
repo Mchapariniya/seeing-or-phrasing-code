@@ -1,0 +1,13 @@
+moment_id,use,rule_or_source
+V00_S1202_I00001061_P0196A_112.000_114.000,figure_qualitative,pipeline/paper/ijcv/tables/fd_qual_ids.json
+V00_S1202_I00001061_P0388A_133.000_134.000,figure_qualitative,pipeline/paper/ijcv/tables/fd_qual_ids.json
+V00_S1203_I00001053_P0320A_39.000_43.000,figure_qualitative,pipeline/paper/ijcv/tables/fd_qual_ids.json
+V00_S1203_I00001054_P0120A_118.000_119.000,appendix_qualitative,pipeline/paper/ijcv/tables/fd_qual2_ids.json
+V00_S1207_I00001199_P0464A_3.000_6.000,appendix_qualitative,pipeline/paper/ijcv/tables/fd_qual2_ids.json
+V00_S1207_I00001200_P0869A_35.000_38.000,appendix_qualitative,pipeline/paper/ijcv/tables/fd_qual2_ids.json
+V00_S1230_I00000689_P0407A_131.000_134.000,appendix_qualitative,pipeline/paper/ijcv/tables/fd_qual2_ids.json
+V00_S1203_I00001059_P0120A_322.000_323.000,qualitative_success,repo/ijcv-submission/tex/tables/fd_qual_success_id.tex
+V00_S1202_I00001061_P0196A_112.000_114.000,examples_table,"sorted(test moments)[:4], pipeline/paper/make_tables.py:281"
+V00_S1202_I00001061_P0196A_160.000_165.000,examples_table,"sorted(test moments)[:4], pipeline/paper/make_tables.py:281"
+V00_S1202_I00001061_P0196A_212.000_213.000,examples_table,"sorted(test moments)[:4], pipeline/paper/make_tables.py:281"
+V00_S1202_I00001061_P0196A_295.000_296.000,examples_table,"sorted(test moments)[:4], pipeline/paper/make_tables.py:281"

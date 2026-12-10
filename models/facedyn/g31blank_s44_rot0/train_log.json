@@ -1,0 +1,51 @@
+{
+ "args": {
+  "tag": "g31blank_s44_rot0",
+  "rotation": 0,
+  "epochs": 3,
+  "accum": 32,
+  "lr": 0.0002,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.1,
+  "seed": 44,
+  "split_seed": 42,
+  "hold_frac": 0.2,
+  "val_n": 300,
+  "limit": 0,
+  "blank_video": true,
+  "no_transcript": false,
+  "grad_ckpt": false,
+  "no_save": false,
+  "dry_run": false
+ },
+ "n_train": 3128,
+ "n_val": 820,
+ "log": [
+  {
+   "step": 0,
+   "val_loss": 5.0691311740875244
+  },
+  {
+   "epoch": 1,
+   "step": 98,
+   "train_loss": 1.8996716790530077,
+   "val_loss": 1.4897606033086777,
+   "seconds": 2943.687619447708
+  },
+  {
+   "epoch": 2,
+   "step": 196,
+   "train_loss": 1.4806003047205756,
+   "val_loss": 1.4030881692965826,
+   "seconds": 5694.731099367142
+  },
+  {
+   "epoch": 3,
+   "step": 294,
+   "train_loss": 1.317647825650242,
+   "val_loss": 1.4145685118436813,
+   "seconds": 8448.395834445953
+  }
+ ]
+}

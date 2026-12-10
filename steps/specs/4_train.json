@@ -1,0 +1,1 @@
+{"training_logs": {"kind": "json_fields", "glob": "models/facedyn/*/train_log.json", "fields": ["n_train", "n_val", "args.rung", "args.seed", "args.rank", "args.alpha", "args.lr", "args.epochs", "args.bs", "args.accum", "args.no_transcript", "args.freeze_projector", "args.dropout"]}}

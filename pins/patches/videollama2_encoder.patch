@@ -1,0 +1,21 @@
+# Why: the VideoLLaMA2 source asks for flash_attention_2 in the CLIP and SigLIP vision towers; transformers 4.40.0 (env_vl2) has no such path for CLIPVisionModel, so the attention is set to eager (patch of 2026-11-16, made by the project; reason from the comment inside the patch).
+--- videollama2/model/encoder.py.orig	2026-11-16 19:56:58.658122440 +0100
++++ videollama2/model/encoder.py	2026-11-16 19:56:58.668123159 +0100
+@@ -21,7 +21,7 @@
+         self.image_processor = CLIPImageProcessor.from_pretrained(self.vision_tower_name)
+ 
+         config = CLIPVisionConfig.from_pretrained(self.vision_tower_name)
+-        config._attn_implementation = "flash_attention_2"
++        config._attn_implementation = "eager"  # local patch 2026-11-16: CLIPVisionModel has no flash-attention path in transformers 4.40.0
+ 
+         if not load_pretrained:
+             self.vision_tower = CLIPVisionModel(config=config)
+@@ -93,7 +93,7 @@
+         self.image_processor = SiglipImageProcessor.from_pretrained(self.vision_tower_name)
+ 
+         config = SiglipVisionConfig.from_pretrained(self.vision_tower_name)
+-        config._attn_implementation = 'flash_attention_2'
++        config._attn_implementation = 'eager'  # local patch 2026-11-16
+ 
+         if not load_pretrained:
+             self.vision_tower = SiglipVisionModel(config=config)

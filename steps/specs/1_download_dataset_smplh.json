@@ -1,0 +1,26 @@
+{
+ "optional_files_smplh_body_pose": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/smplh/body_pose/*.npy"
+ },
+ "optional_files_smplh_global_orient": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/smplh/global_orient/*.npy"
+ },
+ "optional_files_smplh_is_valid": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/smplh/is_valid/*.npy"
+ },
+ "optional_files_smplh_left_hand_pose": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/smplh/left_hand_pose/*.npy"
+ },
+ "optional_files_smplh_right_hand_pose": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/smplh/right_hand_pose/*.npy"
+ },
+ "optional_files_smplh_translation": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/smplh/translation/*.npy"
+ }
+}

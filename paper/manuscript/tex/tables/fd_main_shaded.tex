@@ -1,0 +1,65 @@
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{(a) Observer-attributed state}} \\
+Model or baseline
+  & Option choice & Likelihood choice & Generated-state match & \\
+\midrule
+One constant training note (no input)
+  & -- & -- & 0.536 & \\
+Retrieved training note (transcript only)
+  & -- & -- & 0.547 & \\
+\midrule
+Base model, not tuned
+  & 0.650 & 0.546 & 0.545 & \\
+\midrule
+Tuned, blank frames (control)
+  & 0.694 & 0.615 & 0.639 & \\
+Tuned, body frames
+  & 0.711 & 0.631 & 0.657 & \\
+\quad + face stream, fixed box
+  & 0.719 & 0.641 & 0.664 & \\
+\quad + face stream, tracked
+  & 0.721 & 0.641 & 0.666 & \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Paired differences}} \\
+Body frames $-$ blank frames
+  & \tbf{$+0.018$} & \tbf{$+0.017$} & $+0.019$ & \\
+Fixed-box stream $-$ body frames
+  & $+0.008$ & $+0.010$ & $+0.007$ & \\
+Tracked stream $-$ body frames
+  & $+0.009$ & $+0.009$ & $+0.008$ & \\
+Fixed-box $-$ tracked stream
+  & $-0.002$ & $+0.001$ & -- & \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{(b) Observer-cited behaviour}} \\
+Model or baseline
+  & Cue F1 & Face-cue F1 & Event F & TEM \\
+\midrule
+One constant training note (no input)
+  & 0.173 & -- & 0.276 & 0.240 \\
+Retrieved training note (transcript only)
+  & 0.115 & -- & 0.212 & 0.192 \\
+\midrule
+Base model, not tuned
+  & 0.095 & 0.099 & 0.197 & 0.203 \\
+\midrule
+Tuned, blank frames (control)
+  & 0.181 & 0.168 & 0.276 & 0.255 \\
+Tuned, body frames
+  & 0.241 & 0.222 & 0.342 & 0.319 \\
+\quad + face stream, fixed box
+  & 0.245 & 0.248 & 0.363 & 0.342 \\
+\quad + face stream, tracked
+  & 0.249 & 0.249 & 0.362 & 0.341 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Paired differences}} \\
+Body frames $-$ blank frames
+  & \tbf{$+0.060$} & \tbf{$+0.053$} & \tbf{$+0.067$} & \tbf{$+0.064$} \\
+Fixed-box stream $-$ body frames
+  & $+0.004$ & \tbf{$+0.027$} & \tbf{$+0.022$} & \tbf{$+0.023$} \\
+Tracked stream $-$ body frames
+  & $+0.007$ & \tbf{$+0.027$} & $+0.019$ & \tbf{$+0.022$} \\
+Fixed-box $-$ tracked stream
+  & $-0.003$ & $-0.001$ & $+0.003$ & $+0.001$ \\
+\botrule
+\end{tabular}

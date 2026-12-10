@@ -1,0 +1,7 @@
+# Lock file of the environment `env_vllm_extra` as it was used for the paper (package list of 2026-12-08, one `name==version` per line).
+# Overlay for env_vllm: 2 packages in a plain folder, put on PYTHONPATH (<overlay>:pipeline/si_moments) by jobs/38_run_gemma_tune.sbatch. Python 3.12 (same as env_vllm).
+# Used by: Gemma 4 31B tuning and evaluation only (peft for the low-rank adapter, accelerate).
+# Created: pip install --no-deps --target env_vllm_extra peft==0.22.0 accelerate==1.16.0 (as the job script says: "installed with --no-deps so that env_vllm itself is unchanged"); the pip call itself is not logged.
+# Lines with a package: 2.
+accelerate==1.16.0
+peft==0.22.0

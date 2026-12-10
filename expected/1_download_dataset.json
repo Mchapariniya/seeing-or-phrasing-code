@@ -1,0 +1,153 @@
+{
+ "acquisition_list_interactions": {
+  "column": "interaction_key",
+  "file": "pipeline/manifests/acquisition_filelist.csv",
+  "kind": "ids",
+  "n": 2150,
+  "n_distinct": 1075,
+  "sha256": "ab26bd79b292324d887dedf827d15ce4602112974100591fbd34d52f0330c5df",
+  "where": null
+ },
+ "acquisition_list_recordings_in_order": {
+  "column": "file_id",
+  "file": "pipeline/manifests/acquisition_filelist.csv",
+  "kind": "ids",
+  "n": 2150,
+  "n_distinct": 2150,
+  "sha256": "72d14d72998f5bc04b42ab8143dcc0a29459b1df509ed73a4a9536439107e0a0",
+  "where": null
+ },
+ "acquisition_list_rows": {
+  "file": "pipeline/manifests/acquisition_filelist.csv",
+  "kind": "rows",
+  "n": 2150
+ },
+ "acquisition_list_table": {
+  "columns": [
+   "file_id",
+   "label",
+   "split",
+   "batch_idx",
+   "archive_idx",
+   "has_imitator_movement",
+   "has_annotation_1p",
+   "has_annotation_3p",
+   "interaction_key"
+  ],
+  "file": "pipeline/manifests/acquisition_filelist.csv",
+  "kind": "table",
+  "n": 2150,
+  "sha256": "1f80a7050083b5bb78929f8455096abdd6f8a674373a71d129220b8731f9876a"
+ },
+ "files_annotations_1P-IS": {
+  "bytes": 55397,
+  "glob": "data/raw/*/*/annotations/1P-IS/*.json",
+  "kind": "bytes",
+  "n": 491
+ },
+ "files_annotations_1P-R": {
+  "bytes": 69623,
+  "glob": "data/raw/*/*/annotations/1P-R/*.json",
+  "kind": "bytes",
+  "n": 491
+ },
+ "files_annotations_3P-IS": {
+  "bytes": 431825,
+  "glob": "data/raw/*/*/annotations/3P-IS/*.json",
+  "kind": "bytes",
+  "n": 1663
+ },
+ "files_annotations_3P-R": {
+  "bytes": 605111,
+  "glob": "data/raw/*/*/annotations/3P-R/*.json",
+  "kind": "bytes",
+  "n": 1663
+ },
+ "files_annotations_3P-V": {
+  "bytes": 698522,
+  "glob": "data/raw/*/*/annotations/3P-V/*.json",
+  "kind": "bytes",
+  "n": 1663
+ },
+ "files_keypoint_box_valid": {
+  "bytes": 19797577,
+  "glob": "data/raw/*/*/boxes_and_keypoints/is_valid_box/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "files_keypoint_boxes": {
+  "bytes": 503066736,
+  "glob": "data/raw/*/*/boxes_and_keypoints/box/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "files_keypoints": {
+  "bytes": 31157988892,
+  "glob": "data/raw/*/*/boxes_and_keypoints/keypoints/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "files_metadata_transcript": {
+  "bytes": 97439656,
+  "glob": "data/raw/*/*/metadata/transcript/*.jsonl",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "files_metadata_vad": {
+  "bytes": 7735805,
+  "glob": "data/raw/*/*/metadata/vad/*.jsonl",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "official_file_lists": {
+  "files": {
+   "code/seamless_interaction/assets/filelist.csv": "e8ecdfd690286502193489b638208b70d1834dc3e25e2145050618e14dd568dc",
+   "code/seamless_interaction/assets/interactions.csv": "af692f173b346fb3c0985ecce64eb0f6602d7958d3fdd9139bc0a65971485318",
+   "code/seamless_interaction/assets/participants.csv": "99c418c97e768092e128b96978bf8656b1e599c1c4950cd93b12744d8b11a38d",
+   "code/seamless_interaction/assets/relationships.csv": "aa5b272864a55cbddb51da1e5b5467c2f1353fdf897fed78ef7e6684310a6841"
+  },
+  "kind": "sha256"
+ },
+ "optional_files_audio": {
+  "bytes": 124920205340,
+  "glob": "data/raw/*/*/audio/*.wav",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "optional_files_smplh_body_pose": {
+  "bytes": 4919914204,
+  "glob": "data/raw/*/*/smplh/body_pose/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "optional_files_smplh_global_orient": {
+  "bytes": 234543724,
+  "glob": "data/raw/*/*/smplh/global_orient/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "optional_files_smplh_is_valid": {
+  "bytes": 19797577,
+  "glob": "data/raw/*/*/smplh/is_valid/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "optional_files_smplh_left_hand_pose": {
+  "bytes": 3514303060,
+  "glob": "data/raw/*/*/smplh/left_hand_pose/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "optional_files_smplh_right_hand_pose": {
+  "bytes": 3514303060,
+  "glob": "data/raw/*/*/smplh/right_hand_pose/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ },
+ "optional_files_smplh_translation": {
+  "bytes": 468812248,
+  "glob": "data/raw/*/*/smplh/translation/*.npy",
+  "kind": "bytes",
+  "n": 2150
+ }
+}

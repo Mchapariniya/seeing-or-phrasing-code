@@ -1,0 +1,6 @@
+{
+ "optional_files_audio": {
+  "kind": "bytes",
+  "glob": "data/raw/*/*/audio/*.wav"
+ }
+}

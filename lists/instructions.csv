@@ -1,0 +1,6 @@
+index,instruction,source
+0,"Describe the visible behaviour of the TARGET person during the marked moment, then name the internal state an observer would attribute to them.",pipeline/si_moments/build_facedyn_data.py:12
+1,"What does the TARGET person visibly do during the marked moment, and what internal state would an observer read from it?",pipeline/si_moments/build_facedyn_data.py:12
+2,"Give a description of the TARGET person's movements, gestures, facial expressions and gaze during the marked moment, followed by their internal state as an observer would see it.",pipeline/si_moments/build_facedyn_data.py:12
+3,"Look at the TARGET person during the marked moment. First describe their visible behaviour, then state how they appear to feel or think.",pipeline/si_moments/build_facedyn_data.py:12
+4,Report the TARGET person's observable behaviour during the marked moment and the internal state it suggests to an observer.,pipeline/si_moments/build_facedyn_data.py:12

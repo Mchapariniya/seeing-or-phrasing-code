@@ -1,0 +1,108 @@
+{
+ "dev_fold": 4,
+ "seed": 42,
+ "dev_all": {
+  "events": 1093,
+  "components": 23,
+  "participants": 44,
+  "by_condition": {
+   "improvised": 906,
+   "naturalistic": 187
+  },
+  "paired": 97
+ },
+ "dev_core": {
+  "events": 1039,
+  "components": 23,
+  "participants": 44,
+  "by_condition": {
+   "improvised": 854,
+   "naturalistic": 185
+  },
+  "paired": 95
+ },
+ "test_all": {
+  "events": 3881,
+  "components": 75,
+  "participants": 161,
+  "by_condition": {
+   "improvised": 3145,
+   "naturalistic": 736
+  },
+  "paired": 558
+ },
+ "test_core": {
+  "events": 3694,
+  "components": 75,
+  "participants": 161,
+  "by_condition": {
+   "improvised": 2975,
+   "naturalistic": 719
+  },
+  "paired": 545
+ },
+ "panel500": {
+  "events": 500,
+  "components": 67,
+  "participants": 133,
+  "by_condition": {
+   "improvised": 250,
+   "naturalistic": 250
+  },
+  "paired": 164
+ },
+ "panel100": {
+  "events": 100,
+  "components": 33,
+  "participants": 58,
+  "by_condition": {
+   "naturalistic": 50,
+   "improvised": 50
+  },
+  "paired": 35
+ },
+ "dev150": {
+  "events": 150,
+  "components": 21,
+  "participants": 36,
+  "by_condition": {
+   "improvised": 75,
+   "naturalistic": 75
+  },
+  "paired": 31
+ },
+ "panel500_vad_by_condition": {
+  "both": {
+   "improvised": 114,
+   "naturalistic": 56
+  },
+  "listening": {
+   "improvised": 74,
+   "naturalistic": 82
+  },
+  "neither": {
+   "improvised": 4,
+   "naturalistic": 3
+  },
+  "speaking": {
+   "improvised": 58,
+   "naturalistic": 109
+  }
+ },
+ "panel500_vendor_by_condition": {
+  "V00": {
+   "improvised": 236,
+   "naturalistic": 82
+  },
+  "V03": {
+   "improvised": 14,
+   "naturalistic": 168
+  }
+ },
+ "panel500_largest_component_share": 0.148,
+ "test_core_components_by_condition": {
+  "improvised": 20,
+  "naturalistic": 59
+ },
+ "paired_in_test_core": 545
+}

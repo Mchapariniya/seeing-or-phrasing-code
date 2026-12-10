@@ -1,0 +1,2 @@
+18a19
+> model: auto # ReID model path; ignored when with_reid is False (required key in ultralytics >=8.3)
